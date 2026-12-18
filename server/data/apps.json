@@ -1,0 +1,3260 @@
+[
+  {
+    "id": "app-686449807",
+    "itemType": "app",
+    "title": "Telegram Messenger",
+    "developer": "Telegram FZ-LLC",
+    "publisher": "Telegram FZ-LLC",
+    "releaseDate": "2013-08-14",
+    "description": "Pure instant messaging — simple, fast, secure, and synced across all your devices. One of the top 5 most downloaded apps in the world with over 1 billion active users. FAST: Telegram is the fastest messaging app on the market, connecting people via a unique, distributed network of data centers around the globe. SYNCED: You can access your messages from all your phones, tablets and computers at once. Telegram apps are standalone, so you don’t need to keep your phone connected.",
+    "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/86/65/85/866585fb-bc8a-cdfd-df18-759409d68938/Telegram-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
+    "coverUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/29/6c/87/296c8715-63d1-77c5-4385-f06a3c0d7627/0_APP_IPHONE_55_0.png/392x696bb.png",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/29/6c/87/296c8715-63d1-77c5-4385-f06a3c0d7627/0_APP_IPHONE_55_0.png/392x696bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/49/a8/48/49a84850-d914-649f-e8ac-8074a73ab941/1_APP_IPHONE_55_1.png/392x696bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/3c/7f/11/3c7f1180-7e1c-c0e8-b158-5b9068b1e36d/2_APP_IPHONE_55_2.png/392x696bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/70/e0/d9/70e0d910-cdfe-0283-a981-de1c4d7e2b3b/3_APP_IPHONE_55_3.png/392x696bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/02/18/99/0218993a-c0b4-a4e7-580d-51a5b5489341/4_APP_IPHONE_55_4.png/392x696bb.png"
+    ],
+    "categories": [
+      "Общение",
+      "Социальные сети"
+    ],
+    "genres": [
+      "Social Networking",
+      "Productivity"
+    ],
+    "isFree": true,
+    "priceUsd": 0,
+    "originalPriceUsd": 0,
+    "discountPercent": 0,
+    "rating": 4,
+    "ratingsCount": 295510,
+    "popularityScore": 2145510,
+    "sizeMb": 263.5,
+    "compatibility": "Android, iOS, Windows, macOS, Linux, Web (iOS 15.0+ / Android 8.0+)",
+    "platforms": [
+      "Android",
+      "iOS",
+      "Windows",
+      "macOS",
+      "Linux",
+      "Web"
+    ],
+    "officialWebsiteUrl": "https://telegram.org/",
+    "downloadUrl": "https://telegram.org/apps",
+    "googlePlayUrl": "https://play.google.com/store/apps/details?id=org.telegram.messenger",
+    "appStoreUrl": "https://apps.apple.com/us/app/telegram-messenger/id686449807?uo=4",
+    "version": "13.5.1",
+    "isFeatured": true
+  },
+  {
+    "id": "app-310633997",
+    "itemType": "app",
+    "title": "WhatsApp",
+    "developer": "WhatsApp Inc.",
+    "publisher": "WhatsApp Inc.",
+    "releaseDate": "2009-05-04",
+    "description": "Bring your group together on WhatsApp. WhatsApp from Meta is a free messaging and calling app for the people and groups in your life. Bring your best friends, parent group, study group, or neighborhood together to chat, make plans, and share moments. Get everyone into the conversation Invite people with a link or QR code. Names and profile photos help you know who's who, and shared message history helps new members catch up. Make plans together Create events and track RSVPs. ",
+    "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/4e/96/e2/4e96e231-fb05-88b1-0aac-ff96d73e468b/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-0-85-220.png/512x512bb.jpg",
+    "coverUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/59/68/07/59680746-33d1-542e-5c43-1845813e74e2/6.9__Display_1-en_US.png/320x480bb.jpg",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/59/68/07/59680746-33d1-542e-5c43-1845813e74e2/6.9__Display_1-en_US.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/19/02/fb/1902fbb6-44b3-937d-f4f2-279af6a7f68c/6.9__Display_2-en_US.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a5/70/66/a57066d2-6b29-1805-524f-1d2133ab2398/6.9__Display_3-en_US.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/5c/44/7c/5c447c79-c33d-18dc-824d-bc2dd5b4c26b/6.9__Display_4-en_US.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/7d/8a/c5/7d8ac551-f6d6-99e0-afe0-87021c8ea23a/6.9__Display_5-en_US.png/320x480bb.jpg"
+    ],
+    "categories": [
+      "Общение",
+      "Социальные сети"
+    ],
+    "genres": [
+      "Social Networking",
+      "Utilities"
+    ],
+    "isFree": true,
+    "priceUsd": 0,
+    "originalPriceUsd": 0,
+    "discountPercent": 0,
+    "rating": 4.7,
+    "ratingsCount": 19157302,
+    "popularityScore": 1790000,
+    "sizeMb": 442.6,
+    "compatibility": "Android, iOS, Windows, macOS, Web (iOS 15.5+ / Android 8.0+)",
+    "platforms": [
+      "Android",
+      "iOS",
+      "Windows",
+      "macOS",
+      "Web"
+    ],
+    "officialWebsiteUrl": "https://www.whatsapp.com/",
+    "downloadUrl": "https://www.whatsapp.com/download",
+    "googlePlayUrl": "https://play.google.com/store/apps/details?id=com.whatsapp",
+    "appStoreUrl": "https://apps.apple.com/us/app/whatsapp/id310633997?uo=4",
+    "version": "26.49.74",
+    "isFeatured": true
+  },
+  {
+    "id": "app-389801252",
+    "itemType": "app",
+    "title": "Instagram",
+    "developer": "Instagram, Inc.",
+    "publisher": "Instagram, Inc.",
+    "releaseDate": "2010-10-06",
+    "description": "Little moments lead to big friendships. Share yours on Instagram. — From Meta Connect with friends, find other fans, and see what people around you are up to and into. Explore your interests and post what's going on, from your daily moments to life's highlights. Share what you’re up to and into: - Turn your life into a movie and discover short, entertaining videos on Instagram with Reels. - Keep up with friends on the fly with Stories and Notes that disappear after 24 hours. ",
+    "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/1b/15/ca/1b15ca99-146f-2c38-6670-7c7d6ae91f5b/Prod-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-85-220.png/512x512bb.jpg",
+    "coverUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/40/d2/ed/40d2ed5a-6217-60a0-22bb-ca38d63689b4/1_iOS_5.5.jpg/392x696bb.jpg",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/40/d2/ed/40d2ed5a-6217-60a0-22bb-ca38d63689b4/1_iOS_5.5.jpg/392x696bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ef/2a/8b/ef2a8b44-fa9c-83b5-ec6a-b548a3c6b803/1_iOS_5.5.jpg/392x696bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/46/04/ec/4604ec65-497b-85a4-fe51-c96719f9aa86/2_iOS_5.5.jpg/392x696bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/21/96/f8/2196f89d-dba9-c58f-1014-69be7cdc1527/3_iOS_5.5.jpg/392x696bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f6/7a/53/f67a5367-e0f6-368a-9da7-0a5db8502ce0/4_iOS_5.5.jpg/392x696bb.jpg"
+    ],
+    "categories": [
+      "Социальные сети",
+      "Фотография",
+      "Видео"
+    ],
+    "genres": [
+      "Photo & Video",
+      "Social Networking"
+    ],
+    "isFree": true,
+    "priceUsd": 0,
+    "originalPriceUsd": 0,
+    "discountPercent": 0,
+    "rating": 4.7,
+    "ratingsCount": 29818970,
+    "popularityScore": 1785000,
+    "sizeMb": 703.9,
+    "compatibility": "Android, iOS, Web (iOS 16.3+ / Android 8.0+)",
+    "platforms": [
+      "Android",
+      "iOS",
+      "Web"
+    ],
+    "officialWebsiteUrl": "https://www.instagram.com/",
+    "downloadUrl": "https://www.instagram.com/",
+    "googlePlayUrl": "https://play.google.com/store/apps/details?id=com.instagram.android",
+    "appStoreUrl": "https://apps.apple.com/us/app/instagram/id389801252?uo=4",
+    "version": "459.1",
+    "isFeatured": true
+  },
+  {
+    "id": "app-835599320",
+    "itemType": "app",
+    "title": "TikTok - Videos, Shop & LIVE",
+    "developer": "TikTok Ltd.",
+    "publisher": "TIKTOK PTE. LTD.",
+    "releaseDate": "2014-04-02",
+    "description": "TikTok is the global discovery platform for videos, streaming on LIVE, shopping, and more. Our mission is to inspire creativity and bring joy. Over a billion people come to TikTok to share what they love, learn new things, and find ideas that make everyday life more interesting. Your experience on TikTok is built around what you're into, not who you know. Just watch, like, and scroll to discover videos, creators, and communities you are delighted to discover. From quick recip",
+    "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/2e/20/ec/2e20ecc9-1caf-b099-b143-d540af099f78/TikTok_AppIcon26-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
+    "coverUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/6c/a1/6a/6ca16a58-1937-7122-e65b-2d901f84fdbb/oEEEv6yBAvIC3s9IGZ1A83wu5TAjAsxiAjLig.png/392x696bb.png",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/6c/a1/6a/6ca16a58-1937-7122-e65b-2d901f84fdbb/oEEEv6yBAvIC3s9IGZ1A83wu5TAjAsxiAjLig.png/392x696bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/27/ce/2f/27ce2fc4-a338-95ab-3bbe-1b9062cf537d/e6733d76-8afb-4efa-b9a1-9937cdd227f7_STEM_iOS_2208.png/392x696bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b2/b8/d5/b2b8d5ce-7852-5c2c-1bce-4c812c04cb65/329e308a-8a6a-40d8-a1a1-ada1c34e45e8_Mother_iOS_2208.png/392x696bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/25/77/8b/25778baf-1cdf-6732-6fd0-2ec81e1323f0/aebb5dbd-18b1-423e-b417-f6f7864e3404_Recipe_iOS_2208.png/392x696bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/99/2e/c2/992ec242-7589-7262-cfd6-11a6115674d0/426a0b06-acb2-4cec-b9a0-b0e69a124d7e_Winter_AI_iOS_2208.png/392x696bb.png"
+    ],
+    "categories": [
+      "Социальные сети",
+      "Видео",
+      "Развлечения"
+    ],
+    "genres": [
+      "Entertainment",
+      "Photo & Video"
+    ],
+    "isFree": true,
+    "priceUsd": 0,
+    "originalPriceUsd": 0,
+    "discountPercent": 0,
+    "rating": 4.7,
+    "ratingsCount": 18469527,
+    "popularityScore": 1780000,
+    "sizeMb": 1112.9,
+    "compatibility": "Android, iOS, Windows, Web (iOS 15.0+ / Android 8.0+)",
+    "platforms": [
+      "Android",
+      "iOS",
+      "Windows",
+      "Web"
+    ],
+    "officialWebsiteUrl": "https://www.tiktok.com/",
+    "downloadUrl": "https://www.tiktok.com/download",
+    "googlePlayUrl": "https://play.google.com/store/apps/details?id=com.zhiliaoapp.musically",
+    "appStoreUrl": "https://apps.apple.com/us/app/tiktok-videos-shop-live/id835599320?uo=4",
+    "version": "48.2.0",
+    "isFeatured": true
+  },
+  {
+    "id": "app-544007664",
+    "itemType": "app",
+    "title": "YouTube",
+    "developer": "Google",
+    "publisher": "Google LLC",
+    "releaseDate": "2012-09-11",
+    "description": "Get the official YouTube app on iPhones and iPads. See what the world is watching -- from the hottest music videos to what’s popular in gaming, fashion, beauty, news, learning and more. Subscribe to channels you love, create content of your own, share with friends, and watch on any device. Watch and subscribe ● Browse personal recommendations on Home ● See the latest from your favorite channels in Subscriptions ● Look up videos you’ve watched, liked, and saved for later in Li",
+    "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/01/77/e7/0177e7c3-4911-c8e3-3a9f-c3b4c25ccad0/logo_youtube_2024_q4_color-0-0-1x_U007emarketing-0-0-0-7-0-0-0-85-220.png/512x512bb.jpg",
+    "coverUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/82/83/4d/82834dd1-c65c-617e-6d9d-4301136c9d01/f8e9777b-ffa7-4739-a350-95f6f0f21327_iOS-5.5-in_1.jpg/392x696bb.jpg",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/82/83/4d/82834dd1-c65c-617e-6d9d-4301136c9d01/f8e9777b-ffa7-4739-a350-95f6f0f21327_iOS-5.5-in_1.jpg/392x696bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/73/cf/6d/73cf6de5-d013-ff24-d69f-e79025e62d44/e232a521-9c49-41e1-b639-49b2e019b4ba_iOS-5.5-in_2.jpg/392x696bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/dc/60/e1/dc60e1a0-9a75-ced0-0f11-19cfaa7e71eb/86a82c25-4511-419d-8c83-8a401ce966b8_iOS-5.5-in_3.jpg/392x696bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a2/b1/f7/a2b1f71b-9124-6013-8e63-5d8cfe837b0e/f55d6b1f-0579-451d-b2e7-1422c3f26e16_iOS-5.5-in_4.jpg/392x696bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c3/ad/1a/c3ad1a2d-c618-9f75-0f71-7267e981f9fb/cf2a4c2c-6ad7-4dd6-87a6-059e09162309_iOS-5.5-in_5.jpg/392x696bb.jpg"
+    ],
+    "categories": [
+      "Видео",
+      "Развлечения",
+      "Музыка"
+    ],
+    "genres": [
+      "Photo & Video",
+      "Entertainment"
+    ],
+    "isFree": true,
+    "priceUsd": 0,
+    "originalPriceUsd": 0,
+    "discountPercent": 0,
+    "rating": 4.7,
+    "ratingsCount": 50374316,
+    "popularityScore": 1775000,
+    "sizeMb": 391.2,
+    "compatibility": "Android, iOS, Windows, macOS, Smart TV, Web (iOS 17.0+ / Android 8.0+)",
+    "platforms": [
+      "Android",
+      "iOS",
+      "Windows",
+      "macOS",
+      "Smart TV",
+      "Web"
+    ],
+    "officialWebsiteUrl": "https://www.youtube.com/",
+    "downloadUrl": "https://www.youtube.com/",
+    "googlePlayUrl": "https://play.google.com/store/apps/details?id=com.google.android.youtube",
+    "appStoreUrl": "https://apps.apple.com/us/app/youtube/id544007664?uo=4",
+    "version": "21.50.4",
+    "isFeatured": true
+  },
+  {
+    "id": "app-324684580",
+    "itemType": "app",
+    "title": "Spotify: Music and Podcasts",
+    "developer": "Spotify",
+    "publisher": "Spotify",
+    "releaseDate": "2011-07-14",
+    "description": "With the Spotify app, you can explore an extensive library of music and podcasts for free. Curate the best playlists and stream millions of free songs, albums, and original podcasts on your phone or tablet. Subscribe to Spotify Premium to download and listen offline wherever you are, and unlock our catalog of audiobooks. Why choose Spotify as your go-to music and podcast app? Here, you can: • Listen to over 100 million songs and 6 million podcast titles • Explore our selectio",
+    "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b6/7e/e9/b67ee97c-2d08-5e8d-b010-730e05436421/AppIcon-0-0-1x_U007epad-0-1-0-0-85-220.png/512x512bb.jpg",
+    "coverUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/7a/19/9d/7a199d58-be0e-4ffb-2b02-3925792502ee/IOS_-_6.9_U201d_-__S01_-_EN_U0028US_U0029__U00281_U0029.png/320x480bb.jpg",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/7a/19/9d/7a199d58-be0e-4ffb-2b02-3925792502ee/IOS_-_6.9_U201d_-__S01_-_EN_U0028US_U0029__U00281_U0029.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/22/cd/77/22cd77c0-749a-bc7e-d368-e4649863cc53/IOS_-_6.9_U201d_-__S02_-_EN_U0028US_U0029.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/16/31/45/16314539-f1df-97ad-9983-ad30c3f82505/IOS_-_6.9_U201d_-__S03_-_EN_U0028US_U0029.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d4/2a/f7/d42af7f9-abcf-e5bc-d4c3-c2d5e21fa66c/IOS_-_6.9_U201d_-__S04_-_EN_U0028US_U0029.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/fc/a1/e7/fca1e7b6-5030-f47a-9e2f-e56a2c938d8c/IOS_-_6.9_U201d_-__S05_-_EN_U0028US_U0029.png/320x480bb.jpg"
+    ],
+    "categories": [
+      "Музыка",
+      "Развлечения"
+    ],
+    "genres": [
+      "Music",
+      "Entertainment"
+    ],
+    "isFree": true,
+    "priceUsd": 0,
+    "originalPriceUsd": 0,
+    "discountPercent": 0,
+    "rating": 4.8,
+    "ratingsCount": 43743461,
+    "popularityScore": 1770000,
+    "sizeMb": 327.5,
+    "compatibility": "Android, iOS, Windows, macOS, Linux, Web (iOS 16.1+ / Android 8.0+)",
+    "platforms": [
+      "Android",
+      "iOS",
+      "Windows",
+      "macOS",
+      "Linux",
+      "Web"
+    ],
+    "officialWebsiteUrl": "https://open.spotify.com/",
+    "downloadUrl": "https://www.spotify.com/download/",
+    "googlePlayUrl": "https://play.google.com/store/apps/details?id=com.spotify.music",
+    "appStoreUrl": "https://apps.apple.com/us/app/spotify-music-and-podcasts/id324684580?uo=4",
+    "version": "9.2.10",
+    "isFeatured": true
+  },
+  {
+    "id": "app-985746746",
+    "itemType": "app",
+    "title": "Discord - Talk, Play, Hang Out",
+    "developer": "Discord Inc.",
+    "publisher": "Discord Inc.",
+    "releaseDate": "2015-05-21",
+    "description": "Discord is designed for gaming and great for just chilling with friends or building a community. Customize your own space and gather your friends to talk while playing your favorite games, or just hang out. GROUP CHAT THAT’S ALL FUN & GAMES ∙ Discord is great for playing games and chilling with friends, or even building a worldwide community. Customize your own space to talk, play, and hang out in. MAKE YOUR GROUP CHATS MORE FUN ∙ Create custom emoji, stickers, soundboard eff",
+    "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/56/92/b8/5692b81a-5728-56f5-4329-b50c27c67c5c/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
+    "coverUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/17/6b/df/176bdf6b-a84a-97e9-2234-8e1a1294870b/1242x2208_-_1_GroupChat.png/392x696bb.png",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/17/6b/df/176bdf6b-a84a-97e9-2234-8e1a1294870b/1242x2208_-_1_GroupChat.png/392x696bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/aa/f8/b0/aaf8b04d-aeaf-0c0a-400c-ccfb4814bd8e/1242x2208_-_2_Stream.png/392x696bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/7e/ff/6b/7eff6b74-cd45-783d-6916-c5e5d78b9344/1242x2208_-_3_SeeWhos.png/392x696bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ac/f4/5d/acf45d38-0458-fe1a-fad2-ac27eda22f5b/1242x2208_-_4_HopIn.png/392x696bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/10/e4/8a/10e48a77-0e5b-94b8-35d5-2227676b48dc/1242x2208_-_5_ToDos.png/392x696bb.png"
+    ],
+    "categories": [
+      "Общение",
+      "Социальные сети"
+    ],
+    "genres": [
+      "Social Networking",
+      "Games"
+    ],
+    "isFree": true,
+    "priceUsd": 0,
+    "originalPriceUsd": 0,
+    "discountPercent": 0,
+    "rating": 4.7,
+    "ratingsCount": 3617606,
+    "popularityScore": 1765000,
+    "sizeMb": 218.7,
+    "compatibility": "Android, iOS, Windows, macOS, Linux, Web (iOS 16.0+ / Android 8.0+)",
+    "platforms": [
+      "Android",
+      "iOS",
+      "Windows",
+      "macOS",
+      "Linux",
+      "Web"
+    ],
+    "officialWebsiteUrl": "https://discord.com/",
+    "downloadUrl": "https://discord.com/download",
+    "googlePlayUrl": "https://play.google.com/store/apps/details?id=com.discord",
+    "appStoreUrl": "https://apps.apple.com/us/app/discord-talk-play-hang-out/id985746746?uo=4",
+    "version": "359.0",
+    "isFeatured": true
+  },
+  {
+    "id": "app-585027354",
+    "itemType": "app",
+    "title": "Google Maps",
+    "developer": "Google",
+    "publisher": "Google LLC",
+    "releaseDate": "2012-12-13",
+    "description": "Explore and navigate the world with confidence using Google Maps. Find the best routes with live traffic data and real-time GPS navigation for driving, walking, cycling, and public transport. Discover over 250 million businesses and places - from restaurants and shops to everyday essentials – with photos, reviews, and helpful information. Navigate the world, the way you want: • Get to where you need to go with fuel-efficient route options • Find the best route with real-time,",
+    "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c6/e9/65/c6e9659d-5554-35a8-5b67-d500214c93c3/maps_2025-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-0-0-85-220.png/512x512bb.jpg",
+    "coverUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/de/fa/59/defa59e3-d4d3-3884-3550-f5b66e370972/APP_IPHONE_65-0.png/320x480bb.jpg",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/de/fa/59/defa59e3-d4d3-3884-3550-f5b66e370972/APP_IPHONE_65-0.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/bd/f1/db/bdf1db2e-2770-c448-b6e0-0d491678282e/APP_IPHONE_65-1.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f4/39/68/f4396894-d994-f544-c58b-447fcd66e33f/APP_IPHONE_65-2.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d6/6b/b9/d66bb99f-0f30-4d97-8f38-73474cb563d5/APP_IPHONE_65-3.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f8/73/23/f873230e-4428-42cf-67ab-7ae03bf746be/APP_IPHONE_65-4.png/320x480bb.jpg"
+    ],
+    "categories": [
+      "Инструменты",
+      "Продуктивность"
+    ],
+    "genres": [
+      "Navigation",
+      "Food & Drink"
+    ],
+    "isFree": true,
+    "priceUsd": 0,
+    "originalPriceUsd": 0,
+    "discountPercent": 0,
+    "rating": 4.7,
+    "ratingsCount": 7507979,
+    "popularityScore": 1760000,
+    "sizeMb": 451.7,
+    "compatibility": "Android, iOS, Web (iOS 16.0+ / Android 8.0+)",
+    "platforms": [
+      "Android",
+      "iOS",
+      "Web"
+    ],
+    "officialWebsiteUrl": "https://maps.google.com/",
+    "downloadUrl": "https://www.google.com/maps/about/",
+    "googlePlayUrl": "https://play.google.com/store/apps/details?id=com.google.android.apps.maps",
+    "appStoreUrl": "https://apps.apple.com/us/app/google-maps/id585027354?uo=4",
+    "version": "26.50.1",
+    "isFeatured": true
+  },
+  {
+    "id": "app-535886823",
+    "itemType": "app",
+    "title": "Google Chrome",
+    "developer": "Google",
+    "publisher": "Google LLC",
+    "releaseDate": "2012-06-28",
+    "description": "Chrome helps you do what’s possible on the web. Download the fast, secure browser by Google. GET THE BEST OF GOOGLE IN CHROME • SEARCH WITH GOOGLE - Search and get answers on Google fast. Use your voice to search hands-free. • GOOGLE LENS - Search what you see on your screen or with your camera. • GOOGLE TRANSLATE - Explore the web in 130+ languages. Translate entire sites in one click. BROWSE WITH BEST-IN-CLASS SECURITY • ENHANCED PROTECTION MODE - Browse confidently with th",
+    "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/9d/73/13/9d73139c-5b2b-1196-dfb9-29c1defe095e/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-85-220.png/512x512bb.jpg",
+    "coverUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/85/0e/6c/850e6c73-3997-cb03-aadd-29d67f8586fa/APP_IPHONE_65-0.png/320x480bb.jpg",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/85/0e/6c/850e6c73-3997-cb03-aadd-29d67f8586fa/APP_IPHONE_65-0.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/4e/7d/8f/4e7d8fb6-9525-1436-fb4a-6968593d78e4/APP_IPHONE_65-1.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a7/9f/33/a79f330e-bf10-1f6b-36ad-7f752d0da3c7/APP_IPHONE_65-2.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/98/35/9f/98359f2b-90c3-06c9-5e6d-605777d84b34/APP_IPHONE_65-3.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/79/33/21/793321b8-a2bb-c13d-e631-9056d5680471/APP_IPHONE_65-4.png/320x480bb.jpg"
+    ],
+    "categories": [
+      "Инструменты",
+      "Продуктивность",
+      "Безопасность"
+    ],
+    "genres": [
+      "Utilities",
+      "Productivity"
+    ],
+    "isFree": true,
+    "priceUsd": 0,
+    "originalPriceUsd": 0,
+    "discountPercent": 0,
+    "rating": 4.7,
+    "ratingsCount": 4209359,
+    "popularityScore": 1755000,
+    "sizeMb": 413.1,
+    "compatibility": "Android, iOS, Windows, macOS, Linux (iOS 18.0+ / Android 8.0+)",
+    "platforms": [
+      "Android",
+      "iOS",
+      "Windows",
+      "macOS",
+      "Linux"
+    ],
+    "officialWebsiteUrl": "https://www.google.com/chrome/",
+    "downloadUrl": "https://www.google.com/chrome/",
+    "googlePlayUrl": "https://play.google.com/store/apps/details?id=com.android.chrome",
+    "appStoreUrl": "https://apps.apple.com/us/app/google-chrome/id535886823?uo=4",
+    "version": "160.0.8195.43",
+    "isFeatured": true
+  },
+  {
+    "id": "app-897446215",
+    "itemType": "app",
+    "title": "Canva: AI Video & Photo Editor",
+    "developer": "Canva",
+    "publisher": "Canva Pty Ltd",
+    "releaseDate": "2014-10-15",
+    "description": "DESIGN ANYTHING WITH CANVA Canva is your all-in-one creative app for photos, videos and designs. Edit photos, remove backgrounds, make collages, cut videos and create logos, posters, resumes and presentations – all in one place. No design experience needed – just open the app and start creating. MEET CORA, YOUR NEW CREATIVE AI ASSISTANT IN CANVA It can help you research, write, design, and build your best ideas. Describe what you need in your own words, and get fully editable",
+    "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a2/0e/67/a20e67d1-f489-26da-9adf-dc6aafae93df/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/512x512bb.jpg",
+    "coverUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d1/59/fb/d159fb0a-06bc-a5c3-80ba-16c64de3e3e4/0.png/320x480bb.jpg",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d1/59/fb/d159fb0a-06bc-a5c3-80ba-16c64de3e3e4/0.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/db/d3/5b/dbd35b30-5a4d-ee77-0905-56ff98202883/1.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e7/cf/f4/e7cff428-5586-5eff-a6bf-05e8d3e203ff/2.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d0/c3/f1/d0c3f123-3ed5-ac4c-c062-5fb3b03f17d5/3.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/cf/2e/96/cf2e961e-dfce-3ded-e86e-a6e1bdd4b8e1/4.png/320x480bb.jpg"
+    ],
+    "categories": [
+      "Фотография",
+      "Продуктивность",
+      "Редактирование видео",
+      "Искусственный интеллект"
+    ],
+    "genres": [
+      "Photo & Video",
+      "Productivity"
+    ],
+    "isFree": true,
+    "priceUsd": 0,
+    "originalPriceUsd": 0,
+    "discountPercent": 0,
+    "rating": 4.9,
+    "ratingsCount": 3664951,
+    "popularityScore": 1750000,
+    "sizeMb": 175.2,
+    "compatibility": "Android, iOS, Windows, macOS, Web (iOS 15.4+ / Android 8.0+)",
+    "platforms": [
+      "Android",
+      "iOS",
+      "Windows",
+      "macOS",
+      "Web"
+    ],
+    "officialWebsiteUrl": "https://www.canva.com/",
+    "downloadUrl": "https://www.canva.com/download/windows/",
+    "googlePlayUrl": "https://play.google.com/store/apps/details?id=com.canva.editor",
+    "appStoreUrl": "https://apps.apple.com/us/app/canva-ai-video-photo-editor/id897446215?uo=4",
+    "version": "4.240.0",
+    "isFeatured": true
+  },
+  {
+    "id": "app-1500855883",
+    "itemType": "app",
+    "title": "CapCut: Video & Photo Editor",
+    "developer": "Bytedance Pte. Ltd",
+    "publisher": "BYTEDANCE PTE. LTD.",
+    "releaseDate": "2020-04-14",
+    "description": "CapCut is an all-in-one video editing solution that offers essential editing features, creative effects, AI tools, filters, stickers, and fonts, and a wide range of video templates to empower users to easily create incredible videos regardless of their editing experience. Powerful video maker Got a story to tell or a trend to try? CapCut helps creators shape videos with speed, style, and control. • Trim, split, merge, and arrange clips with ease. • Adjust speed, timing, and t",
+    "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/72/5d/1c/725d1c54-a7c4-931a-8728-b78120a643d2/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+    "coverUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/0f/97/6a/0f976a15-bf3c-2b50-1580-522a28d14eab/1.png/392x696bb.png",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/0f/97/6a/0f976a15-bf3c-2b50-1580-522a28d14eab/1.png/392x696bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d4/7c/30/d47c303c-f52e-0938-006a-c3ed22c8075c/2.png/392x696bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/bb/4a/86/bb4a8623-5e02-8e9e-eb72-35a849e56b57/3.png/392x696bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/90/d5/4b/90d54b90-e0a3-72e4-7e04-f60f498f204e/4.png/392x696bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/bc/8e/33/bc8e3385-04d1-cc3d-a4f7-ff2ab0f91768/5.png/392x696bb.png"
+    ],
+    "categories": [
+      "Редактирование видео",
+      "Видео",
+      "Фотография"
+    ],
+    "genres": [
+      "Photo & Video"
+    ],
+    "isFree": true,
+    "priceUsd": 0,
+    "originalPriceUsd": 0,
+    "discountPercent": 0,
+    "rating": 4.6,
+    "ratingsCount": 1130192,
+    "popularityScore": 1745000,
+    "sizeMb": 829.5,
+    "compatibility": "Android, iOS, Windows, macOS, Web (iOS 15.0+ / Android 8.0+)",
+    "platforms": [
+      "Android",
+      "iOS",
+      "Windows",
+      "macOS",
+      "Web"
+    ],
+    "officialWebsiteUrl": "https://www.capcut.com/",
+    "downloadUrl": "https://www.capcut.com/tools/desktop-video-editor",
+    "googlePlayUrl": "https://play.google.com/store/apps/details?id=com.lemon.lvoverseas",
+    "appStoreUrl": "https://apps.apple.com/us/app/capcut-video-photo-editor/id1500855883?uo=4",
+    "version": "20.6.0",
+    "isFeatured": true
+  },
+  {
+    "id": "app-6448311069",
+    "itemType": "app",
+    "title": "ChatGPT",
+    "developer": "OpenAI OpCo, LLC",
+    "publisher": "OpenAI OpCo, LLC",
+    "releaseDate": "2023-05-18",
+    "description": "Introducing ChatGPT for iOS: OpenAI’s latest advancements at your fingertips. This official app is free, syncs your history across devices, and brings you the latest from OpenAI, including the new image generator. With ChatGPT in your pocket, you’ll find: · Image generation–Generate original images from a description, or transform existing ones with a few simple words. · Voice–Settle a dinner table debate, catch up while driving, or practice a new language. · Photo upload—Sna",
+    "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d7/4d/88/d74d884b-081c-4959-2e9b-8326b767f03b/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/512x512bb.jpg",
+    "coverUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a1/39/1d/a1391d37-04ea-8ead-62eb-d925b773ed4a/1_iPhone.jpg/320x480bb.jpg",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a1/39/1d/a1391d37-04ea-8ead-62eb-d925b773ed4a/1_iPhone.jpg/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/24/88/47/248847d2-af10-20a9-cfd7-42d071b3dd61/2_iPhone.jpg/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ad/c7/1f/adc71f08-c935-fd79-c6c8-e5ba2d690bea/3_iPhone.jpg/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e6/9c/1f/e69c1f77-6eb0-d101-b123-d46d16b419d1/4_iPhone.jpg/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/12/5c/27/125c27ea-cdf2-28d1-0dda-7ebc3a9cae3e/5_iPhone.jpg/320x480bb.jpg"
+    ],
+    "categories": [
+      "Искусственный интеллект",
+      "Продуктивность",
+      "Образование"
+    ],
+    "genres": [
+      "Productivity",
+      "Utilities"
+    ],
+    "isFree": true,
+    "priceUsd": 0,
+    "originalPriceUsd": 0,
+    "discountPercent": 0,
+    "rating": 4.8,
+    "ratingsCount": 13232508,
+    "popularityScore": 1740000,
+    "sizeMb": 333.5,
+    "compatibility": "Android, iOS, Windows, macOS, Web (iOS 18.0+ / Android 8.0+)",
+    "platforms": [
+      "Android",
+      "iOS",
+      "Windows",
+      "macOS",
+      "Web"
+    ],
+    "officialWebsiteUrl": "https://chatgpt.com/",
+    "downloadUrl": "https://openai.com/chatgpt/download/",
+    "googlePlayUrl": "https://play.google.com/store/apps/details?id=com.openai.chatgpt",
+    "appStoreUrl": "https://apps.apple.com/us/app/chatgpt/id6448311069?uo=4",
+    "version": "1.2026.336",
+    "isFeatured": true
+  },
+  {
+    "id": "app-429047995",
+    "itemType": "app",
+    "title": "Pinterest",
+    "developer": "Pinterest, Inc.",
+    "publisher": "Pinterest, Inc.",
+    "releaseDate": "2011-04-28",
+    "description": "Pinterest is a place of endless possibilities. You can: - Discover everyday inspiration - Shop styles you love - Try and learn something new Create boards, save Pins and make collages of all your inspiration. Unlock billions of ideas, from fashion tips and easy recipes to DIY projects and fresh ways to redo your space. Creating the life you love? It's Possible.",
+    "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b7/95/35/b79535c4-01a2-ab9d-db28-b17440a59f18/AppIcon-0-0-1x_U007epad-0-1-0-0-0-85-220.png/512x512bb.jpg",
+    "coverUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/29/2d/51/292d512e-65a2-71c6-ebc0-95306c5b0e01/260630_H2-App-Store-Update_EN_iOSApp_Image-Designed_1320x2868_iPhone-6.9_Holiday_1.png/320x480bb.jpg",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/29/2d/51/292d512e-65a2-71c6-ebc0-95306c5b0e01/260630_H2-App-Store-Update_EN_iOSApp_Image-Designed_1320x2868_iPhone-6.9_Holiday_1.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/1e/e8/4b/1ee84b52-9c1c-b8f5-3cac-3758633720a1/260630_H2-App-Store-Update_EN_iOSApp_Image-Designed_1320x2868_iPhone-6.9_Holiday_2.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b7/ff/97/b7ff979f-e5b3-27ca-44db-d22643178178/260630_H2-App-Store-Update_EN_iOSApp_Image-Designed_1320x2868_iPhone-6.9_Holiday_3.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/82/eb/38/82eb38bf-f8f4-46ff-ac30-a5f258c10cba/260630_H2-App-Store-Update_EN_iOSApp_Image-Designed_1320x2868_iPhone-6.9_Holiday_4.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/92/9d/a7/929da7c2-8ac6-ebf9-a396-3643f66a668a/260630_H2-App-Store-Update_EN_iOSApp_Image-Designed_1320x2868_iPhone-6.9_Holiday_5.png/320x480bb.jpg"
+    ],
+    "categories": [
+      "Социальные сети",
+      "Фотография",
+      "Развлечения"
+    ],
+    "genres": [
+      "Lifestyle",
+      "Photo & Video"
+    ],
+    "isFree": true,
+    "priceUsd": 0,
+    "originalPriceUsd": 0,
+    "discountPercent": 0,
+    "rating": 4.8,
+    "ratingsCount": 5857146,
+    "popularityScore": 1735000,
+    "sizeMb": 485.4,
+    "compatibility": "Android, iOS, Web (iOS 16.0+ / Android 8.0+)",
+    "platforms": [
+      "Android",
+      "iOS",
+      "Web"
+    ],
+    "officialWebsiteUrl": "https://www.pinterest.com/",
+    "downloadUrl": "https://www.pinterest.com/",
+    "googlePlayUrl": "https://play.google.com/store/apps/details?id=com.pinterest",
+    "appStoreUrl": "https://apps.apple.com/us/app/pinterest/id429047995?uo=4",
+    "version": "14.47",
+    "isFeatured": true
+  },
+  {
+    "id": "app-447188370",
+    "itemType": "app",
+    "title": "Snapchat",
+    "developer": "Snap, Inc.",
+    "publisher": "Snap, Inc.",
+    "releaseDate": "2011-07-13",
+    "description": "Snapchat is a fast and fun way to share the moment with your friends and family SNAP • Snapchat opens right to the Camera — just tap to take a photo, or press and hold for video. • Express yourself with Lenses, Filters, Bitmoji and more! • Try out new Lenses daily created by the Snapchat community! CHAT • Stay in touch with friends through live messaging, or share your day with Group Stories. • Video Chat with up to 16 friends at once — you can even use Lenses and Filters whe",
+    "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/01/ea/db/01eadb75-dc27-1b59-eebc-0971f56400af/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
+    "coverUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/bb/4e/cf/bb4ecf68-b806-767b-170d-43b39cf32dbe/762b1643-82ac-445a-8500-c4c4f86102b1_Screenshot1_Snap_USA_Apple_1242x2208.jpg/392x696bb.jpg",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/bb/4e/cf/bb4ecf68-b806-767b-170d-43b39cf32dbe/762b1643-82ac-445a-8500-c4c4f86102b1_Screenshot1_Snap_USA_Apple_1242x2208.jpg/392x696bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a2/21/64/a22164a1-84a1-3622-e2db-b6767ebd0304/370a4e0e-0bcb-42b9-a20c-7aea1c32c1b4_Screenshot2_Chat_USA_Apple_1242x2208.jpg/392x696bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/31/4b/3c/314b3c6f-be9d-ab4f-01f5-bef71ad121bf/1d1c3b41-98d2-4d02-aaa9-7c958a66f5ad_Screenshot3_Lenses_USA_Apple_1242x2208.jpg/392x696bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c3/5e/9b/c35e9b78-5162-6603-4c76-bfad12d76778/8e07cbc2-17c5-4f43-98ea-ad105904f7c2_Screenshot4_Stories_USA_Apple_1242x2208.jpg/392x696bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d7/41/52/d741521a-4b00-8eee-bf3b-04d5c785c48e/611291f2-5d78-402c-a2fd-05feb9d2a5d2_Screenshot5_Spotlight_USA_Apple_1242x2208.jpg/392x696bb.jpg"
+    ],
+    "categories": [
+      "Социальные сети",
+      "Общение",
+      "Фотография"
+    ],
+    "genres": [
+      "Photo & Video",
+      "Social Networking"
+    ],
+    "isFree": true,
+    "priceUsd": 0,
+    "originalPriceUsd": 0,
+    "discountPercent": 0,
+    "rating": 4.5,
+    "ratingsCount": 6175981,
+    "popularityScore": 1730000,
+    "sizeMb": 411.9,
+    "compatibility": "Android, iOS, Web (iOS 15.0+ / Android 8.0+)",
+    "platforms": [
+      "Android",
+      "iOS",
+      "Web"
+    ],
+    "officialWebsiteUrl": "https://www.snapchat.com/",
+    "downloadUrl": "https://www.snapchat.com/download",
+    "googlePlayUrl": "https://play.google.com/store/apps/details?id=com.snapchat.android",
+    "appStoreUrl": "https://apps.apple.com/us/app/snapchat/id447188370?uo=4",
+    "version": "14.37.0.55",
+    "isFeatured": true
+  },
+  {
+    "id": "app-546505307",
+    "itemType": "app",
+    "title": "Zoom Workplace",
+    "developer": "Zoom Communications, Inc.",
+    "publisher": "Zoom Communications, Inc.",
+    "releaseDate": "2012-08-15",
+    "description": "Zoom Workplace helps you streamline your day and collaborate effortlessly with the power of AI. Zoom Workplace brings video meetings, chat, phone, appointment scheduler, email, and collaborative documents together in a single app. With Zoom AI built in to help you take notes, summarize, write, and organize, you can get more done without the busy work.* Power Your Work with AI • Capture every conversation: Whether you're hosting or joining, My Notes can automatically take note",
+    "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/8e/8d/83/8e8d8334-d896-6873-9823-8a7ac6d41b3d/AppIcon-0-0-1x_U007epad-0-1-0-0-85-220.png/512x512bb.jpg",
+    "coverUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b3/45/16/b345168b-c8f3-e51b-5406-bc453d7a66cf/01_intro__U005ben_U005d_iphone69.jpg/320x480bb.jpg",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b3/45/16/b345168b-c8f3-e51b-5406-bc453d7a66cf/01_intro__U005ben_U005d_iphone69.jpg/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/17/61/f8/1761f814-8a93-5bc7-b87c-6f7ef76937ff/02_ai__U005ben_U005d_iphone69.jpg/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a1/2c/d5/a12cd50d-3736-c865-868a-f5a3d5e32924/03_my-notes__U005ben_U005d_iphone69.jpg/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f4/cd/47/f4cd476c-5917-49ba-7ba8-875afe46280b/04_meetings__U005ben_U005d_iphone69.jpg/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/69/84/70/698470c6-0524-7509-52a7-2fe1475f2b35/05_chat__U005ben_U005d_iphone69.jpg/320x480bb.jpg"
+    ],
+    "categories": [
+      "Общение",
+      "Продуктивность",
+      "Образование"
+    ],
+    "genres": [
+      "Business",
+      "Productivity"
+    ],
+    "isFree": true,
+    "priceUsd": 0,
+    "originalPriceUsd": 0,
+    "discountPercent": 0,
+    "rating": 4.7,
+    "ratingsCount": 3289494,
+    "popularityScore": 1725000,
+    "sizeMb": 466.7,
+    "compatibility": "Android, iOS, Windows, macOS, Linux, Web (iOS 15.0+ / Android 8.0+)",
+    "platforms": [
+      "Android",
+      "iOS",
+      "Windows",
+      "macOS",
+      "Linux",
+      "Web"
+    ],
+    "officialWebsiteUrl": "https://zoom.us/",
+    "downloadUrl": "https://zoom.us/download",
+    "googlePlayUrl": "https://play.google.com/store/apps/details?id=us.zoom.videomeetings",
+    "appStoreUrl": "https://apps.apple.com/us/app/zoom-workplace/id546505307?uo=4",
+    "version": "7.2.6",
+    "isFeatured": true
+  },
+  {
+    "id": "app-586447913",
+    "itemType": "app",
+    "title": "Microsoft Word",
+    "developer": "Microsoft Corporation",
+    "publisher": "Microsoft Corporation",
+    "releaseDate": "2014-03-27",
+    "description": "Send, open and edit Office files from your mobile with the full power of Microsoft’s word-processing tools. Whether you're a writer, freelancer, student or project manager, Word moves with you. Enhance your writing with Copilot in Word when signed in with your Microsoft 365 subscription.* Draft, edit, collaborate, and share with confidence – anytime, anywhere. Create impactful blogs, proposals, CVs, branding materials and more. Customise every document with rich formatting op",
+    "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/63/6b/23/636b2381-7b97-93fd-61cf-3c1a63e2c2b1/AppIcon-0-0-1x_U007epad-0-1-0-0-sRGB-0-0-0-85-220.png/512x512bb.jpg",
+    "coverUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/9d/17/5e/9d175e4d-cc99-4adb-2d65-77c4120a1f42/iOS_AS_1260x2736_Hero.png/320x480bb.jpg",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/9d/17/5e/9d175e4d-cc99-4adb-2d65-77c4120a1f42/iOS_AS_1260x2736_Hero.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/9f/7e/bd/9f7ebde5-c40b-3ba0-b985-591bc221bfd3/iOS_AS_1260x2736_Value_1.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a9/b5/49/a9b5495b-5165-d12a-215d-ea0c8d41a17a/iOS_AS_1260x2736_Value_2.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/5d/e7/51/5de75199-55d2-df77-b67d-d3dc45e9e95a/iOS_AS_1260x2736_Value_3.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/1e/93/e6/1e93e6b8-87e1-39f6-e222-a9578ef53961/iOS_AS_1260x2736_Value_4.png/320x480bb.jpg"
+    ],
+    "categories": [
+      "Продуктивность",
+      "Образование",
+      "Инструменты"
+    ],
+    "genres": [
+      "Productivity"
+    ],
+    "isFree": true,
+    "priceUsd": 0,
+    "originalPriceUsd": 0,
+    "discountPercent": 0,
+    "rating": 4.7,
+    "ratingsCount": 3087934,
+    "popularityScore": 1720000,
+    "sizeMb": 535.6,
+    "compatibility": "Android, iOS, Windows, macOS, Web (iOS 26.0+ / Android 8.0+)",
+    "platforms": [
+      "Android",
+      "iOS",
+      "Windows",
+      "macOS",
+      "Web"
+    ],
+    "officialWebsiteUrl": "https://www.microsoft.com/microsoft-365/word",
+    "downloadUrl": "https://www.microsoft.com/microsoft-365/word",
+    "googlePlayUrl": "https://play.google.com/store/apps/details?id=com.microsoft.office.word",
+    "appStoreUrl": "https://apps.apple.com/us/app/microsoft-word/id586447913?uo=4",
+    "version": "2.118",
+    "isFeatured": true
+  },
+  {
+    "id": "app-586683407",
+    "itemType": "app",
+    "title": "Microsoft Excel",
+    "developer": "Microsoft Corporation",
+    "publisher": "Microsoft Corporation",
+    "releaseDate": "2014-03-27",
+    "description": "Review files and run data analysis on the go. Customise tables the way you want with robust formatting tools and great features. Excel lets you build your spreadsheet to meet your specific needs. Get the power of AI with Copilot in your favourite apps when you sign in with your Microsoft 365 subscription. Create templates, edit spreadsheets, organise charts and share with ease when you download Microsoft Excel. Tables and Spreadsheets: Create, Calculate and Analyse • Jump-sta",
+    "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/1f/cb/82/1fcb82cb-4536-3ab8-f748-dfdcd7a4deaf/AppIcon-0-0-1x_U007epad-0-1-0-0-sRGB-0-0-0-85-220.png/512x512bb.jpg",
+    "coverUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/3b/83/9a/3b839af3-068c-79d2-d064-c5e98688308a/iOS_AS_iPhone_6.5_Value_1.png/320x480bb.jpg",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/3b/83/9a/3b839af3-068c-79d2-d064-c5e98688308a/iOS_AS_iPhone_6.5_Value_1.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d8/ca/84/d8ca843a-954b-9c13-d935-ad9600228265/iOS_AS_iPhone_6.5_Value_2.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/4b/b2/f7/4bb2f777-8933-f828-ae6a-b97698a9a784/iOS_AS_iPhone_6.5_Value_3.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/88/59/42/8859426c-cf78-4dbf-e78d-a4ba46c81548/iOS_AS_iPhone_6.5_Value_4.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/eb/37/96/eb3796a6-7587-846e-4ee7-c5e30bf8a0d2/iOS_AS_iPhone_6.5_Value_5.png/320x480bb.jpg"
+    ],
+    "categories": [
+      "Продуктивность",
+      "Финансы",
+      "Инструменты"
+    ],
+    "genres": [
+      "Productivity"
+    ],
+    "isFree": true,
+    "priceUsd": 0,
+    "originalPriceUsd": 0,
+    "discountPercent": 0,
+    "rating": 4.7,
+    "ratingsCount": 1506662,
+    "popularityScore": 1715000,
+    "sizeMb": 466.6,
+    "compatibility": "Android, iOS, Windows, macOS, Web (iOS 26.0+ / Android 8.0+)",
+    "platforms": [
+      "Android",
+      "iOS",
+      "Windows",
+      "macOS",
+      "Web"
+    ],
+    "officialWebsiteUrl": "https://www.microsoft.com/microsoft-365/excel",
+    "downloadUrl": "https://www.microsoft.com/microsoft-365/excel",
+    "googlePlayUrl": "https://play.google.com/store/apps/details?id=com.microsoft.office.excel",
+    "appStoreUrl": "https://apps.apple.com/us/app/microsoft-excel/id586683407?uo=4",
+    "version": "2.118",
+    "isFeatured": true
+  },
+  {
+    "id": "app-507874739",
+    "itemType": "app",
+    "title": "Google Drive",
+    "developer": "Google",
+    "publisher": "Google LLC",
+    "releaseDate": "2012-06-28",
+    "description": "Google Drive lets you securely store, intelligently organize and collaborate on files and folders from anywhere, on any device. With Drive, you can: • Safely store and access your files anywhere • Edit and store 100+ file types, including PDFs, Office files, videos and more • Scan and upload paper documents using your device’s camera • Quickly access recent and important files • Search for files by name and content • Filter files by type, last modified date and more • Share a",
+    "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/97/a8/1a/97a81a80-725d-978f-0291-99ec770c9f05/drive_2026_ios-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-0-0-85-220.png/512x512bb.jpg",
+    "coverUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/4a/65/52/4a655205-f002-68ad-20ed-f3276253679b/APP_IPHONE_65-1.png/320x480bb.jpg",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/4a/65/52/4a655205-f002-68ad-20ed-f3276253679b/APP_IPHONE_65-1.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/4a/96/7e/4a967ed3-2f48-ce58-7142-9687e5a68a6d/APP_IPHONE_65-2.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d8/f0/89/d8f08971-421a-b1db-49dd-6ebe1f472cdb/APP_IPHONE_65-3.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/52/03/c7/5203c70e-6558-c2d6-b0eb-946e05d8ca4f/APP_IPHONE_65-4.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/89/ad/15/89ad1557-5cc8-fae0-e093-e1991020d56f/APP_IPHONE_65-5.png/320x480bb.jpg"
+    ],
+    "categories": [
+      "Продуктивность",
+      "Инструменты",
+      "Безопасность"
+    ],
+    "genres": [
+      "Productivity"
+    ],
+    "isFree": true,
+    "priceUsd": 0,
+    "originalPriceUsd": 0,
+    "discountPercent": 0,
+    "rating": 4.8,
+    "ratingsCount": 7999395,
+    "popularityScore": 1710000,
+    "sizeMb": 464.2,
+    "compatibility": "Android, iOS, Windows, macOS, Web (iOS 17.0+ / Android 8.0+)",
+    "platforms": [
+      "Android",
+      "iOS",
+      "Windows",
+      "macOS",
+      "Web"
+    ],
+    "officialWebsiteUrl": "https://drive.google.com/",
+    "downloadUrl": "https://www.google.com/drive/download/",
+    "googlePlayUrl": "https://play.google.com/store/apps/details?id=com.google.android.apps.docs",
+    "appStoreUrl": "https://apps.apple.com/us/app/google-drive/id507874739?uo=4",
+    "version": "4.2650.41400",
+    "isFeatured": true
+  },
+  {
+    "id": "app-570060128",
+    "itemType": "app",
+    "title": "Duolingo: Learn Languages",
+    "developer": "Duolingo",
+    "publisher": "Duolingo, Inc",
+    "releaseDate": "2012-11-13",
+    "description": "Learn a new language, chess & more with the world's most downloaded education app! Duolingo is the fun, free app for learning 40+ languages through quick, bite-sized lessons. Practice speaking, reading, listening & writing to build your vocabulary & grammar skills. Designed by learning experts & loved by hundreds of millions worldwide, our lessons make learning effective & fun and help you prepare for real conversations in Spanish, French, Japanese, Korean, Chinese, Italian, ",
+    "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/12/75/94/127594ad-5261-7242-aa9f-1b8bddcec173/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+    "coverUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d3/07/93/d307939e-2439-5535-e258-c56e6fd05a56/01__U00281_U0029.jpg/320x480bb.jpg",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d3/07/93/d307939e-2439-5535-e258-c56e6fd05a56/01__U00281_U0029.jpg/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/2a/b8/98/2ab89876-ed27-710e-47fd-6201c14004e3/V2_iOS6.5_02.jpg/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f1/f5/09/f1f50980-9d40-18e4-05aa-9971c0026737/V2_iOS6.5_03.jpg/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/16/46/cc/1646ccc8-12da-bc06-b3ea-29ab8ae23dcb/V2_iOS6.5_04.jpg/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/86/c6/b0/86c6b0da-246f-64fe-e75d-b58f200da70e/V2_iOS6.5_05.jpg/320x480bb.jpg"
+    ],
+    "categories": [
+      "Образование",
+      "Развлечения"
+    ],
+    "genres": [
+      "Education",
+      "Social Networking"
+    ],
+    "isFree": true,
+    "priceUsd": 0,
+    "originalPriceUsd": 0,
+    "discountPercent": 0,
+    "rating": 4.7,
+    "ratingsCount": 5700842,
+    "popularityScore": 1705000,
+    "sizeMb": 466.9,
+    "compatibility": "Android, iOS, Web (iOS 18.0+ / Android 8.0+)",
+    "platforms": [
+      "Android",
+      "iOS",
+      "Web"
+    ],
+    "officialWebsiteUrl": "https://www.duolingo.com/",
+    "downloadUrl": "https://www.duolingo.com/",
+    "googlePlayUrl": "https://play.google.com/store/apps/details?id=com.duolingo",
+    "appStoreUrl": "https://apps.apple.com/us/app/duolingo-learn-languages/id570060128?uo=4",
+    "version": "7.152.1",
+    "isFeatured": true
+  },
+  {
+    "id": "app-284993459",
+    "itemType": "app",
+    "title": "Shazam: Find Music & Concerts",
+    "developer": "Apple",
+    "publisher": "Apple Inc.",
+    "releaseDate": "2019-02-09",
+    "description": "\"What's that song? Shazam will instantly identify music playing around you or in apps like TikTok, Instagram, YouTube & Snapchat. Discover concerts near you, song lyrics, videos & more. With tens of millions of daily users, Shazam is trusted by music lovers worldwide. Shazam has thousands of five star reviews and is a top rated music app. \"\"Shazam is a gift... a game changer\"\" - Pharrell Williams, GQ \"\"I don't know how we ever survived before Shazam\"\" - Marshmello “Shazam is ",
+    "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/34/ec/0e/34ec0e1f-5393-e2da-b488-b5ad48d46204/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+    "coverUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b1/97/8d/b1978d52-ee93-d24c-f441-5d898ee88be8/5501be85-e15d-41c5-8128-f941d0462865_en-US_1.First_Screen.png/392x696bb.png",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b1/97/8d/b1978d52-ee93-d24c-f441-5d898ee88be8/5501be85-e15d-41c5-8128-f941d0462865_en-US_1.First_Screen.png/392x696bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/22/d3/c7/22d3c776-58c4-13fb-a132-4af0cbeb3bdb/b772946c-7391-483b-9702-bdb275b1ac76_en-US_2.Track_Page.png/392x696bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d8/eb/f9/d8ebf938-977e-e291-02b7-22a33873ab98/c702f8ca-0273-4d37-bb30-02dfa4a7b0ce_en-US_3.Concerts_5.5.png/392x696bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a0/ab/c1/a0abc172-71cc-3003-a333-d06439997dfe/d5f4e358-1ad8-432b-b376-5faf299be15f_en-US_3.Lyrics.png/392x696bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/3f/35/82/3f35822d-dfb2-70c6-fffc-57f33bbc7bd9/c50474ca-0ff1-48ba-9f8a-c3e2fa53bde9_en-US_4.Highlights.png/392x696bb.png"
+    ],
+    "categories": [
+      "Музыка",
+      "Инструменты",
+      "Развлечения"
+    ],
+    "genres": [
+      "Music",
+      "Entertainment"
+    ],
+    "isFree": true,
+    "priceUsd": 0,
+    "originalPriceUsd": 0,
+    "discountPercent": 0,
+    "rating": 4.9,
+    "ratingsCount": 8921826,
+    "popularityScore": 1700000,
+    "sizeMb": 56.1,
+    "compatibility": "Android, iOS, macOS, Web (iOS 18.0+ / Android 8.0+)",
+    "platforms": [
+      "Android",
+      "iOS",
+      "macOS",
+      "Web"
+    ],
+    "officialWebsiteUrl": "https://www.shazam.com/",
+    "downloadUrl": "https://www.shazam.com/apps",
+    "googlePlayUrl": "https://play.google.com/store/apps/details?id=com.shazam.android",
+    "appStoreUrl": "https://apps.apple.com/us/app/shazam-find-music-concerts/id284993459?uo=4",
+    "version": "27.4",
+    "isFeatured": true
+  },
+  {
+    "id": "app-6477489729",
+    "itemType": "app",
+    "title": "Google Gemini",
+    "developer": "Google",
+    "publisher": "Google LLC",
+    "releaseDate": "2024-11-13",
+    "description": "From your morning commute to late-night deep dives, Google Gemini is your personal, proactive and powerful AI assistant. Now, in one continuous chat to get more done, faster. WHY USERS LOVE GEMINI • Our latest models unlock a new world of productivity and creativity. • Solve complex workflows, write advanced code, and analyze data easily with Google’s newest frontier model. • Talk things out with Gemini Live: Brainstorm in real time or share your screen/camera to discuss exac",
+    "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/fd/ff/21/fdff21b4-b14d-f50b-98c8-e8118f6536e2/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-0-0-85-220.png/512x512bb.jpg",
+    "coverUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/45/70/f2/4570f284-db95-48de-dcc3-fbf7027f9cd7/APP_IPHONE_65-0.png/320x480bb.jpg",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/45/70/f2/4570f284-db95-48de-dcc3-fbf7027f9cd7/APP_IPHONE_65-0.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a0/bf/35/a0bf3542-ba74-cbbc-79ba-a319924bc503/APP_IPHONE_65-1.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/13/6c/8c/136c8cd3-0628-1a91-fdca-30a8337eda12/APP_IPHONE_65-3.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/0c/17/e9/0c17e9d2-077d-3dfe-0297-9d46ab5d0275/APP_IPHONE_65-0.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/1c/fe/f1/1cfef174-a053-b399-eff4-afc48279fc6b/APP_IPHONE_65-4.png/320x480bb.jpg"
+    ],
+    "categories": [
+      "Искусственный интеллект",
+      "Продуктивность"
+    ],
+    "genres": [
+      "Productivity",
+      "Utilities"
+    ],
+    "isFree": true,
+    "priceUsd": 0,
+    "originalPriceUsd": 0,
+    "discountPercent": 0,
+    "rating": 4.7,
+    "ratingsCount": 2573454,
+    "popularityScore": 800000,
+    "sizeMb": 402.3,
+    "compatibility": "Android, iOS (iOS 18.2+ / Android 8.0+)",
+    "platforms": [
+      "Android",
+      "iOS"
+    ],
+    "officialWebsiteUrl": "https://gemini.google.com/",
+    "downloadUrl": "https://gemini.google.com/",
+    "googlePlayUrl": "https://play.google.com/store/apps/details?id=com.google.android.apps.bard",
+    "appStoreUrl": "https://apps.apple.com/us/app/google-gemini/id6477489729?uo=4",
+    "version": "1.2026.4970303",
+    "isFeatured": false
+  },
+  {
+    "id": "app-541164041",
+    "itemType": "app",
+    "title": "Microsoft Copilot",
+    "developer": "Microsoft Corporation",
+    "publisher": "Microsoft Corporation",
+    "releaseDate": "2013-06-14",
+    "description": "The Microsoft Copilot app is the AI built for work. Copilot helps you keep your work moving, from early ideas to finished documents, presentations, and more. Whether you're creating content, managing projects, organizing your day, or finding information, Copilot helps you get more done from one place. Copilot connects to Word, Excel, PowerPoint, Outlook, Teams, and more, bringing the files and information you use into one place. Create polished documents, presentations, and s",
+    "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/9b/54/62/9b546240-d94f-f6e6-e79e-033179604e99/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-0-85-220.png/512x512bb.jpg",
+    "coverUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/33/01/13/3301130b-6385-c27a-b0eb-c1b6729e119b/iphone_1_1320x2868.png/320x480bb.jpg",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/33/01/13/3301130b-6385-c27a-b0eb-c1b6729e119b/iphone_1_1320x2868.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/3c/5d/d9/3c5dd96b-042f-5818-eee8-6364eb268336/Screen_02_1320x2868.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/7a/66/79/7a667968-a8b1-1bfc-1350-e7401f9a83cc/Screen_03_1320x2868.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ab/34/f1/ab34f188-e41f-1340-bf99-73880c94bf1c/iphone_4_1320x2868.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b2/8b/cf/b28bcfe0-3f51-ab4e-0cb2-ef97b52895f8/sceenshot_05.png/320x480bb.jpg"
+    ],
+    "categories": [
+      "Искусственный интеллект",
+      "Продуктивность"
+    ],
+    "genres": [
+      "Productivity",
+      "Business"
+    ],
+    "isFree": true,
+    "priceUsd": 0,
+    "originalPriceUsd": 0,
+    "discountPercent": 0,
+    "rating": 4.7,
+    "ratingsCount": 1414600,
+    "popularityScore": 800000,
+    "sizeMb": 626.5,
+    "compatibility": "Android, iOS (iOS 26.0+ / Android 8.0+)",
+    "platforms": [
+      "Android",
+      "iOS"
+    ],
+    "officialWebsiteUrl": "https://copilot.microsoft.com/",
+    "downloadUrl": "https://copilot.microsoft.com/",
+    "googlePlayUrl": "https://play.google.com/store/apps/details?id=com.microsoft.copilot",
+    "appStoreUrl": "https://apps.apple.com/us/app/microsoft-copilot/id541164041?uo=4",
+    "version": "2.120",
+    "isFeatured": false
+  },
+  {
+    "id": "app-1064216828",
+    "itemType": "app",
+    "title": "Reddit",
+    "developer": "REDDIT, INC.",
+    "publisher": "REDDIT, INC.",
+    "releaseDate": "2016-04-07",
+    "description": "Reddit is where millions of real people gather to talk, ask and debate across 100,000+ communities, from breaking news and sports to gaming, finance, and every hobby in between. Trending topics, deep-dive discussions and comment threads where real people go deeper than you'd expect on the stuff they love. Whatever you're into, there's a community that gets it. What can you do on Reddit? Reddit is built around communities, or subreddits, which are forums where real people post",
+    "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e5/5b/6d/e55b6d86-23c9-7992-737a-b56a9f591a58/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
+    "coverUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c4/47/95/c4479553-2e99-a3a4-e787-54ace161bbe3/375c47d8-0adc-4e6d-8b1f-63cad0fd81cd_Reddit_SS_Brand_Update_Colorful_Set_5.5_1.png/392x696bb.png",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c4/47/95/c4479553-2e99-a3a4-e787-54ace161bbe3/375c47d8-0adc-4e6d-8b1f-63cad0fd81cd_Reddit_SS_Brand_Update_Colorful_Set_5.5_1.png/392x696bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/34/ce/ad/34ceadaf-e0d0-7dbd-4ef6-08b858ea991b/b58a74df-0fe7-4816-be96-153438344906_Reddit_SS_Brand_Update_Colorful_Set_5.5_2.png/392x696bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c0/09/94/c009944e-5b47-54c7-2656-c6999e538df7/aa03a0e1-d00d-42ae-ba45-f419bbc04c70_Reddit_SS_Brand_Update_Colorful_Set_5.5_3.png/392x696bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/3c/4c/0a/3c4c0aee-8e3f-e730-2d94-e9dcda2cab30/c754066e-6338-43b4-8b15-b995646437f9_Reddit_SS_Brand_Update_Colorful_Set_5.5_4.png/392x696bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/42/14/f4/4214f47e-3e90-3b67-cf67-893bd14bbf8e/a73f6e8d-ba7d-4d90-b411-acab9fb721ac_Reddit_SS_Brand_Update_Colorful_Set_5.5_5.jpg/392x696bb.jpg"
+    ],
+    "categories": [
+      "Социальные сети",
+      "Развлечения",
+      "Общение"
+    ],
+    "genres": [
+      "News",
+      "Social Networking"
+    ],
+    "isFree": true,
+    "priceUsd": 0,
+    "originalPriceUsd": 0,
+    "discountPercent": 0,
+    "rating": 4.8,
+    "ratingsCount": 3538503,
+    "popularityScore": 800000,
+    "sizeMb": 484.3,
+    "compatibility": "Android, iOS (iOS 16.0+ / Android 8.0+)",
+    "platforms": [
+      "Android",
+      "iOS"
+    ],
+    "officialWebsiteUrl": "https://www.reddit.com/",
+    "downloadUrl": "https://www.reddit.com/",
+    "googlePlayUrl": "https://play.google.com/store/apps/details?id=com.reddit.frontpage",
+    "appStoreUrl": "https://apps.apple.com/us/app/reddit/id1064216828?uo=4",
+    "version": "2026.50.0",
+    "isFeatured": false
+  },
+  {
+    "id": "app-6446901002",
+    "itemType": "app",
+    "title": "Threads",
+    "developer": "Instagram, Inc.",
+    "publisher": "Instagram, Inc.",
+    "releaseDate": "2023-07-05",
+    "description": "Discover new perspectives and connect through conversation on Threads. See what people are talking about right now—from niche interests to big moments. With communities, you can find people who also care about your interests on Threads. Reply, listen, share or just follow along. Here’s what you can do on Threads: ■ Start a thread, share your take Have something on your mind? Take it to Threads. Share a thought, ask a question or open up a conversation. There’s more than one w",
+    "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/42/39/5f/42395f1e-b9ea-7d8f-6795-35f45885f59c/Prod-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-85-220.png/512x512bb.jpg",
+    "coverUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/17/b7/61/17b7619c-861a-32c3-be64-48cfae64c0e7/01_iOS-1242x2688-Join-the-conversation_en_US.png/320x480bb.jpg",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/17/b7/61/17b7619c-861a-32c3-be64-48cfae64c0e7/01_iOS-1242x2688-Join-the-conversation_en_US.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/be/48/c6/be48c6d7-312e-fa6c-4a42-dc310f5ba99a/02_iOS-1242x2688-Discover-new-takes_en_US.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/8d/73/ac/8d73ac16-d1c2-1354-b08e-ddfbe37447e6/03_iOS-1242x2688-Find-your-community_en_US.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a8/74/a1/a874a1a7-d391-7337-973b-489c14e4b49e/06_iOS-1242x2688-Connect-over-chat_en_US.jpg/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ab/75/d3/ab75d31d-9651-ddd9-7ddb-9874e143d834/04_iOS-1242x2688-See-what_s-happening-now_en_US.png/320x480bb.jpg"
+    ],
+    "categories": [
+      "Социальные сети",
+      "Общение"
+    ],
+    "genres": [
+      "Social Networking",
+      "Entertainment"
+    ],
+    "isFree": true,
+    "priceUsd": 0,
+    "originalPriceUsd": 0,
+    "discountPercent": 0,
+    "rating": 4.6,
+    "ratingsCount": 2440512,
+    "popularityScore": 800000,
+    "sizeMb": 269.2,
+    "compatibility": "Android, iOS (iOS 16.3+ / Android 8.0+)",
+    "platforms": [
+      "Android",
+      "iOS"
+    ],
+    "officialWebsiteUrl": "https://www.threads.net/",
+    "downloadUrl": "https://www.threads.net/",
+    "googlePlayUrl": "https://play.google.com/store/apps/details?id=com.instagram.barcelona",
+    "appStoreUrl": "https://apps.apple.com/us/app/threads/id6446901002?uo=4",
+    "version": "459.0",
+    "isFeatured": false
+  },
+  {
+    "id": "app-874139669",
+    "itemType": "app",
+    "title": "Signal - Private Messenger",
+    "developer": "Signal Messenger, LLC",
+    "publisher": "Signal Messenger, LLC",
+    "releaseDate": "2014-07-29",
+    "description": "Signal is a messaging app with privacy at its core. It is free and easy to use, with strong end-to-end encryption that keeps your communication completely private. • Send texts, voice messages, photos, videos, GIFs, and files for free. Signal uses your phone’s data connection, so you avoid SMS and MMS fees. • Call your friends with crystal-clear encrypted voice and video calls. Group calls supported for up to 50 people. • Stay connected with group chats up to 1,000 people. Co",
+    "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/55/6f/07/556f077d-858a-71f7-256f-c79c61694d55/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-0-85-220.png/512x512bb.jpg",
+    "coverUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c6/82/c7/c682c7bb-cd49-68fc-2b4b-cf6c10e74af5/5.5_Privacy.png/392x696bb.png",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c6/82/c7/c682c7bb-cd49-68fc-2b4b-cf6c10e74af5/5.5_Privacy.png/392x696bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a0/23/2c/a0232c81-835f-b7a4-e593-c8a83f75d3a4/5.5_DisappearingMessages.png/392x696bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/14/b9/41/14b94121-3fed-bb43-f703-80fe99fadc02/5.5_VideoCalling.png/392x696bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/6e/05/4e/6e054ef4-57c2-30cc-0ab9-f8f0ad4f1440/5.5_Stories.png/392x696bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/dc/11/5d/dc115d58-002e-d17f-783e-768f658b40c4/5.5_Multimedia.png/392x696bb.png"
+    ],
+    "categories": [
+      "Общение",
+      "Безопасность"
+    ],
+    "genres": [
+      "Social Networking",
+      "Utilities"
+    ],
+    "isFree": true,
+    "priceUsd": 0,
+    "originalPriceUsd": 0,
+    "discountPercent": 0,
+    "rating": 4.7,
+    "ratingsCount": 1130149,
+    "popularityScore": 800000,
+    "sizeMb": 244.4,
+    "compatibility": "Android, iOS (iOS 15.0+ / Android 8.0+)",
+    "platforms": [
+      "Android",
+      "iOS"
+    ],
+    "officialWebsiteUrl": "https://signal.org/",
+    "downloadUrl": "https://signal.org/download/",
+    "googlePlayUrl": "https://play.google.com/store/apps/details?id=org.thoughtcrime.securesms",
+    "appStoreUrl": "https://apps.apple.com/us/app/signal-private-messenger/id874139669?uo=4",
+    "version": "8.41",
+    "isFeatured": false
+  },
+  {
+    "id": "app-1113153706",
+    "itemType": "app",
+    "title": "Microsoft Teams",
+    "developer": "Microsoft Corporation",
+    "publisher": "Microsoft Corporation",
+    "releaseDate": "2016-11-02",
+    "description": "Whether you’re connecting with your community for an upcoming activity or working with teammates on a project, Microsoft Teams helps bring people together so that they can get things done. It’s the only app that has communities, events, chats, channels, meetings, storage, tasks, and calendars in one place—so you can easily connect and manage access to information. Get your community, family, friends, or workmates together to accomplish tasks, share ideas, and make plans. Join",
+    "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/40/73/a4/4073a4e1-87c4-947a-b037-15d54dafea1a/AppIcon-0-0-1x_U007epad-0-1-0-0-85-220.png/512x512bb.jpg",
+    "coverUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/73/19/c2/7319c2a6-dcab-5088-e8a3-01c4eb80b4dc/0_APP_IPHONE.png/320x480bb.jpg",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/73/19/c2/7319c2a6-dcab-5088-e8a3-01c4eb80b4dc/0_APP_IPHONE.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/fb/94/4a/fb944a20-208a-0dc4-a94a-91436f5da429/1_APP_IPHONE.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/71/d1/71/71d17170-fa7a-aead-db38-97e98e72d103/2_APP_IPHONE.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c1/a4/a2/c1a4a280-2c8a-957b-5449-4d38d38babf3/3_APP_IPHONE.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/23/29/11/2329112e-7a12-3815-9cd6-a7e073504c0b/4_APP_IPHONE.png/320x480bb.jpg"
+    ],
+    "categories": [
+      "Общение",
+      "Продуктивность"
+    ],
+    "genres": [
+      "Business",
+      "Productivity"
+    ],
+    "isFree": true,
+    "priceUsd": 0,
+    "originalPriceUsd": 0,
+    "discountPercent": 0,
+    "rating": 4.8,
+    "ratingsCount": 3390835,
+    "popularityScore": 800000,
+    "sizeMb": 531.3,
+    "compatibility": "Android, iOS (iOS 18.0+ / Android 8.0+)",
+    "platforms": [
+      "Android",
+      "iOS"
+    ],
+    "officialWebsiteUrl": "https://www.microsoft.com/microsoft-teams/",
+    "downloadUrl": "https://www.microsoft.com/microsoft-teams/download-app",
+    "googlePlayUrl": "https://play.google.com/store/apps/details?id=com.microsoft.teams",
+    "appStoreUrl": "https://apps.apple.com/us/app/microsoft-teams/id1113153706?uo=4",
+    "version": "8.22.1",
+    "isFeatured": false
+  },
+  {
+    "id": "app-382617920",
+    "itemType": "app",
+    "title": "Rakuten Viber Messenger",
+    "developer": "Viber Media SARL.",
+    "publisher": "Viber Media SARL.",
+    "releaseDate": "2010-12-02",
+    "description": "Rakuten Viber is a secure, fun, and exciting messaging and calling app, connecting over a billion people worldwide! You can do it all with Rakuten Viber: group chats, disappearing messages, reminders, and more: Send messages for free Staying in touch has never been easier. Send a free text, photo, sticker, GIF, voice or video message, along with many other types of files. Make free audio and video calls Enjoy unlimited Viber-to-Viber calls to anyone in the world for free. You",
+    "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/87/f1/56/87f15658-1489-0338-f653-fdd4f317b526/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-0-85-220.png/512x512bb.jpg",
+    "coverUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/60/61/d4/6061d428-5d45-1006-10b1-124ab71579ce/34e2262c-bd73-4c44-9b2e-52e4910285a1_Viber_AS_English_1242x2208_Screen1.jpg/392x696bb.jpg",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/60/61/d4/6061d428-5d45-1006-10b1-124ab71579ce/34e2262c-bd73-4c44-9b2e-52e4910285a1_Viber_AS_English_1242x2208_Screen1.jpg/392x696bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/1b/5a/ef/1b5aefb6-77bb-a91a-b404-a5b67a1f695e/b5b18f8f-a611-44a4-9c98-29379e78ddd5_4.2__U00285.5_U0029.png/392x696bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e6/8b/96/e68b9653-5791-49f2-15cf-2870da7481b0/8c57ded5-074c-40d3-a2e3-db8fa7e94ea1_4.3__U00285.5_U0029.png/392x696bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c6/a9/d0/c6a9d023-eb72-fcd1-2831-42bacadaa04e/9ea5dfcf-ef0d-4e5e-a606-ed3f0265fdbf_4.4__U00285.5_U0029.png/392x696bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c8/76/90/c8769019-ecc0-5882-fff4-b673223b8299/bb91df5e-a2d9-43bf-8a6c-a3e78a3f1899_4.5__U00285.5_U0029.png/392x696bb.png"
+    ],
+    "categories": [
+      "Общение",
+      "Социальные сети"
+    ],
+    "genres": [
+      "Social Networking",
+      "Lifestyle"
+    ],
+    "isFree": true,
+    "priceUsd": 0,
+    "originalPriceUsd": 0,
+    "discountPercent": 0,
+    "rating": 4.6,
+    "ratingsCount": 831049,
+    "popularityScore": 800000,
+    "sizeMb": 455.9,
+    "compatibility": "Android, iOS (iOS 16.4+ / Android 8.0+)",
+    "platforms": [
+      "Android",
+      "iOS"
+    ],
+    "officialWebsiteUrl": "https://www.viber.com/",
+    "downloadUrl": "https://www.viber.com/download/",
+    "googlePlayUrl": "https://play.google.com/store/apps/details?id=com.viber.voip",
+    "appStoreUrl": "https://apps.apple.com/us/app/rakuten-viber-messenger/id382617920?uo=4",
+    "version": "29.10.2",
+    "isFeatured": false
+  },
+  {
+    "id": "app-336353151",
+    "itemType": "app",
+    "title": "SoundCloud: Discover New Music",
+    "developer": "SoundCloud Global Limited & Co KG",
+    "publisher": "SoundCloud Global Limited & Co KG",
+    "releaseDate": "2009-11-03",
+    "description": "What’s next in music is first on SoundCloud. Be the first to discover, play and share your favorite tracks from emerging artists Access the world’s largest music discovery platform - That’s 300M+ tracks from 30M+ artists in 193 countries Discover new music, picked just for you - Play curated mixes and playlists based on the music you love Listen to exclusive music on SoundCloud - Hear tracks you can’t find anywhere else Find and connect with your music community - Share track",
+    "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/2b/5e/00/2b5e007f-3651-939c-6b10-19cb6a0f0a14/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
+    "coverUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ea/f8/cb/eaf8cba0-3272-27b0-7204-f03a216c6ef4/Soundcloud_iPhone_en-US_Creator-Activation_01.jpg/320x480bb.jpg",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ea/f8/cb/eaf8cba0-3272-27b0-7204-f03a216c6ef4/Soundcloud_iPhone_en-US_Creator-Activation_01.jpg/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b5/78/25/b5782528-d1cf-215f-6131-6d2d0ab2cde0/Soundcloud_iPhone_en-US_Creator-Activation_02.jpg/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/df/63/16/df63168f-fb92-06d7-36ad-66d5c8a9d360/Soundcloud_iPhone_en-US_Creator-Activation_03.jpg/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/fb/0d/19/fb0d1961-4c9c-4b8f-4265-844d25d9ceb5/Soundcloud_iPhone_en-US_Creator-Activation_04.jpg/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e3/e9/fd/e3e9fdc5-123a-e440-612e-3b40c0461a2e/Soundcloud_iPhone_en-US_Creator-Activation_05.jpg/320x480bb.jpg"
+    ],
+    "categories": [
+      "Музыка",
+      "Развлечения"
+    ],
+    "genres": [
+      "Music",
+      "Social Networking"
+    ],
+    "isFree": true,
+    "priceUsd": 0,
+    "originalPriceUsd": 0,
+    "discountPercent": 0,
+    "rating": 4.8,
+    "ratingsCount": 2129883,
+    "popularityScore": 800000,
+    "sizeMb": 299.2,
+    "compatibility": "Android, iOS (iOS 18.5+ / Android 8.0+)",
+    "platforms": [
+      "Android",
+      "iOS"
+    ],
+    "officialWebsiteUrl": "https://soundcloud.com/",
+    "downloadUrl": "https://soundcloud.com/",
+    "googlePlayUrl": "https://play.google.com/store/apps/details?id=com.soundcloud.android",
+    "appStoreUrl": "https://apps.apple.com/us/app/soundcloud-discover-new-music/id336353151?uo=4",
+    "version": "9.3.0",
+    "isFeatured": false
+  },
+  {
+    "id": "app-1017492454",
+    "itemType": "app",
+    "title": "YouTube Music",
+    "developer": "Google",
+    "publisher": "Google LLC",
+    "releaseDate": "2015-11-12",
+    "description": "Connecting you to the world of music: ● Music content including live performances, covers, remixes and music content you can’t find elsewhere ● Thousands of curated playlist across many genres and activities Get personalized music, perfect for every moment: ● Personalized playlists and Mixes ● Activity mixes made for you ● Create playlists with song suggestions or collaborate with other music fans to create the perfect playlist ● Neatly organized Library to see all of your li",
+    "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ed/e3/6e/ede36e3e-05fb-5b93-c24e-245a6cf19736/logo_youtube_music_2024_q4_color-0-0-1x_U007emarketing-0-0-0-7-0-0-0-85-220.png/512x512bb.jpg",
+    "coverUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/96/a8/ea/96a8eab5-fcd4-efbb-453e-319873918883/APP_IPHONE_55-0.png/392x696bb.png",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/96/a8/ea/96a8eab5-fcd4-efbb-453e-319873918883/APP_IPHONE_55-0.png/392x696bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a1/8c/1a/a18c1a79-ad12-2fd6-2150-eda30cf890bf/APP_IPHONE_55-1.png/392x696bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/32/19/06/32190628-2e46-9a3d-34bf-29a8ab759fae/APP_IPHONE_55-2.png/392x696bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/34/3f/bf/343fbf6b-011e-fe47-8a92-c366bac83a0c/APP_IPHONE_55-3.png/392x696bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/24/5e/d6/245ed6bb-0160-3961-b64d-52ff185712ce/APP_IPHONE_55-4.png/392x696bb.png"
+    ],
+    "categories": [
+      "Музыка",
+      "Развлечения"
+    ],
+    "genres": [
+      "Music",
+      "Entertainment"
+    ],
+    "isFree": true,
+    "priceUsd": 0,
+    "originalPriceUsd": 0,
+    "discountPercent": 0,
+    "rating": 4.8,
+    "ratingsCount": 1517138,
+    "popularityScore": 800000,
+    "sizeMb": 292.7,
+    "compatibility": "Android, iOS (iOS 17.0+ / Android 8.0+)",
+    "platforms": [
+      "Android",
+      "iOS"
+    ],
+    "officialWebsiteUrl": "https://music.youtube.com/",
+    "downloadUrl": "https://music.youtube.com/",
+    "googlePlayUrl": "https://play.google.com/store/apps/details?id=com.google.android.apps.youtube.music",
+    "appStoreUrl": "https://apps.apple.com/us/app/youtube-music/id1017492454?uo=4",
+    "version": "9.50",
+    "isFeatured": false
+  },
+  {
+    "id": "app-363590051",
+    "itemType": "app",
+    "title": "Netflix",
+    "developer": "Netflix, Inc.",
+    "publisher": "Netflix, Inc.",
+    "releaseDate": "2010-04-01",
+    "description": "Looking for the most talked about TV shows and movies from around the world? They're all on Netflix. Discover award-winning series, movies, live events, podcasts, and games on the go - all in the mobile app. Now, you'll never miss a moment from the world of Netflix while you travel, commute, or just take a break. What you'll love about Netflix: - Smooth navigation with bottom shortcuts to quickly browse or jump back into your favorites. - A new way to discover what's next, in",
+    "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e0/ae/ba/e0aebafc-ce8d-c03a-24e2-4170b869db28/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-0-85-220.png/512x512bb.jpg",
+    "coverUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/38/ba/84/38ba8407-1436-6073-0ef4-eb314ba0451a/freeform_U0023game-screenshot-ios-mobile-vertical-5-5-inch_na_01_0_-_DONE.jpg/392x696bb.jpg",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/38/ba/84/38ba8407-1436-6073-0ef4-eb314ba0451a/freeform_U0023game-screenshot-ios-mobile-vertical-5-5-inch_na_01_0_-_DONE.jpg/392x696bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/37/c6/3d/37c63dd9-673b-85eb-761c-41671fcc98d4/freeform_U0023game-screenshot-ios-mobile-vertical-5-5-inch_na_02_en-US.jpg/392x696bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/90/c6/8f/90c68f5e-7add-8cb0-d1c6-4746ba5de7e5/freeform_U0023game-screenshot-ios-mobile-vertical-5-5-inch_na_03_en_-_US.jpg/392x696bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a9/51/ac/a951acf0-6a89-977f-0a8a-36f60af8f8c8/freeform_U0023game-screenshot-ios-mobile-vertical-5-5-inch_na_03_0_-_DONE.jpg/392x696bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/3e/30/a6/3e30a6d3-0803-238d-4934-0937da896d17/freeform_U0023game-screenshot-ios-mobile-vertical-5-5-inch_na_04_0_-_DONE.jpg/392x696bb.jpg"
+    ],
+    "categories": [
+      "Видео",
+      "Развлечения"
+    ],
+    "genres": [
+      "Entertainment",
+      "Lifestyle"
+    ],
+    "isFree": true,
+    "priceUsd": 0,
+    "originalPriceUsd": 0,
+    "discountPercent": 0,
+    "rating": 4.7,
+    "ratingsCount": 7796510,
+    "popularityScore": 800000,
+    "sizeMb": 204.2,
+    "compatibility": "Android, iOS (iOS 26.0+ / Android 8.0+)",
+    "platforms": [
+      "Android",
+      "iOS"
+    ],
+    "officialWebsiteUrl": "https://www.netflix.com/",
+    "downloadUrl": "https://www.netflix.com/",
+    "googlePlayUrl": "https://play.google.com/store/apps/details?id=com.netflix.mediaclient",
+    "appStoreUrl": "https://apps.apple.com/us/app/netflix/id363590051?uo=4",
+    "version": "26.10.0",
+    "isFeatured": false
+  },
+  {
+    "id": "app-460177396",
+    "itemType": "app",
+    "title": "Twitch: Live Streaming",
+    "developer": "Twitch Interactive, Inc.",
+    "publisher": "Twitch Interactive, Inc.",
+    "releaseDate": "2011-10-26",
+    "description": "Twitch is where thousands of communities come together for our favorite streamers, for the games we love, for the lulz, for each other, for whatever. Download Twitch and join millions enjoying live games, music, sports, esports, podcasts, cooking shows, IRL streams, and whatever else crosses our community’s wonderfully absurd minds. We’ll see you in chat. Here’s a convenient list of other awesome things about Twitch: Everyone is “about” community. We actually are one: Whateve",
+    "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e2/40/86/e240866a-fb12-4db6-770e-eb401d107294/TwitchAppIcon-0-0-1x_U007epad-0-1-0-0-sRGB-0-0-0-85-220.png/512x512bb.jpg",
+    "coverUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/68/4e/1d/684e1de1-a959-ca48-ce23-c40f689e6554/37b30cee-8c44-4162-944b-4def125308cf_01-1242x2208.jpg/392x696bb.jpg",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/68/4e/1d/684e1de1-a959-ca48-ce23-c40f689e6554/37b30cee-8c44-4162-944b-4def125308cf_01-1242x2208.jpg/392x696bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/51/65/12/51651214-6c86-bb9f-76be-488912a721ff/121623e7-1287-49f0-9ea7-068ffc760e1f_02-1242x2208.jpg/392x696bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/59/fb/0c/59fb0cbc-21c9-616d-f506-900d754a4624/77c505ba-b565-443b-83da-642a3bbc96f8_03-1242x2208.jpg/392x696bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/df/a6/e6/dfa6e626-5e8e-b267-a9fa-e299fb81ca96/f1b8408a-d231-4e9a-aeff-9bcc55be2d34_04-1242x2208.jpg/392x696bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/32/6d/2a/326d2a95-329a-bb30-c491-a8e219ecaa70/d09d7800-f33b-4f91-b9a7-1c0a8a9fc7bb_05-1242x2208.png/392x696bb.png"
+    ],
+    "categories": [
+      "Видео",
+      "Развлечения",
+      "Социальные сети"
+    ],
+    "genres": [
+      "Photo & Video",
+      "Social Networking"
+    ],
+    "isFree": true,
+    "priceUsd": 0,
+    "originalPriceUsd": 0,
+    "discountPercent": 0,
+    "rating": 4.7,
+    "ratingsCount": 2873240,
+    "popularityScore": 800000,
+    "sizeMb": 484.5,
+    "compatibility": "Android, iOS (iOS 16.4+ / Android 8.0+)",
+    "platforms": [
+      "Android",
+      "iOS"
+    ],
+    "officialWebsiteUrl": "https://www.twitch.tv/",
+    "downloadUrl": "https://www.twitch.tv/downloads",
+    "googlePlayUrl": "https://play.google.com/store/apps/details?id=tv.twitch.android.app",
+    "appStoreUrl": "https://apps.apple.com/us/app/twitch-live-streaming/id460177396?uo=4",
+    "version": "32.5",
+    "isFeatured": false
+  },
+  {
+    "id": "app-545519333",
+    "itemType": "app",
+    "title": "Amazon Prime Video",
+    "developer": "AMZN Mobile LLC",
+    "publisher": "AMZN Mobile LLC",
+    "releaseDate": "2012-07-31",
+    "description": "Prime Video is your all-in-one destination for hit movies, series and TV, live sports, and more. Stream the hit sci-fi adventure Project Hail Mary and the epic fantasy Masters of the Universe, now streaming on Prime Video. From gripping originals like Reacher, Every Year After, Spider Noir, and Off Campus to blockbuster films and live entertainment, there's always something worth watching. Personalized recommendations help you find your next favorite show or movie without the",
+    "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/eb/cc/ce/ebccce0a-aa03-fe29-16e2-49c709f12266/AppIcon-0-0-1x_U007epad-0-1-0-0-85-220.png/512x512bb.jpg",
+    "coverUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/06/74/b3/0674b3b5-113a-5412-7e7f-4c46b933f1c5/1_en-US_iPhone-6.9_Rings-of-Power_Prime-Video.png/320x480bb.jpg",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/06/74/b3/0674b3b5-113a-5412-7e7f-4c46b933f1c5/1_en-US_iPhone-6.9_Rings-of-Power_Prime-Video.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f0/5c/a8/f05ca8ab-d1d4-4bce-c9e5-424ecd6eae01/4-iPhone_6.9_1260_x_2736May2026.jpg/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/18/30/7d/18307dd3-c625-0b6d-8f6c-d18ff281a7d3/5-iPhone_6.9_1260_x_2736May2026.jpg/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/8d/4a/b0/8d4ab025-b449-0286-c9f0-6c7005e0b5c4/2-iPhone_6.9_1260_x_2736May2026.jpg/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/30/70/46/3070469b-f8c8-4e52-4db3-fe4183ba54d1/3-iPhone_6.9_1260_x_2736May2026.jpg/320x480bb.jpg"
+    ],
+    "categories": [
+      "Видео",
+      "Развлечения"
+    ],
+    "genres": [
+      "Entertainment",
+      "Lifestyle"
+    ],
+    "isFree": true,
+    "priceUsd": 0,
+    "originalPriceUsd": 0,
+    "discountPercent": 0,
+    "rating": 4.8,
+    "ratingsCount": 3104402,
+    "popularityScore": 800000,
+    "sizeMb": 321,
+    "compatibility": "Android, iOS (iOS 17.0+ / Android 8.0+)",
+    "platforms": [
+      "Android",
+      "iOS"
+    ],
+    "officialWebsiteUrl": "https://www.primevideo.com/",
+    "downloadUrl": "https://www.primevideo.com/",
+    "googlePlayUrl": "https://play.google.com/store/apps/details?id=com.amazon.avod.thirdpartyclient",
+    "appStoreUrl": "https://apps.apple.com/us/app/amazon-prime-video/id545519333?uo=4",
+    "version": "10.161.1",
+    "isFeatured": false
+  },
+  {
+    "id": "app-329913454",
+    "itemType": "app",
+    "title": "Crunchyroll",
+    "developer": "Crunchyroll, LLC",
+    "publisher": "Crunchyroll, LLC",
+    "releaseDate": "2009-12-21",
+    "description": "The world’s largest anime library: One Piece, Solo Leveling, Frieren and more. New episodes shortly after they air in Japan. Stream new episodes, classic favorites, and anime movies with the Crunchyroll app. Whether you love action-packed anime, heartwarming slice-of-life stories, or fantasy adventures, Crunchyroll offers the largest anime collection online, featuring a massive library of anime shows and movies available on your favorite device. Watch anime ad-free and in hig",
+    "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ee/59/ef/ee59ef41-6f89-6b15-40d1-cb8905478514/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
+    "coverUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e0/23/53/e0235363-cae4-2619-f1c4-717c5b6f9122/CRBrand_AppStoreOptimization_DSIC_Apple_HomePage_en-US__U00281_U0029.png/320x480bb.jpg",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e0/23/53/e0235363-cae4-2619-f1c4-717c5b6f9122/CRBrand_AppStoreOptimization_DSIC_Apple_HomePage_en-US__U00281_U0029.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d9/c0/3e/d9c03e7b-4f00-5d70-f94c-d97e3edede14/CRBrand_AppStoreOptimization_Updates_en-IN_2026_2_Apple_Simulcast.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/bf/9a/16/bf9a1661-3b49-f4f3-6ff8-783fdba5e7ef/CRBrand_AppleandGoogle_UnlimitedAdAccess_TileUpdate_EN_Apple.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/00/27/ae/0027ae29-8f19-922d-a615-6a9bdcc71c8e/CRBrand_AppStoreOptimization_Updates_EN_4_Apple_SubbedDubbed.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f2/4b/a4/f24ba46c-f459-e5b2-ab23-749dfe55e400/CRBrand_AppStoreOptimization_Updates_EN_5_Apple_OfflineViewing.png/320x480bb.jpg"
+    ],
+    "categories": [
+      "Видео",
+      "Развлечения"
+    ],
+    "genres": [
+      "Entertainment",
+      "Lifestyle"
+    ],
+    "isFree": true,
+    "priceUsd": 0,
+    "originalPriceUsd": 0,
+    "discountPercent": 0,
+    "rating": 4.8,
+    "ratingsCount": 1553197,
+    "popularityScore": 800000,
+    "sizeMb": 243.9,
+    "compatibility": "Android, iOS (iOS 17.0+ / Android 8.0+)",
+    "platforms": [
+      "Android",
+      "iOS"
+    ],
+    "officialWebsiteUrl": "https://www.crunchyroll.com/",
+    "downloadUrl": "https://www.crunchyroll.com/",
+    "googlePlayUrl": "https://play.google.com/store/apps/details?id=com.crunchyroll.crunchyroid",
+    "appStoreUrl": "https://apps.apple.com/us/app/crunchyroll/id329913454?uo=4",
+    "version": "4.126.2",
+    "isFeatured": false
+  },
+  {
+    "id": "app-587366035",
+    "itemType": "app",
+    "title": "Picsart AI Photo Editor, Video",
+    "developer": "PicsArt, Inc.",
+    "publisher": "PicsArt, Inc.",
+    "releaseDate": "2013-01-02",
+    "description": "Ignite your creative potential with Picsart — the all-in-one AI photo editor, AI video editor, and design studio that’s free and easy to use. From business designs to AI art, go from inspiration to creation fast. Create with an AI photo generator and AI video generator, edit with an AI image editor, remove backgrounds with Background Remover (BG remover), erase objects with Object Remover (Object Eraser), apply AI effects, filters, and retouch tools, and turn ideas into desig",
+    "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/39/42/ab/3942ab53-0880-cd72-7d72-94410d218dad/AppIcon-0-0-1x_U007emarketing-0-8-0-sRGB-85-220.png/512x512bb.jpg",
+    "coverUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/41/79/fb/4179fb45-fe65-4c66-66a5-428b357c9ac0/1.AI_Try-on.jpg/320x480bb.jpg",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/41/79/fb/4179fb45-fe65-4c66-66a5-428b357c9ac0/1.AI_Try-on.jpg/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/8b/27/06/8b2706a9-cee5-970d-2024-9c1d332f3fd0/2._Remove_background_Dark.jpg/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/81/41/d9/8141d92e-2575-1e1f-f21a-1059a80a85ec/3.AI_Models_U00283_U0029.jpg/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/1e/72/ea/1e72eaf3-40a2-b4d7-fa8c-829a17949ca2/4._Face_Reshape.jpg/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/54/77/1c/54771c4c-53d5-949b-e7f2-b47de663798e/5._AI_Generator.jpg/320x480bb.jpg"
+    ],
+    "categories": [
+      "Фотография",
+      "Искусственный интеллект",
+      "Редактирование видео"
+    ],
+    "genres": [
+      "Photo & Video",
+      "Graphics & Design"
+    ],
+    "isFree": true,
+    "priceUsd": 0,
+    "originalPriceUsd": 0,
+    "discountPercent": 0,
+    "rating": 4.7,
+    "ratingsCount": 1197169,
+    "popularityScore": 800000,
+    "sizeMb": 311.3,
+    "compatibility": "Android, iOS (iOS 15.0+ / Android 8.0+)",
+    "platforms": [
+      "Android",
+      "iOS"
+    ],
+    "officialWebsiteUrl": "https://picsart.com/",
+    "downloadUrl": "https://picsart.com/apps",
+    "googlePlayUrl": "https://play.google.com/store/apps/details?id=com.picsart.studio",
+    "appStoreUrl": "https://apps.apple.com/us/app/picsart-ai-photo-editor-video/id587366035?uo=4",
+    "version": "31.4.1",
+    "isFeatured": false
+  },
+  {
+    "id": "app-997362197",
+    "itemType": "app",
+    "title": "InShot - Video Editor",
+    "developer": "SHANTANU PTE. LTD.",
+    "publisher": "SHANTANU PTE. LTD.",
+    "releaseDate": "2015-06-11",
+    "description": "InShot: Video Editor & Photo Editor for Every Moment. Create stunning videos and photos with easy-to-use editing tools and powerful AI features. Whether you're making daily vlogs, birthday or anniversary videos, creating content for social media, or growing your small business, InShot makes it easy to bring your ideas to life and share them with the world. [AI Tools] - Auto Captions. Generate subtitles and captions with AI speech-to-text tool. - Bilingual Subtitles. Create bi",
+    "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e6/ca/b8/e6cab8f1-cb45-37de-7096-e5f09bc0c031/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/512x512bb.jpg",
+    "coverUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b3/e1/68/b3e168f6-5fb4-a36b-7b4c-b67a0b99044f/a6c1eed2-18ab-47b2-a1b7-52439148b2e6_01-1.jpg/392x696bb.jpg",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b3/e1/68/b3e168f6-5fb4-a36b-7b4c-b67a0b99044f/a6c1eed2-18ab-47b2-a1b7-52439148b2e6_01-1.jpg/392x696bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d9/4b/ea/d94bea18-93d3-6cc6-f4a8-decffb9d2989/9ea3f0f4-2068-46b4-b288-9553d1974583_02.jpg/392x696bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/7c/f5/c5/7cf5c594-5513-6c66-97c5-95d211733c96/8bfc2350-d63a-41a5-9f9e-d68bda3b16fa_03.jpg/392x696bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/89/66/76/896676a0-ec63-1a80-113a-a12607b1703d/cd24f5ba-72aa-4993-9c72-bb40f35262f5_04.jpg/392x696bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e9/53/6b/e9536b79-b538-a6e0-9e45-26ce8b171dc1/8b629e40-ca64-4b20-b82c-f3e5958861db_05.jpg/392x696bb.jpg"
+    ],
+    "categories": [
+      "Редактирование видео",
+      "Видео",
+      "Фотография"
+    ],
+    "genres": [
+      "Photo & Video",
+      "Entertainment"
+    ],
+    "isFree": true,
+    "priceUsd": 0,
+    "originalPriceUsd": 0,
+    "discountPercent": 0,
+    "rating": 4.8,
+    "ratingsCount": 2538022,
+    "popularityScore": 800000,
+    "sizeMb": 259.6,
+    "compatibility": "Android, iOS (iOS 15.0+ / Android 8.0+)",
+    "platforms": [
+      "Android",
+      "iOS"
+    ],
+    "officialWebsiteUrl": "https://inshot.com/",
+    "downloadUrl": "https://inshot.com/",
+    "googlePlayUrl": "https://play.google.com/store/apps/details?id=com.camerasideas.instashot",
+    "appStoreUrl": "https://apps.apple.com/us/app/inshot-video-editor/id997362197?uo=4",
+    "version": "2.1.0",
+    "isFeatured": false
+  },
+  {
+    "id": "app-546473125",
+    "itemType": "app",
+    "title": "Quizlet: More than Flashcards",
+    "developer": "Quizlet Inc",
+    "publisher": "Quizlet Inc",
+    "releaseDate": "2012-08-09",
+    "description": "Whatever you're studying, a language, the MCAT, or next week's history quiz, Quizlet helps you turn any material into personalized study tools, then practice with the methods that actually work for you. Over 60 million students, teachers, and lifelong learners use Quizlet to study smarter, including 2 in 3 high schoolers and 1 in 2 college students. Students say Quizlet is the fastest way to prepare for a test and 87% say it helps them build a real study habit. Turn any mater",
+    "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d5/87/65/d58765e9-35fe-ac43-904e-fdbb0c190670/AppIcon-production-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+    "coverUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/54/3e/34/543e3474-2c73-7f57-1519-c5b1ebc9583b/2a6a7f8e-e5e6-4260-b1a9-0cfca6c877f1_0_APP_IPHONE_55_0.jpg/392x696bb.jpg",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/54/3e/34/543e3474-2c73-7f57-1519-c5b1ebc9583b/2a6a7f8e-e5e6-4260-b1a9-0cfca6c877f1_0_APP_IPHONE_55_0.jpg/392x696bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/8f/39/99/8f3999af-4a80-0178-f288-b6212f27a125/6fcc459f-bed9-43b5-8ad4-743c8859aa45_1_APP_IPHONE_55_1.jpg/392x696bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/5e/81/cb/5e81cb8c-2e77-a535-81fa-89dd01da3365/691790fc-3dfb-4fe6-96b2-06d2b1b530ff_2_APP_IPHONE_55_2.jpg/392x696bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/c2/f2/2b/c2f22b34-dde5-994e-e23c-3dfb62f0d811/8edc02be-a612-4834-992a-4f33ebe8e152_3_APP_IPHONE_55_3.jpg/392x696bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/81/75/c4/8175c442-1b4e-5fb5-b050-41f43003654a/906ad59d-6a58-4af7-bbce-85533d97b2e8_4_APP_IPHONE_55_4.jpg/392x696bb.jpg"
+    ],
+    "categories": [
+      "Образование",
+      "Продуктивность"
+    ],
+    "genres": [
+      "Education"
+    ],
+    "isFree": true,
+    "priceUsd": 0,
+    "originalPriceUsd": 0,
+    "discountPercent": 0,
+    "rating": 4.8,
+    "ratingsCount": 1154774,
+    "popularityScore": 800000,
+    "sizeMb": 158.3,
+    "compatibility": "Android, iOS (iOS 17+ / Android 8.0+)",
+    "platforms": [
+      "Android",
+      "iOS"
+    ],
+    "officialWebsiteUrl": "https://quizlet.com/",
+    "downloadUrl": "https://quizlet.com/",
+    "googlePlayUrl": "https://play.google.com/store/apps/details?id=com.quizlet.quizletandroid",
+    "appStoreUrl": "https://apps.apple.com/us/app/quizlet-more-than-flashcards/id546473125?uo=4",
+    "version": "10.65",
+    "isFeatured": false
+  },
+  {
+    "id": "app-327630330",
+    "itemType": "app",
+    "title": "Dropbox: Cloud Storage Backup",
+    "developer": "Dropbox, Inc.",
+    "publisher": "Dropbox, Inc.",
+    "releaseDate": "2009-09-29",
+    "description": "Dropbox lets you upload, save, and transfer photos and files to the cloud. Backup and sync your pictures, videos, documents, and other files to cloud storage and access them from any device, anywhere. With advanced sharing features, it’s easy to share and send photos or files to family, friends, and co-workers. Features: • Automatically upload videos and photos from your camera roll to cloud photo storage - all in the background - for easy video sharing and photo sharing. • A",
+    "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e1/9d/6d/e19d6d33-1136-9099-83b5-671a270a9bf2/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+    "coverUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/27/02/75/27027583-c837-19c9-296b-09869f14e036/Dropbox_2026_iOS_Screens_6_U002c9__1290x2796_Dropbox_liquid-glass-ui_01.jpg/320x480bb.jpg",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/27/02/75/27027583-c837-19c9-296b-09869f14e036/Dropbox_2026_iOS_Screens_6_U002c9__1290x2796_Dropbox_liquid-glass-ui_01.jpg/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/01/94/56/019456e8-ec3a-1d59-c4df-b82530a39812/Dropbox_2026_iOS_Screens_6_U002c9__1290x2796_Dropbox_liquid-glass-ui_02.jpg/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/1c/39/fb/1c39fb29-8644-b471-30df-613758e663e0/Dropbox_2026_iOS_Screens_6_U002c9__1290x2796_Dropbox_liquid-glass-ui_03.jpg/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b8/1b/0d/b81b0d11-eeda-5c1d-d3c5-45cbd0026911/Dropbox_2026_iOS_Screens_6_U002c9__1290x2796_Dropbox_liquid-glass-ui_04.jpg/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f2/8b/d4/f28bd493-a071-5dcf-9e1f-b6e425145846/Dropbox_2026_iOS_Screens_6_U002c9__1290x2796_Dropbox_liquid-glass-ui_05.jpg/320x480bb.jpg"
+    ],
+    "categories": [
+      "Продуктивность",
+      "Инструменты"
+    ],
+    "genres": [
+      "Productivity",
+      "Utilities"
+    ],
+    "isFree": true,
+    "priceUsd": 0,
+    "originalPriceUsd": 0,
+    "discountPercent": 0,
+    "rating": 4.8,
+    "ratingsCount": 951365,
+    "popularityScore": 800000,
+    "sizeMb": 230,
+    "compatibility": "Android, iOS (iOS 18.0+ / Android 8.0+)",
+    "platforms": [
+      "Android",
+      "iOS"
+    ],
+    "officialWebsiteUrl": "https://www.dropbox.com/",
+    "downloadUrl": "https://www.dropbox.com/downloading",
+    "googlePlayUrl": "https://play.google.com/store/apps/details?id=com.dropbox.android",
+    "appStoreUrl": "https://apps.apple.com/us/app/dropbox-cloud-storage-backup/id327630330?uo=4",
+    "version": "502.2.2",
+    "isFeatured": false
+  },
+  {
+    "id": "app-283646709",
+    "itemType": "app",
+    "title": "PayPal - Pay, Send, Save",
+    "developer": "PayPal, Inc.",
+    "publisher": "PayPal, Inc.",
+    "releaseDate": "2019-02-03",
+    "description": "PayPal is a smart way to securely shop in-store and online, earn rewards points on brands you love, send money and much more.​ SHOP WITH PURCHASE PROTECTION Get built-in protection before and after you buy, with support when something doesn't go as planned. *PayPal Purchase Protection is available on eligible transactions. See terms and limitations: https://www.paypal.com/us/legalhub/paypal/buyer-protection​ EARN POINTS ON EVERYDAY PURCHASES WITH THE PAYPAL DEBIT CARD Choose ",
+    "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/66/95/68/66956867-8531-3abf-5f47-f69c07b70289/AppIcon-0-0-1x_U007ephone-0-1-0-0-85-220.png/512x512bb.jpg",
+    "coverUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/34/1f/a1/341fa17e-1a00-02e0-9176-6cfa8e337d9c/01_iPhone_65_US.jpg/320x480bb.jpg",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/34/1f/a1/341fa17e-1a00-02e0-9176-6cfa8e337d9c/01_iPhone_65_US.jpg/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/13/d7/d8/13d7d86c-790e-ae27-ffb6-158711c75c8c/02_iPhone_65_US.jpg/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d6/bd/6e/d6bd6e73-d917-706a-3413-393ad70c4761/03_iPhone_65_US.jpg/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/8f/29/7c/8f297c55-9054-9011-6544-2a02e2ac8ec1/04_iPhone_65_US.jpg/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/6d/03/c1/6d03c1c6-5d20-1229-8048-ba45b855cd68/05_iPhone_65_US.jpg/320x480bb.jpg"
+    ],
+    "categories": [
+      "Финансы",
+      "Инструменты"
+    ],
+    "genres": [
+      "Finance",
+      "Utilities"
+    ],
+    "isFree": true,
+    "priceUsd": 0,
+    "originalPriceUsd": 0,
+    "discountPercent": 0,
+    "rating": 4.8,
+    "ratingsCount": 6299273,
+    "popularityScore": 800000,
+    "sizeMb": 806.9,
+    "compatibility": "Android, iOS (iOS 17.4+ / Android 8.0+)",
+    "platforms": [
+      "Android",
+      "iOS"
+    ],
+    "officialWebsiteUrl": "https://www.paypal.com/",
+    "downloadUrl": "https://www.paypal.com/",
+    "googlePlayUrl": "https://play.google.com/store/apps/details?id=com.paypal.android.p2pmobile",
+    "appStoreUrl": "https://apps.apple.com/us/app/paypal-pay-send-save/id283646709?uo=4",
+    "version": "10.11.4",
+    "isFeatured": false
+  },
+  {
+    "id": "app-919087726",
+    "itemType": "app",
+    "title": "Photomath",
+    "developer": "Google",
+    "publisher": "Google LLC",
+    "releaseDate": "2014-10-17",
+    "description": "Photomath is known worldwide for helping millions of learners to learn, practice, and understand math – one step at a time. Scan any math problem with the Photomath app to get step-by-step explanations with accurate solutions and a variety of teacher-approved methods. Math is about the process, so Photomath breaks your problem into bite-sized steps to help you understand the “what” and “why” along with the “how.” Whether you’re learning basic arithmetic or advanced geometry, ",
+    "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/2f/5a/0a/2f5a0adc-38d1-b267-3097-b70da62099f0/AppIcon-0-0-1x_U007emarketing-0-8-0-0-85-220.png/512x512bb.jpg",
+    "coverUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/cd/c2/ee/cdc2ee23-90c8-f808-9453-d86537957091/45185335-a636-40fa-95ca-c8ba25c10119_01.png/392x696bb.png",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/cd/c2/ee/cdc2ee23-90c8-f808-9453-d86537957091/45185335-a636-40fa-95ca-c8ba25c10119_01.png/392x696bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/3c/b5/5f/3cb55fc6-cec9-b4be-7e44-7e3604dc5589/5c8b6ddf-6a07-4458-85f4-7414853084a2_02.png/392x696bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/8b/df/36/8bdf3601-a0e5-4ee9-c79d-ce0139c5371c/b447533d-20a5-42ba-b61b-c6f5df70c09b_03.png/392x696bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/8f/05/c9/8f05c95e-091e-b19a-b5f3-e5b58d518ac7/a7f3ef2d-96c5-47b6-b26f-cb67b26e81d6_04.png/392x696bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f6/45/3b/f6453b6d-467b-840a-e787-fa6b24dbd65f/978677a3-1e02-494a-877b-fb60d3545378_05.png/392x696bb.png"
+    ],
+    "categories": [
+      "Образование",
+      "Инструменты"
+    ],
+    "genres": [
+      "Education",
+      "Productivity"
+    ],
+    "isFree": true,
+    "priceUsd": 0,
+    "originalPriceUsd": 0,
+    "discountPercent": 0,
+    "rating": 4.8,
+    "ratingsCount": 733158,
+    "popularityScore": 733158,
+    "sizeMb": 29.9,
+    "compatibility": "Android, iOS (iOS 14.0+ / Android 8.0+)",
+    "platforms": [
+      "Android",
+      "iOS"
+    ],
+    "officialWebsiteUrl": "https://photomath.com/",
+    "downloadUrl": "https://photomath.com/",
+    "googlePlayUrl": "https://play.google.com/store/apps/details?id=com.microblink.photomath",
+    "appStoreUrl": "https://apps.apple.com/us/app/photomath/id919087726?uo=4",
+    "version": "8.47.0",
+    "isFeatured": false
+  },
+  {
+    "id": "app-469337564",
+    "itemType": "app",
+    "title": "Acrobat Reader: PDF Editor",
+    "developer": "Adobe Inc.",
+    "publisher": "Adobe Inc.",
+    "releaseDate": "2011-10-17",
+    "description": "Adobe Acrobat Reader is the free PDF reader for opening, reading, filling in, signing and commenting on PDFs on your iPhone or iPad. It’s the world’s most trusted PDF reader, PDF editor and PDF maker, with more than 635 million installs and an App Store Editors’ Choice award. You also don’t need a subscription to read, fill in or sign PDFs. Need to do more? With Acrobat Premium, you can create PDFs from photos and files, edit text, convert PDFs to Word, Excel or PowerPoint, c",
+    "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/9d/8d/6b/9d8d6ba6-f370-de26-ea09-5faa796f8523/ReleaseAppIcon-0-0-1x_U007emarketing-0-8-0-sRGB-85-220.png/512x512bb.jpg",
+    "coverUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/50/06/cd/5006cd9b-b616-f89e-b73c-14ba1db9a152/01_Reader_iOS_DI_Med_1206x2622_en-US.jpg/320x480bb.jpg",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/50/06/cd/5006cd9b-b616-f89e-b73c-14ba1db9a152/01_Reader_iOS_DI_Med_1206x2622_en-US.jpg/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c5/0f/5a/c50f5afa-0cf6-6e37-504e-d9b0f8a6b5c8/02_Reader_iOS_DI_Med_1206x2622_en-US.jpg/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/5d/22/d7/5d22d7b6-0ebe-f324-dd91-58867a3025e7/03_Reader_iOS_DI_Med_1206x2622_en-US.jpg/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b1/ab/ee/b1abeecd-615e-c87c-5a61-3128b9b61d96/04_Reader_iOS_DI_Med_1206x2622_en-US.jpg/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/8b/4e/04/8b4e0441-01b7-6d00-9f76-8fdc305e0160/05_Reader_iOS_DI_Med_1206x2622_en-US.jpg/320x480bb.jpg"
+    ],
+    "categories": [
+      "Продуктивность",
+      "Инструменты"
+    ],
+    "genres": [
+      "Business",
+      "Productivity"
+    ],
+    "isFree": true,
+    "priceUsd": 0,
+    "originalPriceUsd": 0,
+    "discountPercent": 0,
+    "rating": 4.6,
+    "ratingsCount": 679769,
+    "popularityScore": 679769,
+    "sizeMb": 601.1,
+    "compatibility": "Android, iOS (iOS 18.3+ / Android 8.0+)",
+    "platforms": [
+      "Android",
+      "iOS"
+    ],
+    "officialWebsiteUrl": "https://www.adobe.com/acrobat/pdf-reader.html",
+    "downloadUrl": "https://get.adobe.com/reader/",
+    "googlePlayUrl": "https://play.google.com/store/apps/details?id=com.adobe.reader",
+    "appStoreUrl": "https://apps.apple.com/us/app/acrobat-reader-pdf-editor/id469337564?uo=4",
+    "version": "26.11.50",
+    "isFeatured": false
+  },
+  {
+    "id": "app-288429040",
+    "itemType": "app",
+    "title": "LinkedIn: Job Search & Career",
+    "developer": "LinkedIn Corporation",
+    "publisher": "LinkedIn Corporation",
+    "releaseDate": "2019-02-03",
+    "description": "Welcome professionals! The key to getting in is getting started. Begin your career journey with LinkedIn today. Are you searching for the right job opportunities to advance your career? LinkedIn is one of the largest social networking apps for online job searches that also provides content that can help you grow. Build your resume, nurture your professional relationships, connect with recruiters, and apply for your next job. You can establish job alerts for local or remote po",
+    "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/8d/8e/e7/8d8ee7e0-5de7-7991-77c6-d1cd93c919f1/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+    "coverUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b2/b0/48/b2b04875-90fe-f042-0041-808b7ed923b8/LinkedIn_LinkedIn_iOS_6.7_US_Screenshots_260317_V2B_01a__U00281_U0029.png/320x480bb.jpg",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b2/b0/48/b2b04875-90fe-f042-0041-808b7ed923b8/LinkedIn_LinkedIn_iOS_6.7_US_Screenshots_260317_V2B_01a__U00281_U0029.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/8a/68/de/8a68de1f-e24d-a1f9-881b-e7a861d81adb/LinkedIn_LinkedIn_iOS_6.7_US_Screenshots_260317_V2B_02.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b7/d6/9b/b7d69bf1-d43a-697f-dc76-0b28f8e7108e/LinkedIn_LinkedIn_iOS_6.7_US_Screenshots_260317_V2B_03.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/07/35/b7/0735b73d-3540-daa3-cc69-b55aa3ceb038/LinkedIn_LinkedIn_iOS_6.7_US_Screenshots_260317_V2B_04.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/c9/a4/c4/c9a4c45b-6089-6c46-e773-0849febdfd97/LinkedIn_LinkedIn_iOS_6.7_US_Screenshots_260317_V2B_05.png/320x480bb.jpg"
+    ],
+    "categories": [
+      "Социальные сети",
+      "Продуктивность"
+    ],
+    "genres": [
+      "Business"
+    ],
+    "isFree": true,
+    "priceUsd": 0,
+    "originalPriceUsd": 0,
+    "discountPercent": 0,
+    "rating": 4.8,
+    "ratingsCount": 649102,
+    "popularityScore": 649102,
+    "sizeMb": 437.7,
+    "compatibility": "Android, iOS (iOS 18.0+ / Android 8.0+)",
+    "platforms": [
+      "Android",
+      "iOS"
+    ],
+    "officialWebsiteUrl": "https://www.linkedin.com/",
+    "downloadUrl": "https://www.linkedin.com/",
+    "googlePlayUrl": "https://play.google.com/store/apps/details?id=com.linkedin.android",
+    "appStoreUrl": "https://apps.apple.com/us/app/linkedin-job-search-career/id288429040?uo=4",
+    "version": "9.1.598",
+    "isFeatured": false
+  },
+  {
+    "id": "app-1671705818",
+    "itemType": "app",
+    "title": "Character AI: Chat, Talk, Text",
+    "developer": "Character.AI",
+    "publisher": "Character Technologies, Inc.",
+    "releaseDate": "2023-05-23",
+    "description": "AI chat, reimagined. Character.AI isn't just another AI chat app—it's a playground for your imagination, creativity, and exploration. Dive into immersive conversations, create your own AI chatbots, and join a vibrant community of creators, just like you. • Text or talk—your next adventure begins here! Chat, call, text, and create with AI Characters. Explore countless possibilities as you create stories, build new worlds, exciting adventures, or just have fun with your favorit",
+    "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b2/e6/a6/b2e6a6a8-cd3e-5f09-c19a-da0186b7ead7/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
+    "coverUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/be/e8/c7/bee8c767-b12f-06d9-1263-3fa88da99f7e/1_6.9__ASO__U00281290x2796_U0029.png/320x480bb.jpg",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/be/e8/c7/bee8c767-b12f-06d9-1263-3fa88da99f7e/1_6.9__ASO__U00281290x2796_U0029.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f5/f2/b6/f5f2b66e-9368-c2ec-b88a-41421d30885b/2_6.9__ASO__U00281290x2796_U0029.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/1f/7a/e9/1f7ae932-8865-8424-4d3a-86814c9c16a6/3_6.9__ASO__U00281290x2796_U0029.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/98/c0/80/98c08033-3d1a-a187-dc97-daafc7ff8860/4_6.9__ASO__U00281290x2796_U0029.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/13/6a/95/136a95ab-50e3-cd43-0d66-abe782652b40/5_6.9__ASO__U00281290x2796_U0029.png/320x480bb.jpg"
+    ],
+    "categories": [
+      "Искусственный интеллект",
+      "Развлечения",
+      "Общение"
+    ],
+    "genres": [
+      "Entertainment",
+      "Utilities"
+    ],
+    "isFree": true,
+    "priceUsd": 0,
+    "originalPriceUsd": 0,
+    "discountPercent": 0,
+    "rating": 4.3,
+    "ratingsCount": 563603,
+    "popularityScore": 563603,
+    "sizeMb": 258.5,
+    "compatibility": "Android, iOS (iOS 15.1+ / Android 8.0+)",
+    "platforms": [
+      "Android",
+      "iOS"
+    ],
+    "officialWebsiteUrl": "https://character.ai/",
+    "downloadUrl": "https://character.ai/",
+    "googlePlayUrl": "https://play.google.com/store/apps/details?id=ai.character.app",
+    "appStoreUrl": "https://apps.apple.com/us/app/character-ai-chat-talk-text/id1671705818?uo=4",
+    "version": "1.17.4",
+    "isFeatured": false
+  },
+  {
+    "id": "app-1668000334",
+    "itemType": "app",
+    "title": "Perplexity: AI Agent & Search",
+    "developer": "Perplexity AI, Inc.",
+    "publisher": "Perplexity AI Inc.",
+    "releaseDate": "2023-03-27",
+    "description": "Perplexity—Where Knowledge Begins. Accurate answers to any question, backed by sources and citations. Cut through the clutter and get straight to credible, up-to-date answers. This free app syncs across devices and leverages the power of the top AI models from OpenAI, Anthropic, Meta, and more. Features: · Perplexity Pro Search & Deep Research: Guided AI search for deeper exploration. · Thread Follow-Ups: Keep the conversation going for a deeper understanding. · Assistant: Dr",
+    "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/67/7a/b2/677ab271-6701-8d57-1a2a-1db736f82fe1/AppIcon-0-0-1x_U007epad-0-0-0-1-0-85-220.png/512x512bb.jpg",
+    "coverUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/41/c0/a0/41c0a08b-5504-0f4d-a35d-a0b5f8bc6dab/ec6f3df2-07ef-4e83-a061-c1dee5d5b200_5.5_inch_iphone_01.png/392x696bb.png",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/41/c0/a0/41c0a08b-5504-0f4d-a35d-a0b5f8bc6dab/ec6f3df2-07ef-4e83-a061-c1dee5d5b200_5.5_inch_iphone_01.png/392x696bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/13/3a/45/133a4581-0440-ec10-0c54-2e4fddd9b3e8/5e85343a-7a8d-4f64-a0cb-68cb84ccbf7d_5.5_inch_iphone_02.png/392x696bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/31/1e/78/311e78fe-5774-5586-3751-ea0d57965cbf/b67ff597-6807-4a02-8237-235ae8660dbf_5.5_inch_iphone_03.png/392x696bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/c3/15/c8/c315c861-2284-0643-e434-1f71d3ced8d9/92bbf3e7-d310-410c-89d4-a79a12ae633f_5.5_inch_iphone_04.png/392x696bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ad/b4/f2/adb4f2ed-9289-48fa-db5d-d7beb941031d/26a011e7-8788-4cd4-b3d5-7086f786a678_5.5_inch_iphone_05.png/392x696bb.png"
+    ],
+    "categories": [
+      "Искусственный интеллект",
+      "Образование",
+      "Инструменты"
+    ],
+    "genres": [
+      "Productivity",
+      "Utilities"
+    ],
+    "isFree": true,
+    "priceUsd": 0,
+    "originalPriceUsd": 0,
+    "discountPercent": 0,
+    "rating": 4.8,
+    "ratingsCount": 536743,
+    "popularityScore": 536743,
+    "sizeMb": 198,
+    "compatibility": "Android, iOS (iOS 18.0+ / Android 8.0+)",
+    "platforms": [
+      "Android",
+      "iOS"
+    ],
+    "officialWebsiteUrl": "https://www.perplexity.ai/",
+    "downloadUrl": "https://www.perplexity.ai/hub/getting-started",
+    "googlePlayUrl": "https://play.google.com/store/apps/details?id=ai.perplexity.app.android",
+    "appStoreUrl": "https://apps.apple.com/us/app/perplexity-ai-agent-search/id1668000334?uo=4",
+    "version": "26.49.1",
+    "isFeatured": false
+  },
+  {
+    "id": "app-968585775",
+    "itemType": "app",
+    "title": "BandLab – Music Maker & Beats",
+    "developer": "BandLab Singapore Pte Ltd",
+    "publisher": "BandLab Singapore Pte Ltd",
+    "releaseDate": "2015-07-28",
+    "description": "Feeling inspired on the go? Our free music-making app empowers you to turn ideas into release-ready tracks fast. Record vocals, make beats, or mix demos – everything you need is built into your mobile DAW. Easily connect and collaborate with like-minded creators on our social music platform! Plus, go further with BandLab Membership! Unlock exclusive creation features (with AI tools), fuel your growth with global Distribution & industry Opportunities, and stand out with platfo",
+    "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/69/1b/d6/691bd6fc-56e4-6fdc-d50f-84413aed39b9/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/512x512bb.jpg",
+    "coverUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f8/23/13/f82313f8-8f6e-be28-d452-0c6dbd374f48/1_Cover.jpg/320x480bb.jpg",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f8/23/13/f82313f8-8f6e-be28-d452-0c6dbd374f48/1_Cover.jpg/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e3/8a/75/e38a7509-d551-0efa-da4c-c309cb860470/4_Studio.jpg/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/8f/b4/58/8fb458bd-5e32-3d83-e7c1-b9133592a503/3_Vocals.jpg/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/8a/8b/21/8a8b2180-b237-872e-7667-9de9b4a19c93/2_AI_Tools.jpg/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/59/b2/a0/59b2a041-e008-7160-5294-70adc9fefa0f/5_BLB.jpg/320x480bb.jpg"
+    ],
+    "categories": [
+      "Музыка",
+      "Инструменты"
+    ],
+    "genres": [
+      "Music",
+      "Social Networking"
+    ],
+    "isFree": true,
+    "priceUsd": 0,
+    "originalPriceUsd": 0,
+    "discountPercent": 0,
+    "rating": 4.7,
+    "ratingsCount": 520953,
+    "popularityScore": 520953,
+    "sizeMb": 289,
+    "compatibility": "Android, iOS (iOS 16.0+ / Android 8.0+)",
+    "platforms": [
+      "Android",
+      "iOS"
+    ],
+    "officialWebsiteUrl": "https://www.bandlab.com/",
+    "downloadUrl": "https://www.bandlab.com/",
+    "googlePlayUrl": "https://play.google.com/store/apps/details?id=com.bandlab.bandlab",
+    "appStoreUrl": "https://apps.apple.com/us/app/bandlab-music-maker-beats/id968585775?uo=4",
+    "version": "11.39.1",
+    "isFeatured": false
+  },
+  {
+    "id": "app-477537958",
+    "itemType": "app",
+    "title": "Microsoft OneDrive",
+    "developer": "Microsoft Corporation",
+    "publisher": "Microsoft Corporation",
+    "releaseDate": "2011-12-13",
+    "description": "Microsoft OneDrive keeps your photos and files backed up, protected, synced, and accessible on all your devices. The OneDrive app lets you view and share OneDrive files, documents, photos, and videos with friends and family. You can use the app to automatically back up your phone's photos and videos. Start with 5 GB of free cloud storage or upgrade to a Microsoft 365 subscription to get 1 TB of storage. Microsoft OneDrive offers the following features: Back up photos and vide",
+    "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/21/df/a2/21dfa21d-b76d-2f90-f606-47f44f4da1a7/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+    "coverUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/23/25/17/232517c9-1e59-b7c5-44ff-83f578ca85c9/iOS_AS_Home.png/320x480bb.jpg",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/23/25/17/232517c9-1e59-b7c5-44ff-83f578ca85c9/iOS_AS_Home.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d7/82/e4/d782e4e2-2b1b-8210-4104-779df83ebdff/iOS_AS_Files.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/89/a4/ca/89a4ca1b-9e91-e554-97b9-3817694c3ff9/iOS_AS_Search.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/8a/5f/b9/8a5fb981-b441-06fb-c771-609d4093360a/iOS_AS_Restyle.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/8a/bb/6a/8abb6a97-f2d7-9d13-00bf-555f08c99e3c/iOS_AS_CreateCollaborate.png/320x480bb.jpg"
+    ],
+    "categories": [
+      "Продуктивность",
+      "Инструменты"
+    ],
+    "genres": [
+      "Productivity",
+      "Photo & Video"
+    ],
+    "isFree": true,
+    "priceUsd": 0,
+    "originalPriceUsd": 0,
+    "discountPercent": 0,
+    "rating": 4.7,
+    "ratingsCount": 488509,
+    "popularityScore": 488509,
+    "sizeMb": 359.1,
+    "compatibility": "Android, iOS (iOS 26.0+ / Android 8.0+)",
+    "platforms": [
+      "Android",
+      "iOS"
+    ],
+    "officialWebsiteUrl": "https://onedrive.live.com/",
+    "downloadUrl": "https://www.microsoft.com/microsoft-365/onedrive/download",
+    "googlePlayUrl": "https://play.google.com/store/apps/details?id=com.microsoft.skydrive",
+    "appStoreUrl": "https://apps.apple.com/us/app/microsoft-onedrive/id477537958?uo=4",
+    "version": "26.4.2",
+    "isFeatured": false
+  },
+  {
+    "id": "app-387771637",
+    "itemType": "app",
+    "title": "Nike Run Club: Running Coach",
+    "developer": "Nike, Inc",
+    "publisher": "Nike, Inc",
+    "releaseDate": "2010-09-06",
+    "description": "Training Plans*, Guided Runs**, wellness tips or community challenges — run towards your goals with all the tools you need to start running, keep running and enjoy running more. Treadmill or hitting the trails — if you’re ready to run, our coaches, trainers, athletes and experts have you covered in the Nike Run Club app.. Half marathon training, wellness runs and more await. Move With Us 5k to 10k, Half Marathon or more - health and fitness journeys begin with the support of ",
+    "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a8/69/99/a8699996-b454-c72e-9736-496143873495/AppIconProd-0-0-1x_U007ephone-0-1-0-85-220.png/512x512bb.jpg",
+    "coverUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/90/38/48/9038487c-ddbd-aacc-18fe-8228ccb58e1d/47fa696f-9075-44b2-8f62-2e4dc7474f09_Nike_NikeRunClub_en-US_iOS_5.5_ScreenshotMockup_240820_01.png/392x696bb.png",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/90/38/48/9038487c-ddbd-aacc-18fe-8228ccb58e1d/47fa696f-9075-44b2-8f62-2e4dc7474f09_Nike_NikeRunClub_en-US_iOS_5.5_ScreenshotMockup_240820_01.png/392x696bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/87/6d/66/876d6689-41a7-d287-1e91-5111f2a336c0/97b95fd1-005f-4c9a-b8f9-bc1352ef194a_Nike_NikeRunClub_en-US_iOS_5.5_ScreenshotMockup_240820_02.png/392x696bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ee/a6/4c/eea64c55-f5d4-804f-3d93-6a9ffdd48b1c/d6da238e-d1e7-45cd-8da6-d67602d2abce_Nike_NikeRunClub_en-US_iOS_5.5_ScreenshotMockup_240820_03.png/392x696bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b2/35/58/b2355857-0a66-4d73-69b2-be2fbb77c23e/7d4be36c-0008-48b3-a398-c799004fae41_Nike_NikeRunClub_en-US_iOS_5.5_ScreenshotMockup_240820_04.png/392x696bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/86/d4/35/86d43555-8498-b90a-71df-ab1ab5b2c9e1/68f3d3a7-8aec-4913-be76-4ec2060e8ca6_Nike_NikeRunClub_en-US_iOS_5.5_ScreenshotMockup_240820_05.png/392x696bb.png"
+    ],
+    "categories": [
+      "Спорт"
+    ],
+    "genres": [
+      "Health & Fitness",
+      "Sports"
+    ],
+    "isFree": true,
+    "priceUsd": 0,
+    "originalPriceUsd": 0,
+    "discountPercent": 0,
+    "rating": 4.8,
+    "ratingsCount": 421173,
+    "popularityScore": 421173,
+    "sizeMb": 378.5,
+    "compatibility": "Android, iOS (iOS 18.0+ / Android 8.0+)",
+    "platforms": [
+      "Android",
+      "iOS"
+    ],
+    "officialWebsiteUrl": "https://www.nike.com/nrc-app",
+    "downloadUrl": "https://www.nike.com/nrc-app",
+    "googlePlayUrl": "https://play.google.com/store/apps/details?id=com.nike.plusgps",
+    "appStoreUrl": "https://apps.apple.com/us/app/nike-run-club-running-coach/id387771637?uo=4",
+    "version": "7.79.4",
+    "isFeatured": false
+  },
+  {
+    "id": "app-6473753684",
+    "itemType": "app",
+    "title": "Claude by Anthropic",
+    "developer": "Anthropic PBC",
+    "publisher": "Anthropic PBC",
+    "releaseDate": "2024-05-01",
+    "description": "Meet Claude, your AI problem solver and thinking partner. Claude works with you to write, research, code, and tackle complex problems and hard questions with depth and precision. It enhances your thinking and expands what you're capable of, right from your phone. AI WRITING ASSISTANT Turn rough ideas into polished work. Whether you're crafting social media posts, professional emails, or complex reports, Claude refines tone, structure, and clarity, iterating with you until you",
+    "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f2/1b/0a/f21b0af5-031b-1505-3213-3c0e53354ed8/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/512x512bb.jpg",
+    "coverUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/9e/3a/de/9e3ade63-f0af-3bdb-0137-2407dfe3ab87/Hero.png/392x696bb.png",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/9e/3a/de/9e3ade63-f0af-3bdb-0137-2407dfe3ab87/Hero.png/392x696bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/5c/05/79/5c057955-dd51-8b70-9a67-167b9d8b3ba7/Useful_answers.png/392x696bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/2e/5c/28/2e5c280b-f842-c80f-6af3-09fce0107634/Voice_Mode.png/392x696bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b8/b2/99/b8b29919-4701-93b0-cb6e-757e6316c71e/Tools.png/392x696bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f8/c7/14/f8c7145e-4855-3d7d-b419-89ed79c48086/Build_App.png/392x696bb.png"
+    ],
+    "categories": [
+      "Искусственный интеллект",
+      "Продуктивность",
+      "Образование"
+    ],
+    "genres": [
+      "Productivity",
+      "Business"
+    ],
+    "isFree": true,
+    "priceUsd": 0,
+    "originalPriceUsd": 0,
+    "discountPercent": 0,
+    "rating": 4.8,
+    "ratingsCount": 383784,
+    "popularityScore": 383784,
+    "sizeMb": 162,
+    "compatibility": "Android, iOS (iOS 18.0+ / Android 8.0+)",
+    "platforms": [
+      "Android",
+      "iOS"
+    ],
+    "officialWebsiteUrl": "https://claude.ai/",
+    "downloadUrl": "https://claude.ai/download",
+    "googlePlayUrl": "https://play.google.com/store/apps/details?id=com.anthropic.claude",
+    "appStoreUrl": "https://apps.apple.com/us/app/claude-by-anthropic/id6473753684?uo=4",
+    "version": "1.261216.19",
+    "isFeatured": false
+  },
+  {
+    "id": "app-1470373330",
+    "itemType": "app",
+    "title": "Remini - AI Photo Enhancer",
+    "developer": "BENDING SPOONS OPERATIONS SPA",
+    "publisher": "BENDING SPOONS OPERATIONS SPA",
+    "releaseDate": "2019-08-01",
+    "description": "Turn your old, blurry photos into gorgeous, clear HD in just ONE TAP. It’s like magic! With Remini, you can give your grainy, pixelated, damaged, low-resolution photos a new lease of life. Marvel at how stunning they look in clear, sharp high-definition. Over 100 million photos already revitalized. Remini is one of the most popular and beloved photo-enhancement apps in the world. Delight your parents by revamping their vintage photo albums. Remini’s incredible, movie-grade AI",
+    "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/5a/fd/8f/5afd8f0a-8c79-38fb-4b07-acf69d6619c3/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+    "coverUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/62/65/ab/6265ab3c-7057-f6e9-887f-5fb105f3c495/1.jpg/392x696bb.jpg",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/62/65/ab/6265ab3c-7057-f6e9-887f-5fb105f3c495/1.jpg/392x696bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/63/f5/59/63f559ae-a310-d57b-9eef-d0b6b11c5e0c/RMN_LiveSet_1242x2208_STILL_EN_iPhone55-Filters_v01.jpg/392x696bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/41/f9/e7/41f9e7ea-b62f-88d6-d615-ac4d1946fe6d/2.jpg/392x696bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/3e/77/90/3e779056-0f52-1fce-3bbf-4c8f44cbef1b/4.jpg/392x696bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ab/32/1f/ab321f6a-d47b-1b0b-b8c1-d05cf396d934/5.jpg/392x696bb.jpg"
+    ],
+    "categories": [
+      "Фотография",
+      "Искусственный интеллект"
+    ],
+    "genres": [
+      "Photo & Video",
+      "Utilities"
+    ],
+    "isFree": true,
+    "priceUsd": 0,
+    "originalPriceUsd": 0,
+    "discountPercent": 0,
+    "rating": 4.6,
+    "ratingsCount": 362686,
+    "popularityScore": 362686,
+    "sizeMb": 197.2,
+    "compatibility": "Android, iOS (iOS 15.0+ / Android 8.0+)",
+    "platforms": [
+      "Android",
+      "iOS"
+    ],
+    "officialWebsiteUrl": "https://remini.ai/",
+    "downloadUrl": "https://remini.ai/",
+    "googlePlayUrl": "https://play.google.com/store/apps/details?id=com.bigwinepot.nwdn.international",
+    "appStoreUrl": "https://apps.apple.com/us/app/remini-ai-photo-enhancer/id1470373330?uo=4",
+    "version": "2.10.232",
+    "isFeatured": false
+  },
+  {
+    "id": "app-878783582",
+    "itemType": "app",
+    "title": "Lightroom Photo Editor & Video",
+    "developer": "Adobe Inc.",
+    "publisher": "Adobe Inc.",
+    "releaseDate": "2014-06-22",
+    "description": "Adobe Lightroom is a free AI photo and video editor that helps your content show what makes a moment feel special. From your dog’s goofy grin to that sunset that took your breath away, Adobe Lightroom makes it simple to bring those moments to life, just the way you see them. Whether you’re snapping pics on the go or curating your social feed, Lightroom puts powerful AI photo editor tools in your pocket to help you create photos you’re proud to share. Now introducing Generativ",
+    "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/0a/37/67/0a376751-0757-9ef7-7481-efec93930e12/AppIcon-0-0-1x_U007ephone-0-1-0-0-85-220.png/512x512bb.jpg",
+    "coverUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a0/90/eb/a090ebbb-b076-f7b9-69f3-cf14c3790d01/Adobe_Lightroom_US_iOS-6.9_Screenshot_261007_Splash_01.png/320x480bb.jpg",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a0/90/eb/a090ebbb-b076-f7b9-69f3-cf14c3790d01/Adobe_Lightroom_US_iOS-6.9_Screenshot_261007_Splash_01.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/1a/a7/a3/1aa7a3b9-2690-fc19-575e-9577935f3f74/Adobe_Lightroom_US_iOS-6.9_Screenshot_261016_Open-Eyes.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/8f/9e/58/8f9e58b8-0535-000e-1d38-230e48d6c252/Adobe_Lightroom_US_iOS-6.9_Screenshot_261007_Splash_07.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c2/ad/9b/c2ad9b98-9293-7638-7c1e-adba5a43f269/Adobe_Lightroom_US_iOS-6.9_Screenshot_261007_Splash_06.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/5c/55/0f/5c550f66-212d-140f-970a-4bb6ab30e8f6/Adobe_Lightroom_US_iOS-6.9_Screenshot_261007_Splash_03.png/320x480bb.jpg"
+    ],
+    "categories": [
+      "Фотография",
+      "Инструменты"
+    ],
+    "genres": [
+      "Photo & Video",
+      "Graphics & Design"
+    ],
+    "isFree": true,
+    "priceUsd": 0,
+    "originalPriceUsd": 0,
+    "discountPercent": 0,
+    "rating": 4.8,
+    "ratingsCount": 340733,
+    "popularityScore": 340733,
+    "sizeMb": 364.6,
+    "compatibility": "Android, iOS (iOS 18.0+ / Android 8.0+)",
+    "platforms": [
+      "Android",
+      "iOS"
+    ],
+    "officialWebsiteUrl": "https://lightroom.adobe.com/",
+    "downloadUrl": "https://www.adobe.com/products/photoshop-lightroom.html",
+    "googlePlayUrl": "https://play.google.com/store/apps/details?id=com.adobe.lrmobile",
+    "appStoreUrl": "https://apps.apple.com/us/app/lightroom-photo-editor-video/id878783582?uo=4",
+    "version": "12.1.2",
+    "isFeatured": false
+  },
+  {
+    "id": "app-1343581380",
+    "itemType": "app",
+    "title": "VN: Photo & Video Editor",
+    "developer": "Ubiquiti Labs, LLC",
+    "publisher": "Ubiquiti Labs, LLC",
+    "releaseDate": "2018-04-22",
+    "description": "VN: Professional Video and Photo Editing—Free with No Watermark. Edit like a pro with an intuitive multi-track timeline, beat-synced templates, and powerful creative tools. Whether you're a beginner or a professional, VN helps you create high-quality videos and photos with ease. [Smart Tools] • Auto Captions. Automatically generate subtitles from audio—supports multiple languages, subtitle templates, and animated text styles—and intelligently detect and remove filler words an",
+    "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f3/ad/7b/f3ad7bb5-b26d-2d9a-0f91-80ed3546a4e5/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
+    "coverUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/0b/97/d3/0b97d311-6dca-af98-9221-d0bd54150284/en_plus_ai_voice.png/392x696bb.png",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/0b/97/d3/0b97d311-6dca-af98-9221-d0bd54150284/en_plus_ai_voice.png/392x696bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/75/81/2c/75812c99-c1f4-0514-ea12-d4035a8c85ca/en_plus_04-1.png/392x696bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/43/46/5e/43465ee7-c685-65f7-da3a-2d9a1f4e7c16/en_plus_10.png/392x696bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/5c/f2/76/5cf2763a-40a5-49be-28c7-444100ef266d/en_plus_09.png/392x696bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/70/66/dd/7066dda4-4f04-ad5f-0d1a-334f738d6e8e/en_plus_08.png/392x696bb.png"
+    ],
+    "categories": [
+      "Редактирование видео",
+      "Видео"
+    ],
+    "genres": [
+      "Photo & Video",
+      "Entertainment"
+    ],
+    "isFree": true,
+    "priceUsd": 0,
+    "originalPriceUsd": 0,
+    "discountPercent": 0,
+    "rating": 4.8,
+    "ratingsCount": 329635,
+    "popularityScore": 329635,
+    "sizeMb": 669.1,
+    "compatibility": "Android, iOS (iOS 16.0+ / Android 8.0+)",
+    "platforms": [
+      "Android",
+      "iOS"
+    ],
+    "officialWebsiteUrl": "https://www.vlognow.me/",
+    "downloadUrl": "https://www.vlognow.me/",
+    "googlePlayUrl": "https://play.google.com/store/apps/details?id=com.frontrow.vlog",
+    "appStoreUrl": "https://apps.apple.com/us/app/vn-photo-video-editor/id1343581380?uo=4",
+    "version": "2.27.1",
+    "isFeatured": false
+  },
+  {
+    "id": "app-588013838",
+    "itemType": "app",
+    "title": "VSCO: Photo & Video Editor",
+    "developer": "Visual Supply Company",
+    "publisher": "Visual Supply Company",
+    "releaseDate": "2013-06-06",
+    "description": "Welcome to VSCO — your complete photography platform solution for unmatched photo filters, AI photo editing, video editing, portfolio sites, client workflows, and community. VSCO is where photographers turn pro. Get access to a premium AI photo editor that provides precision and quality. From editing with our photo presets that match your style to delivering stunning client photo galleries, the VSCO photo and video editing app is a seamless way to run your photography busines",
+    "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/db/11/3e/db113e57-2d91-0f74-4769-7175714da294/app-icon-production-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
+    "coverUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/77/ee/d1/77eed1ed-1bc5-584c-56cd-eefd458c2c6c/Slate_1.2d.png/320x480bb.jpg",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/77/ee/d1/77eed1ed-1bc5-584c-56cd-eefd458c2c6c/Slate_1.2d.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/7a/b4/94/7ab494f9-570f-3c45-5fd6-53d18cb36083/Slate_2d.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/7c/e4/62/7ce4622b-1f22-e84b-8152-189b60c1bf34/Slate_3d.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/82/53/9f/82539fd8-2f4d-fba5-5ab0-45134c079192/Slate_4d.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c3/d8/89/c3d88901-647e-30c0-4d6e-ccfa72a350e8/Slate_5d.png/320x480bb.jpg"
+    ],
+    "categories": [
+      "Фотография",
+      "Редактирование видео"
+    ],
+    "genres": [
+      "Photo & Video",
+      "Lifestyle"
+    ],
+    "isFree": true,
+    "priceUsd": 0,
+    "originalPriceUsd": 0,
+    "discountPercent": 0,
+    "rating": 4.7,
+    "ratingsCount": 279164,
+    "popularityScore": 279164,
+    "sizeMb": 257.4,
+    "compatibility": "Android, iOS (iOS 15.0+ / Android 8.0+)",
+    "platforms": [
+      "Android",
+      "iOS"
+    ],
+    "officialWebsiteUrl": "https://www.vsco.co/",
+    "downloadUrl": "https://www.vsco.co/",
+    "googlePlayUrl": "https://play.google.com/store/apps/details?id=com.vsco.cam",
+    "appStoreUrl": "https://apps.apple.com/us/app/vsco-photo-video-editor/id588013838?uo=4",
+    "version": "464.0.1",
+    "isFeatured": false
+  },
+  {
+    "id": "app-1158877342",
+    "itemType": "app",
+    "title": "Grammarly: AI Keyboard & Voice",
+    "developer": "Superhuman Platform Inc",
+    "publisher": "Superhuman Platform Inc",
+    "releaseDate": "2017-11-02",
+    "description": "Instantly and easily create smart, polished writing with the Grammarly Keyboard. Designed to deliver real-time writing feedback and provide AI assistance, the Grammarly Keyboard works directly in your iPhone and iPad apps, no copy and paste required. When you join the millions of people using the Grammarly Keyboard, you'll benefit from: An easy-to-use AI keyboard that works in all your apps - Spelling, grammar, and conciseness suggestions in 20+ languages - Typing in 6 langua",
+    "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/cb/07/67/cb0767b1-5d63-b981-ab12-ef3c88df5a36/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+    "coverUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/6e/d5/b0/6ed5b08e-e376-5e07-7197-14efcceb709d/iphone55_01.jpg/392x696bb.jpg",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/6e/d5/b0/6ed5b08e-e376-5e07-7197-14efcceb709d/iphone55_01.jpg/392x696bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/1b/1b/17/1b1b17c3-48a0-8d8a-6524-d11dd20b306e/iphone55_02.jpg/392x696bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/3b/b7/fc/3bb7fcad-85fa-6a90-f8e2-61862b00d1ad/iphone55_03.jpg/392x696bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/36/ad/a3/36ada3c2-6063-11a3-a63a-c621f9d38f7c/iphone55_04.jpg/392x696bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/8e/ba/5c/8eba5cea-96f5-98c1-b691-63100cfd4010/iphone55_05.jpg/392x696bb.jpg"
+    ],
+    "categories": [
+      "Продуктивность",
+      "Образование",
+      "Искусственный интеллект"
+    ],
+    "genres": [
+      "Productivity",
+      "Utilities"
+    ],
+    "isFree": true,
+    "priceUsd": 0,
+    "originalPriceUsd": 0,
+    "discountPercent": 0,
+    "rating": 4.7,
+    "ratingsCount": 231215,
+    "popularityScore": 231215,
+    "sizeMb": 356.7,
+    "compatibility": "Android, iOS (iOS 17.4+ / Android 8.0+)",
+    "platforms": [
+      "Android",
+      "iOS"
+    ],
+    "officialWebsiteUrl": "https://www.grammarly.com/",
+    "downloadUrl": "https://www.grammarly.com/desktop",
+    "googlePlayUrl": "https://play.google.com/store/apps/details?id=com.grammarly.android.keyboard",
+    "appStoreUrl": "https://apps.apple.com/us/app/grammarly-ai-keyboard-voice/id1158877342?uo=4",
+    "version": "16.8.0",
+    "isFeatured": false
+  },
+  {
+    "id": "app-989804926",
+    "itemType": "app",
+    "title": "Firefox Fast & Private Browser",
+    "developer": "Mozilla",
+    "publisher": "Mozilla Corporation",
+    "releaseDate": "2015-11-12",
+    "description": "The internet. As it should be. Firefox is a private web browser designed to protect your data, block trackers and make browsing fast, secure and simple. Whether you’re looking for an incognito browser, a private search experience, or a reliable browser for everyday use, Firefox puts you first. Why people choose Firefox: More privacy, less tracking – Firefox automatically blocks social media trackers, cross-site cookies, crypto miners and fingerprinting scripts. Private browsi",
+    "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/31/16/aa/3116aa4f-92a3-115a-027c-d54515269dae/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/512x512bb.jpg",
+    "coverUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d9/af/3b/d9af3bfb-a3e2-227c-ab62-2fcacfd935fc/Ease_of_Use_iOS_Phone_EN-US_01.jpg/320x480bb.jpg",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d9/af/3b/d9af3bfb-a3e2-227c-ab62-2fcacfd935fc/Ease_of_Use_iOS_Phone_EN-US_01.jpg/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b5/91/5f/b5915f51-e38e-d618-1d36-76fd7d23d7fd/Ease_of_Use_iOS_Phone_EN-US_02.jpg/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/27/38/ab/2738abe6-a36e-4ef5-13c1-09fa6906f2ba/Ease_of_Use_iOS_Phone_EN-US_03.jpg/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/5c/26/46/5c2646f5-9c44-1ab3-e89a-69a90b9623b2/Ease_of_Use_iOS_Phone_EN-US_04.jpg/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/c4/bb/de/c4bbde84-1991-2fce-586f-28b4183c826d/Ease_of_Use_iOS_Phone_EN-US_05.jpg/320x480bb.jpg"
+    ],
+    "categories": [
+      "Инструменты",
+      "Безопасность"
+    ],
+    "genres": [
+      "Utilities",
+      "Productivity"
+    ],
+    "isFree": true,
+    "priceUsd": 0,
+    "originalPriceUsd": 0,
+    "discountPercent": 0,
+    "rating": 4.6,
+    "ratingsCount": 221143,
+    "popularityScore": 221143,
+    "sizeMb": 373.6,
+    "compatibility": "Android, iOS (iOS 15.0+ / Android 8.0+)",
+    "platforms": [
+      "Android",
+      "iOS"
+    ],
+    "officialWebsiteUrl": "https://www.mozilla.org/firefox/",
+    "downloadUrl": "https://www.mozilla.org/firefox/new/",
+    "googlePlayUrl": "https://play.google.com/store/apps/details?id=org.mozilla.firefox",
+    "appStoreUrl": "https://apps.apple.com/us/app/firefox-fast-private-browser/id989804926?uo=4",
+    "version": "162.1.1",
+    "isFeatured": false
+  },
+  {
+    "id": "app-635966718",
+    "itemType": "app",
+    "title": "Memrise: Language Learning App",
+    "developer": "Memrise Limited",
+    "publisher": "Memrise Limited",
+    "releaseDate": "2013-05-20",
+    "description": "Memrise is a language learning app for people who have a specific reason to learn. Trusted by 80 million learners, Memrise offers specialised courses for your goals: passing an exam, speaking confidently at work, building relationships, or discovering cultures you love. Unlike gamified apps with robotic voices, it's built around real native-speaker videos - so you learn to speak like real people. Learn Spanish, Korean, Japanese or 136 other languages in lessons that teach you",
+    "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e5/9e/34/e59e34d7-2d8b-6142-30ae-df03a5a3b5dd/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+    "coverUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/c0/9f/f7/c09ff78e-1131-64a6-aade-7060bf03f5fa/01_learn-like-the-locals.png/320x480bb.jpg",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/c0/9f/f7/c09ff78e-1131-64a6-aade-7060bf03f5fa/01_learn-like-the-locals.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/39/3a/ea/393aeab5-eedb-b2e3-3f27-cc09a41d9b19/02_native-speakers-not-ai.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/81/4b/cf/814bcf1c-3f11-7162-bc63-5d3d5aae4c46/03_many-languages.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/8e/90/05/8e90054a-543e-703a-04c1-f434a6602cc8/04_review-before-you-forget.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/94/51/f6/9451f68f-efe1-65c7-7455-08072697ebe7/05_word-lists.png/320x480bb.jpg"
+    ],
+    "categories": [
+      "Образование"
+    ],
+    "genres": [
+      "Education",
+      "Travel"
+    ],
+    "isFree": true,
+    "priceUsd": 0,
+    "originalPriceUsd": 0,
+    "discountPercent": 0,
+    "rating": 4.8,
+    "ratingsCount": 217969,
+    "popularityScore": 217969,
+    "sizeMb": 74.7,
+    "compatibility": "Android, iOS (iOS 16.4+ / Android 8.0+)",
+    "platforms": [
+      "Android",
+      "iOS"
+    ],
+    "officialWebsiteUrl": "https://www.memrise.com/",
+    "downloadUrl": "https://www.memrise.com/",
+    "googlePlayUrl": "https://play.google.com/store/apps/details?id=com.memrise.android.memrisecompanion",
+    "appStoreUrl": "https://apps.apple.com/us/app/memrise-language-learning-app/id635966718?uo=4",
+    "version": "2026.12.9",
+    "isFeatured": false
+  },
+  {
+    "id": "app-736535961",
+    "itemType": "app",
+    "title": "Coursera: Grow your career",
+    "developer": "Coursera",
+    "publisher": "Coursera, Inc.",
+    "releaseDate": "2013-12-10",
+    "description": "Start, switch, or advance your career with more than 8,000 courses, hands-on projects, certificate programs, and degrees. Coursera partners with world-class companies and universities, so that you can learn with experts and build the most job-relevant, in-demand skills. WITH COURSERA YOU CAN: • Learn job-relevant skills and industry-standard tools through hands-on projects • Build knowledge for your career across a wide range of industry-tailored courses • Get job-ready for a",
+    "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/4c/31/ed/4c31ed4a-633b-dacf-1fa2-555c4aede831/AppIcon-0-0-1x_U007epad-0-1-0-0-85-220.png/512x512bb.jpg",
+    "coverUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/87/c3/cb/87c3cbf3-1cdf-5c19-18e6-9c493f3918d7/ios_english_1320x2868_1.png/320x480bb.jpg",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/87/c3/cb/87c3cbf3-1cdf-5c19-18e6-9c493f3918d7/ios_english_1320x2868_1.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/73/38/29/73382955-ae1b-fac5-9586-9bc10a951267/ios_english_1320x2868_2.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/80/77/0a/80770ad5-90be-c5ef-9b36-1ed99ce262da/ios_english_1320x2868_3.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/21/2e/95/212e953f-a76a-23cb-2859-2eecff4e1206/ios_english_1320x2868_4.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/99/1b/9f/991b9f2b-e984-1f61-f2b2-9838a21e2676/ios_english_1320x2868_5.png/320x480bb.jpg"
+    ],
+    "categories": [
+      "Образование",
+      "Продуктивность"
+    ],
+    "genres": [
+      "Education"
+    ],
+    "isFree": true,
+    "priceUsd": 0,
+    "originalPriceUsd": 0,
+    "discountPercent": 0,
+    "rating": 4.8,
+    "ratingsCount": 179240,
+    "popularityScore": 179240,
+    "sizeMb": 81.6,
+    "compatibility": "Android, iOS (iOS 26.0+ / Android 8.0+)",
+    "platforms": [
+      "Android",
+      "iOS"
+    ],
+    "officialWebsiteUrl": "https://www.coursera.org/",
+    "downloadUrl": "https://www.coursera.org/",
+    "googlePlayUrl": "https://play.google.com/store/apps/details?id=org.coursera.android",
+    "appStoreUrl": "https://apps.apple.com/us/app/coursera-grow-your-career/id736535961?uo=4",
+    "version": "9.4.0",
+    "isFeatured": false
+  },
+  {
+    "id": "app-1437005085",
+    "itemType": "app",
+    "title": "Proton VPN: Fast & Secure",
+    "developer": "Proton AG",
+    "publisher": "Proton AG",
+    "releaseDate": "2018-11-12",
+    "description": "Proton VPN is the world's only free VPN app that is safe to use and respects your privacy. • Trusted by millions worldwide • No sign-up required, no data-selling • No ads, no tracking, no logs • Unblocks access to private internet and popular websites • Unlimited bandwidth for streaming and downloading • Hide your real IP address to browse anonymously FREE VPN FEATURES: • Access secure VPN servers in 10 countries • Bypass geo restrictions: smart protocol selection automatical",
+    "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/1a/96/44/1a96446b-b5f7-c3e0-89de-dfeab714d160/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+    "coverUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/3a/d1/3d/3ad13d9a-efe4-4364-6525-7134979386ff/Proton-VPN_AppStore_Iphone_6_9_Display_1_3.jpg/320x480bb.jpg",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/3a/d1/3d/3ad13d9a-efe4-4364-6525-7134979386ff/Proton-VPN_AppStore_Iphone_6_9_Display_1_3.jpg/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b0/39/59/b03959db-15bf-fbd3-5f6e-5e26b86cd83c/Proton-VPN_AppStore_Iphone_6_9_Display_2.jpg/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/9f/f8/80/9ff88049-3077-be2e-ea7d-e84e2ac88ec1/Proton-VPN_AppStore_Iphone_6_9_Display_3.jpg/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/8b/75/11/8b7511fc-7d0d-f265-1107-fa5099872f67/Proton-VPN_AppStore_Iphone_6_9_Display_4.jpg/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/43/7c/19/437c1964-edb0-9c98-4937-7f413811dcf0/Proton-VPN_AppStore_Iphone_6_9_Display_5.jpg/320x480bb.jpg"
+    ],
+    "categories": [
+      "Безопасность",
+      "Инструменты"
+    ],
+    "genres": [
+      "Utilities",
+      "Productivity"
+    ],
+    "isFree": true,
+    "priceUsd": 0,
+    "originalPriceUsd": 0,
+    "discountPercent": 0,
+    "rating": 4.6,
+    "ratingsCount": 142484,
+    "popularityScore": 142484,
+    "sizeMb": 278.1,
+    "compatibility": "Android, iOS (iOS 17.0+ / Android 8.0+)",
+    "platforms": [
+      "Android",
+      "iOS"
+    ],
+    "officialWebsiteUrl": "https://protonvpn.com/",
+    "downloadUrl": "https://protonvpn.com/download",
+    "googlePlayUrl": "https://play.google.com/store/apps/details?id=ch.protonvpn.android",
+    "appStoreUrl": "https://apps.apple.com/us/app/proton-vpn-fast-secure/id1437005085?uo=4",
+    "version": "8.0.0",
+    "isFeatured": false
+  },
+  {
+    "id": "app-383457673",
+    "itemType": "app",
+    "title": "Plex: Find Movies and TV Shows",
+    "developer": "Plex Inc.",
+    "publisher": "Plex Inc.",
+    "releaseDate": "2010-08-31",
+    "description": "Plex is the free social and discovery app for movie and TV lovers. Discover your next watch with Plex. Find shows and movies to watch, see what's trending, get ratings and movie reviews from friends you trust, and stream free on-demand movies, shows, and live TV. Connect all your streaming services (including Netflix, Max, Paramount+, Prime Video, and more) to Plex to browse them all from one place. If you can stream it, we can find it. Watch over 50,000 free movies and shows",
+    "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/79/68/62/796862c3-20fe-7c87-0e2a-a5fbb137764e/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+    "coverUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/dc/47/b2/dc47b2ba-84a3-81b5-ce04-6ed5cee4ac41/02.jpg/320x480bb.jpg",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/dc/47/b2/dc47b2ba-84a3-81b5-ce04-6ed5cee4ac41/02.jpg/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/cb/6f/3b/cb6f3b95-3fe4-85dc-06f4-e2b427952cef/03.jpg/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/0b/44/0d/0b440d7d-6f5e-876d-af82-18f8a2d059e8/04.jpg/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/7d/87/9f/7d879fe2-12b2-576c-8eab-accb16ec9c93/05.jpg/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d5/9f/c4/d59fc43f-2d5b-11fd-9616-faa97bf1f6aa/06.jpg/320x480bb.jpg"
+    ],
+    "categories": [
+      "Видео",
+      "Развлечения"
+    ],
+    "genres": [
+      "Entertainment",
+      "Photo & Video"
+    ],
+    "isFree": true,
+    "priceUsd": 0,
+    "originalPriceUsd": 0,
+    "discountPercent": 0,
+    "rating": 4.6,
+    "ratingsCount": 138046,
+    "popularityScore": 138046,
+    "sizeMb": 168.2,
+    "compatibility": "Android, iOS (iOS 16.0+ / Android 8.0+)",
+    "platforms": [
+      "Android",
+      "iOS"
+    ],
+    "officialWebsiteUrl": "https://www.plex.tv/",
+    "downloadUrl": "https://www.plex.tv/media-server-downloads/",
+    "googlePlayUrl": "https://play.google.com/store/apps/details?id=com.plexapp.android",
+    "appStoreUrl": "https://apps.apple.com/us/app/plex-find-movies-and-tv-shows/id383457673?uo=4",
+    "version": "2026.24.1",
+    "isFeatured": false
+  },
+  {
+    "id": "app-572688855",
+    "itemType": "app",
+    "title": "Todoist: To Do List & Calendar",
+    "developer": "Todoist Inc.",
+    "publisher": "Todoist Inc.",
+    "releaseDate": "2012-11-18",
+    "description": "You have enough on your plate without fighting your productivity tools. Todoist is the task manager that bridges personal and professional productivity, without the complexity tax. Join 50 million+ people and teams who trust Todoist as their second brain to organize work, life, and everything in between. → Turn chaos into clarity. Clarity doesn’t come from bloated software with a bunch of bells and whistles; it comes from getting everything out of your head and into a tool th",
+    "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/9c/78/58/9c78589d-37b3-19c4-77eb-33a0a739781c/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+    "coverUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/28/4c/20/284c2082-3343-8756-20b9-baf7b65f8986/1_iphone_capture.png/320x480bb.jpg",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/28/4c/20/284c2082-3343-8756-20b9-baf7b65f8986/1_iphone_capture.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/69/ea/ca/69eaca74-974e-5f7e-5f3a-cc9dafd53380/2_iphone_tasks.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/18/ae/ee/18aeeefd-8c14-1768-669b-aa2328c32b11/3_iphone_project.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/52/32/41/523241b2-24f6-565e-b2c3-e85cab79ec09/4_iphone_workspace.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/92/cd/dc/92cddcef-31f7-6de4-807a-25c64b77097c/5_iphone_views.png/320x480bb.jpg"
+    ],
+    "categories": [
+      "Продуктивность"
+    ],
+    "genres": [
+      "Productivity",
+      "Business"
+    ],
+    "isFree": true,
+    "priceUsd": 0,
+    "originalPriceUsd": 0,
+    "discountPercent": 0,
+    "rating": 4.8,
+    "ratingsCount": 131747,
+    "popularityScore": 131747,
+    "sizeMb": 382.9,
+    "compatibility": "Android, iOS (iOS 17.0+ / Android 8.0+)",
+    "platforms": [
+      "Android",
+      "iOS"
+    ],
+    "officialWebsiteUrl": "https://todoist.com/",
+    "downloadUrl": "https://todoist.com/downloads",
+    "googlePlayUrl": "https://play.google.com/store/apps/details?id=com.todoist",
+    "appStoreUrl": "https://apps.apple.com/us/app/todoist-to-do-list-calendar/id572688855?uo=4",
+    "version": "26.12.18",
+    "isFeatured": false
+  },
+  {
+    "id": "app-469863705",
+    "itemType": "app",
+    "title": "Khan Academy",
+    "developer": "Khan Academy",
+    "publisher": "Khan Academy",
+    "releaseDate": "2012-03-11",
+    "description": "You can learn anything. For free. Spend an afternoon brushing up on statistics. Discover how the Krebs cycle works. Get a head start on next semester's geometry. Prepare for upcoming exams. Or, if you're feeling particularly adventurous, learn how fire-stick farming changes the landscape of Australia. Whether you're a student, teacher, homeschooler, principal, adult returning to the classroom after 20 years, or a friendly alien trying to get a leg up in earthly biology — Khan",
+    "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/13/b3/37/13b337e2-3351-9147-ecee-b6b48674ed31/AppIconDefault-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/512x512bb.jpg",
+    "coverUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource116/v4/6d/95/0a/6d950a24-dab9-cd4d-84d0-9bbb8f63fbd4/2202ea67-fa88-4a35-a215-26e47da28d94_0_APP_IPHONE_55_0.png/392x696bb.png",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource116/v4/6d/95/0a/6d950a24-dab9-cd4d-84d0-9bbb8f63fbd4/2202ea67-fa88-4a35-a215-26e47da28d94_0_APP_IPHONE_55_0.png/392x696bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource126/v4/f6/ba/14/f6ba1421-5cd5-6be9-27e9-d0fcef00dde8/5b614bf0-8fe3-4734-9af6-093a9c4ede20_1_APP_IPHONE_55_1.png/392x696bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource116/v4/1d/95/8b/1d958b3a-6db7-c084-407a-c3432e7d52b8/6f94f77f-3431-4f20-8007-d1d44a10f0a1_2_APP_IPHONE_55_2.png/392x696bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource126/v4/8b/ca/47/8bca474a-78be-33f4-b663-64a65d4e092a/ec539f1f-1de6-4808-b179-c0e2e8a2c2c4_3_APP_IPHONE_55_3.png/392x696bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource116/v4/46/c3/64/46c364dd-03a7-97c7-677e-b90e73d86c65/74f35ab9-2c8c-4a82-871d-6fe39a542ee6_4_APP_IPHONE_55_4.png/392x696bb.png"
+    ],
+    "categories": [
+      "Образование"
+    ],
+    "genres": [
+      "Education"
+    ],
+    "isFree": true,
+    "priceUsd": 0,
+    "originalPriceUsd": 0,
+    "discountPercent": 0,
+    "rating": 4.6,
+    "ratingsCount": 114215,
+    "popularityScore": 114215,
+    "sizeMb": 51.8,
+    "compatibility": "Android, iOS (iOS 15.0+ / Android 8.0+)",
+    "platforms": [
+      "Android",
+      "iOS"
+    ],
+    "officialWebsiteUrl": "https://www.khanacademy.org/",
+    "downloadUrl": "https://www.khanacademy.org/downloads",
+    "googlePlayUrl": "https://play.google.com/store/apps/details?id=org.khanacademy.android",
+    "appStoreUrl": "https://apps.apple.com/us/app/khan-academy/id469863705?uo=4",
+    "version": "8.5.2",
+    "isFeatured": false
+  },
+  {
+    "id": "app-766443283",
+    "itemType": "app",
+    "title": "Flashscore: Live Scores & News",
+    "developer": "Livesport s.r.o.",
+    "publisher": "Livesport s.r.o.",
+    "releaseDate": "2013-12-06",
+    "description": "Your ultimate live scores and sports news app. Goals, scores, and stories, all on Flashscore. Follow all the latest highlights across the world of sport, including soccer, tennis, basketball, ice hockey and much more. Choose from 30+ sports and 6000+ competitions and our tailored notifications will let you know about every important action of the match. Download Flashscore now and read the game like no one else! Key features: • Fastest live results: Get real-time updates with",
+    "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/99/91/a0/9991a080-f0d3-2104-d82f-36c80307b39c/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
+    "coverUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/4f/70/86/4f7086c8-60eb-7253-c5d6-4e4d251032f2/1.png/320x480bb.jpg",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/4f/70/86/4f7086c8-60eb-7253-c5d6-4e4d251032f2/1.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f3/fc/d0/f3fcd03f-8af7-3217-e8c3-c0e010a3a686/2.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/fc/ff/dc/fcffdc87-68a7-f3e1-17db-6832830f9b88/3.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/eb/2e/f8/eb2ef826-c020-8b8a-2ecb-119b45a26173/4.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/62/a1/2f/62a12f61-9616-8188-946b-75d86dd44493/5.png/320x480bb.jpg"
+    ],
+    "categories": [
+      "Спорт",
+      "Развлечения"
+    ],
+    "genres": [
+      "Sports",
+      "News"
+    ],
+    "isFree": true,
+    "priceUsd": 0,
+    "originalPriceUsd": 0,
+    "discountPercent": 0,
+    "rating": 4.8,
+    "ratingsCount": 113185,
+    "popularityScore": 113185,
+    "sizeMb": 254.3,
+    "compatibility": "Android, iOS (iOS 18.0+ / Android 8.0+)",
+    "platforms": [
+      "Android",
+      "iOS"
+    ],
+    "officialWebsiteUrl": "https://www.flashscore.com/",
+    "downloadUrl": "https://www.flashscore.com/",
+    "googlePlayUrl": "https://play.google.com/store/apps/details?id=eu.livesport.FlashScore_com",
+    "appStoreUrl": "https://apps.apple.com/us/app/flashscore-live-scores-news/id766443283?uo=4",
+    "version": "26.13.0",
+    "isFeatured": false
+  },
+  {
+    "id": "app-1232780281",
+    "itemType": "app",
+    "title": "Notion: Notes, Tasks, AI",
+    "developer": "Notion Labs, Incorporated",
+    "publisher": "Notion Labs, Incorporated",
+    "releaseDate": "2017-09-14",
+    "description": "Notion is an AI-powered all-in-one workspace that helps individuals and teams write notes, manage tasks, organize projects, and collaborate in one place. Whether you’re tracking personal to-do lists, writing and organizing class notes, or managing projects with a team, Notion helps users plan work, stay organized, and achieve goals. \"AI's everything app\" — Forbes Notion is a productivity app where you can write, plan, and organize your notes, projects, tasks and more. Ask Not",
+    "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/07/76/b9/0776b948-de2f-a297-6382-c6f48362e57d/AppIconProd-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/512x512bb.jpg",
+    "coverUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/4e/9c/7b/4e9c7b5a-4e44-af47-6389-1fce93ffc6de/NotionLabs_Notion_iOS-6.9_US_Screenshots_250924_01.png/320x480bb.jpg",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/4e/9c/7b/4e9c7b5a-4e44-af47-6389-1fce93ffc6de/NotionLabs_Notion_iOS-6.9_US_Screenshots_250924_01.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/8f/a4/5c/8fa45ce1-ea9a-8148-1928-b1939028c8ce/NotionLabs_Notion_iOS-6.9_US_Screenshots_250924_02.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/49/67/56/49675696-a92d-ba12-de33-59b79711b0f3/NotionLabs_Notion_iOS-6.9_US_Screenshots_250924_03.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/37/d0/f1/37d0f1dd-0541-712c-85f6-aa1fca59af7a/NotionLabs_Notion_iOS-6.9_US_Screenshots_250924_04.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/9e/45/71/9e457117-05e3-a2ab-8a04-c872306f707a/NotionLabs_Notion_iOS-6.9_US_Screenshots_250924_05.png/320x480bb.jpg"
+    ],
+    "categories": [
+      "Продуктивность",
+      "Инструменты"
+    ],
+    "genres": [
+      "Productivity",
+      "Business"
+    ],
+    "isFree": true,
+    "priceUsd": 0,
+    "originalPriceUsd": 0,
+    "discountPercent": 0,
+    "rating": 4.8,
+    "ratingsCount": 90957,
+    "popularityScore": 90957,
+    "sizeMb": 595.6,
+    "compatibility": "Android, iOS (iOS 18.0+ / Android 8.0+)",
+    "platforms": [
+      "Android",
+      "iOS"
+    ],
+    "officialWebsiteUrl": "https://www.notion.so/",
+    "downloadUrl": "https://www.notion.so/desktop",
+    "googlePlayUrl": "https://play.google.com/store/apps/details?id=notion.id",
+    "appStoreUrl": "https://apps.apple.com/us/app/notion-notes-tasks-ai/id1232780281?uo=4",
+    "version": "1.7.361",
+    "isFeatured": false
+  },
+  {
+    "id": "app-414706506",
+    "itemType": "app",
+    "title": "Google Translate",
+    "developer": "Google",
+    "publisher": "Google LLC",
+    "releaseDate": "2011-02-08",
+    "description": "Translate between up to 249 languages. Feature support varies by language: • Text: Translate between languages by typing • Offline: Translate with no internet connection • Instant camera translation: Translate text in images instantly by just pointing your camera • Photos: Translate text in taken or imported photos • Dictation: Translate spoken words and phrases • Conversations: Translate bilingual conversations on the fly • Transcribe: Continuously translate someone speaking",
+    "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/9b/d5/55/9bd555c9-3e09-b69f-64d5-41265f3c8a62/TranslateApp-0-0-1x_U007epad-0-0-0-1-0-0-0-85-220.png/512x512bb.jpg",
+    "coverUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/23/9c/41/239c41cb-7a00-9328-2d85-34455c3b1189/APP_IPHONE_55-11.png/392x696bb.png",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/23/9c/41/239c41cb-7a00-9328-2d85-34455c3b1189/APP_IPHONE_55-11.png/392x696bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/bf/7b/45/bf7b4518-d125-c94b-3e14-e9369fe9e385/APP_IPHONE_55-14.png/392x696bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/07/cb/1d/07cb1dc7-efa8-1468-7357-ef6407bb45ba/APP_IPHONE_55-2.png/392x696bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/8b/5a/43/8b5a438a-749b-2b71-aca6-25a51993f20d/APP_IPHONE_55-5.png/392x696bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/76/44/85/76448532-1d3e-598c-1205-10b4fd5db959/APP_IPHONE_55-8.png/392x696bb.png"
+    ],
+    "categories": [
+      "Инструменты",
+      "Образование"
+    ],
+    "genres": [
+      "Reference",
+      "Travel"
+    ],
+    "isFree": true,
+    "priceUsd": 0,
+    "originalPriceUsd": 0,
+    "discountPercent": 0,
+    "rating": 4.3,
+    "ratingsCount": 84426,
+    "popularityScore": 84426,
+    "sizeMb": 264.4,
+    "compatibility": "Android, iOS (iOS 18.0+ / Android 8.0+)",
+    "platforms": [
+      "Android",
+      "iOS"
+    ],
+    "officialWebsiteUrl": "https://translate.google.com/",
+    "downloadUrl": "https://translate.google.com/",
+    "googlePlayUrl": "https://play.google.com/store/apps/details?id=com.google.android.apps.translate",
+    "appStoreUrl": "https://apps.apple.com/us/app/google-translate/id414706506?uo=4",
+    "version": "10.50.421",
+    "isFeatured": false
+  },
+  {
+    "id": "app-932493382",
+    "itemType": "app",
+    "title": "Revolut: send, spend, and save",
+    "developer": "Revolut Ltd",
+    "publisher": "Revolut Ltd",
+    "releaseDate": "2015-03-01",
+    "description": "Join the 85+ million customers worldwide who use our app to spend, send, and save smarter. Make your spend, well-spent Pay any way, with physical cards, virtual cards, single-use virtual cards for extra protection, Google or Apple Pay Spend abroad with great exchange rates (fees additional to the rate provided may apply) Access 55+ K in-network ATMs worldwide with no fees Link your external bank accounts to stay on top of all your spending Design a physical card you vibe with",
+    "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/30/dc/b5/30dcb54e-9a38-09f2-4f8b-bef82a04e1a3/AppIcon-Production-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+    "coverUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/7f/0b/d3/7f0bd344-83ed-4aec-300f-3fa32a5e69d8/Screen_1_1206x2622.jpg/320x480bb.jpg",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/7f/0b/d3/7f0bd344-83ed-4aec-300f-3fa32a5e69d8/Screen_1_1206x2622.jpg/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/9d/01/3a/9d013a34-8054-9a22-8971-24b009c28cb4/Screen_2_1206x2622.jpg/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/32/da/a8/32daa828-6ec7-8a80-799b-cb25ad51d7bf/Screen_3_1206x2622.jpg/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/6f/1a/4d/6f1a4d2b-288a-eb53-4f54-65b507af1582/Screen_4_1206x2622.jpg/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/43/2a/56/432a566e-e9cd-4128-1f47-95f2e65cfec8/Screen_5_1206x2622.jpg/320x480bb.jpg"
+    ],
+    "categories": [
+      "Финансы"
+    ],
+    "genres": [
+      "Finance",
+      "Travel"
+    ],
+    "isFree": true,
+    "priceUsd": 0,
+    "originalPriceUsd": 0,
+    "discountPercent": 0,
+    "rating": 4.7,
+    "ratingsCount": 76552,
+    "popularityScore": 76552,
+    "sizeMb": 422.8,
+    "compatibility": "Android, iOS (iOS 15.0+ / Android 8.0+)",
+    "platforms": [
+      "Android",
+      "iOS"
+    ],
+    "officialWebsiteUrl": "https://www.revolut.com/",
+    "downloadUrl": "https://www.revolut.com/",
+    "googlePlayUrl": "https://play.google.com/store/apps/details?id=com.revolut.revolut",
+    "appStoreUrl": "https://apps.apple.com/us/app/revolut-send-spend-and-save/id932493382?uo=4",
+    "version": "10.160",
+    "isFeatured": false
+  },
+  {
+    "id": "app-618783545",
+    "itemType": "app",
+    "title": "Slack",
+    "developer": "Slack Technologies, Inc.",
+    "publisher": "SLACK TECHNOLOGIES L.L.C.",
+    "releaseDate": "2013-03-20",
+    "description": "Companies in every industry around the world grow their business in Slack because it gets busywork off their plates and wasteful meetings off their calendars. Slack brings everyone from coworkers, customers, and contractors into one secure place, so you don’t have to chase approvals or wait around on emails. Slack even has AI that can search to find the information you need instantly and summarize conversations to catch you up with a click. Better yet, Slack makes it easy for",
+    "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c1/05/5e/c1055e6e-6cd8-e1fc-e8b0-7e31436f0381/slack_icon_prod-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+    "coverUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/78/e1/b4/78e1b4e3-b819-5f59-9c6a-c0a8200b215b/93f78483-ed6a-4f45-bf05-4308c2ecb92f_iOS-iPhone6.5-Screenshot01.en-GB@3x-1.png/392x696bb.png",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/78/e1/b4/78e1b4e3-b819-5f59-9c6a-c0a8200b215b/93f78483-ed6a-4f45-bf05-4308c2ecb92f_iOS-iPhone6.5-Screenshot01.en-GB@3x-1.png/392x696bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/3f/35/47/3f3547b7-c3a2-edd6-9199-21a4da9c41f0/9776126f-a44a-4ecb-aa3e-ac35f8128ba0_iOS-iPhone5.5-Screenshot02.en-GB@3x.png/392x696bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/7d/09/7f/7d097fe3-4666-4367-a9da-e368f9b3ee33/b56b1f8b-323c-44c7-a6ce-f1b8c497af8c_iOS-iPhone5.5-Screenshot03.en-GB@3x.png/392x696bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/77/ee/69/77ee6938-9030-6c1f-f40b-ac894107c0de/b977cd3f-9493-4561-a830-2ddf2ce776ec_iOS-iPhone5.5-Screenshot04.en-GB@3x.png/392x696bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/40/24/05/4024058b-793d-99d2-566c-c79e386e7408/c493e707-8eb8-4153-bb33-651b128e7a55_iOS-iPhone5.5-Screenshot05.en-GB@3x.png/392x696bb.png"
+    ],
+    "categories": [
+      "Общение",
+      "Продуктивность"
+    ],
+    "genres": [
+      "Business",
+      "Productivity"
+    ],
+    "isFree": true,
+    "priceUsd": 0,
+    "originalPriceUsd": 0,
+    "discountPercent": 0,
+    "rating": 4.2,
+    "ratingsCount": 57093,
+    "popularityScore": 57093,
+    "sizeMb": 373.9,
+    "compatibility": "Android, iOS (iOS 18.0+ / Android 8.0+)",
+    "platforms": [
+      "Android",
+      "iOS"
+    ],
+    "officialWebsiteUrl": "https://slack.com/",
+    "downloadUrl": "https://slack.com/downloads/",
+    "googlePlayUrl": "https://play.google.com/store/apps/details?id=com.Slack",
+    "appStoreUrl": "https://apps.apple.com/us/app/slack/id618783545?uo=4",
+    "version": "26.12.30",
+    "isFeatured": false
+  },
+  {
+    "id": "app-1511601750",
+    "itemType": "app",
+    "title": "1Password: Password Manager",
+    "developer": "AgileBits Inc.",
+    "publisher": "AgileBits Inc.",
+    "releaseDate": "2022-08-09",
+    "description": "1Password is the world’s most loved password manager, trusted by millions of people and over 90,000 businesses to keep their secrets safe. \"1Password offers the best combination of features, compatibility, security, and ease of use.\" —Wirecutter == All your passwords on all your devices == 1Password makes it easy to create and use strong passwords, and sign in to any app or website in seconds. Your information is available on as many devices as you need, with beautifully-desi",
+    "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/64/e0/61/64e06116-ed05-cb48-0387-207a58b03d75/AppIcon-0-0-1x_U007epad-0-8-0-P3-85-220.png/512x512bb.jpg",
+    "coverUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/0e/74/89/0e748919-a29b-95aa-edbf-978ef23e1abb/04c938ec-4b22-47b0-9b24-d7d6c1ecc7d0_en-app-store-screenshots-iphone-8-01.png/392x696bb.png",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/0e/74/89/0e748919-a29b-95aa-edbf-978ef23e1abb/04c938ec-4b22-47b0-9b24-d7d6c1ecc7d0_en-app-store-screenshots-iphone-8-01.png/392x696bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/00/d8/c6/00d8c68a-b741-fb94-55ec-eaa3f9b354ea/19df5163-4fc1-4bfb-b5b4-a2863cc65632_en-app-store-screenshots-iphone-8-02.png/392x696bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/bd/df/0b/bddf0bcb-40c3-6657-2e26-8e79f1bbe57d/9f53f42e-0e51-44a5-804a-0377072bffd1_en-app-store-screenshots-iphone-8-05.png/392x696bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/9a/fd/13/9afd138d-108b-7440-e171-5a2d46b8f4f5/66c5450c-8752-4461-9ab4-dd9ba551b33d_en-app-store-screenshots-iphone-8-06.png/392x696bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/0f/bd/6a/0fbd6a76-9da7-5463-1032-b342bcfd5937/0b183d7d-8b74-42b7-ad90-ec887f1ce1d5_en-app-store-screenshots-iphone-8-08.png/392x696bb.png"
+    ],
+    "categories": [
+      "Безопасность",
+      "Продуктивность"
+    ],
+    "genres": [
+      "Productivity",
+      "Utilities"
+    ],
+    "isFree": true,
+    "priceUsd": 0,
+    "originalPriceUsd": 0,
+    "discountPercent": 0,
+    "rating": 4.7,
+    "ratingsCount": 49525,
+    "popularityScore": 49525,
+    "sizeMb": 408.1,
+    "compatibility": "Android, iOS (iOS 18.0+ / Android 8.0+)",
+    "platforms": [
+      "Android",
+      "iOS"
+    ],
+    "officialWebsiteUrl": "https://1password.com/",
+    "downloadUrl": "https://1password.com/downloads/",
+    "googlePlayUrl": "https://play.google.com/store/apps/details?id=com.1password.android",
+    "appStoreUrl": "https://apps.apple.com/us/app/1password-password-manager/id1511601750?uo=4",
+    "version": "8.12.50",
+    "isFeatured": false
+  },
+  {
+    "id": "app-1137397744",
+    "itemType": "app",
+    "title": "Bitwarden Password Manager",
+    "developer": "Bitwarden Inc",
+    "publisher": "Bitwarden Inc",
+    "releaseDate": "2016-09-02",
+    "description": "Bitwarden is the trusted open source password manager used by millions to secure their accounts from hackers and data breaches. Generate, save, and autofill strong passwords for every account on every device. Recognized by PCMag, WIRED, The Verge, CNET, G2, and more! AUTOFILL EVERYTHING INSTANTLY Never forget a password again. Autofill logins from anywhere, on any device. EASILY GENERATE STRONG PASSWORDS Protect all accounts with long, complex, and unique passwords. Generate ",
+    "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d2/17/d7/d217d7b3-67ba-c28b-8a2d-ab8eddab66de/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+    "coverUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b3/81/4f/b3814f0f-daec-d0a0-dd7a-44a2345b1cdd/apple-store-mobile-1.png/320x480bb.jpg",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b3/81/4f/b3814f0f-daec-d0a0-dd7a-44a2345b1cdd/apple-store-mobile-1.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/15/9f/45/159f45b7-cd76-7dee-5d3a-934d0760b0f2/apple-store-mobile-2.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/93/62/ba/9362ba31-2f78-6a30-c995-e660e55444d7/apple-store-mobile-3.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/5b/2b/6a/5b2b6a12-7588-ef6f-c1f0-93149bf7ceaf/apple-store-mobile-4.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ae/4e/98/ae4e9872-48e1-ef7a-bf2e-0a38fd32e274/apple-store-mobile-5.png/320x480bb.jpg"
+    ],
+    "categories": [
+      "Безопасность",
+      "Инструменты"
+    ],
+    "genres": [
+      "Productivity",
+      "Utilities"
+    ],
+    "isFree": true,
+    "priceUsd": 0,
+    "originalPriceUsd": 0,
+    "discountPercent": 0,
+    "rating": 4.8,
+    "ratingsCount": 38386,
+    "popularityScore": 38386,
+    "sizeMb": 126,
+    "compatibility": "Android, iOS (iOS 15.0+ / Android 8.0+)",
+    "platforms": [
+      "Android",
+      "iOS"
+    ],
+    "officialWebsiteUrl": "https://bitwarden.com/",
+    "downloadUrl": "https://bitwarden.com/download/",
+    "googlePlayUrl": "https://play.google.com/store/apps/details?id=com.x8bit.bitwarden",
+    "appStoreUrl": "https://apps.apple.com/us/app/bitwarden-password-manager/id1137397744?uo=4",
+    "version": "2026.12.0",
+    "isFeatured": false
+  },
+  {
+    "id": "app-292738169",
+    "itemType": "app",
+    "title": "Deezer: Music Player, Podcast",
+    "developer": "DEEZER SA",
+    "publisher": "DEEZER SA",
+    "releaseDate": "2008-10-31",
+    "description": "Deezer is more than just a music platform. It’s a fully personalized listening experience that adapts to you. Deezer is where you can embrace your tastes, turn up the volume, and Live the Music. With a Deezer Premium plan, you'll get everything you need in one app: Music you love, made for you • A massive global catalog with all the tracks you could ever want • Flow, your infinite, personalized mix of favorites and discoveries • Smart recommendations that perfectly match your",
+    "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/fe/43/7d/fe437df6-f392-40c6-9fcf-9776bb1da799/AppIcon-0-0-1x_U007epad-0-11-0-0-85-220.png/512x512bb.jpg",
+    "coverUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b8/e0/e6/b8e0e6a3-4e36-0837-7b82-34f2ac886c67/6cb0b9d0-7a66-469d-8d10-09b9ac016ab8_SONGCATCHER_EN.png/320x480bb.jpg",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b8/e0/e6/b8e0e6a3-4e36-0837-7b82-34f2ac886c67/6cb0b9d0-7a66-469d-8d10-09b9ac016ab8_SONGCATCHER_EN.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/69/ee/2e/69ee2e8e-9553-41ee-625a-d79b31e6a708/f6640af5-fd47-4f51-ba41-5ba1195354cd_SONGCATCHER_EN-1.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/80/1f/bb/801fbbd3-b234-3284-284c-36306874fe19/1290X2796-01_EN.jpg/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/1e/13/29/1e1329e6-b48f-d505-0558-622ece991af4/1290X2796-03-Flow.jpeg/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/9d/ca/6e/9dca6edf-3683-5f56-f61f-110fad926035/1290X2796-05-MusicQuizzes.jpeg/320x480bb.jpg"
+    ],
+    "categories": [
+      "Музыка",
+      "Развлечения"
+    ],
+    "genres": [
+      "Music",
+      "Entertainment"
+    ],
+    "isFree": true,
+    "priceUsd": 0,
+    "originalPriceUsd": 0,
+    "discountPercent": 0,
+    "rating": 4.7,
+    "ratingsCount": 36948,
+    "popularityScore": 36948,
+    "sizeMb": 237.3,
+    "compatibility": "Android, iOS (iOS 18.5+ / Android 8.0+)",
+    "platforms": [
+      "Android",
+      "iOS"
+    ],
+    "officialWebsiteUrl": "https://www.deezer.com/",
+    "downloadUrl": "https://www.deezer.com/download",
+    "googlePlayUrl": "https://play.google.com/store/apps/details?id=deezer.android.app",
+    "appStoreUrl": "https://apps.apple.com/us/app/deezer-music-player-podcast/id292738169?uo=4",
+    "version": "11.29.0",
+    "isFeatured": false
+  },
+  {
+    "id": "app-439438619",
+    "itemType": "app",
+    "title": "Snapseed: Photo Editor, Camera",
+    "developer": "Google",
+    "publisher": "Google LLC",
+    "releaseDate": "2011-06-07",
+    "description": "Snapseed is a complete and professional photo editor developed by Google. Pro-level tools, authentic film simulations, smart masking and more — all with no strings attached. == KEY FEATURES == • No Strings Attached: Get 30+ pro tools and filters - no subscriptions, purchases, ads, or watermarks • Vintage Styles: realistic film filters, plus Halation, Bloom, and Grain tools • Smart Masking: Instantly and intelligently isolate subjects or backgrounds with a single tap for fast,",
+    "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/9d/a5/47/9da54743-899e-3228-1ff0-81b2551e6d29/ProdAppIcon-0-0-1x_U007epad-0-0-0-1-0-0-0-85-220.png/512x512bb.jpg",
+    "coverUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/05/90/b0/0590b090-b7f5-17a1-2f39-4b0674c13d0c/APP_IPHONE_67-0.png/320x480bb.jpg",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/05/90/b0/0590b090-b7f5-17a1-2f39-4b0674c13d0c/APP_IPHONE_67-0.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f0/fb/cb/f0fbcb06-e24b-d5b7-eccc-bd98fc865b4d/APP_IPHONE_67-1.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/37/cc/1c/37cc1c99-2645-34f8-3086-11307e2432e5/APP_IPHONE_67-2.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/37/e9/8d/37e98db7-9335-032b-20d1-c03ac64b5668/APP_IPHONE_67-3.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a9/38/c1/a938c135-d1a3-d084-65f1-beb1d89e9e60/APP_IPHONE_67-4.png/320x480bb.jpg"
+    ],
+    "categories": [
+      "Фотография",
+      "Инструменты"
+    ],
+    "genres": [
+      "Photo & Video",
+      "Lifestyle"
+    ],
+    "isFree": true,
+    "priceUsd": 0,
+    "originalPriceUsd": 0,
+    "discountPercent": 0,
+    "rating": 4.9,
+    "ratingsCount": 33482,
+    "popularityScore": 33482,
+    "sizeMb": 236.1,
+    "compatibility": "Android, iOS (iOS 17.0+ / Android 8.0+)",
+    "platforms": [
+      "Android",
+      "iOS"
+    ],
+    "officialWebsiteUrl": "https://support.google.com/snapseed/",
+    "downloadUrl": "https://play.google.com/store/apps/details?id=com.niksoftware.snapseed",
+    "googlePlayUrl": "https://play.google.com/store/apps/details?id=com.niksoftware.snapseed",
+    "appStoreUrl": "https://apps.apple.com/us/app/snapseed-photo-editor-camera/id439438619?uo=4",
+    "version": "4.2.5",
+    "isFeatured": false
+  },
+  {
+    "id": "app-300704847",
+    "itemType": "app",
+    "title": "Speedtest by Ookla",
+    "developer": "Ookla",
+    "publisher": "Ookla",
+    "releaseDate": "2009-01-04",
+    "description": "Use Speedtest® for a quick, easy, one-tap connection internet speed test—accurate anywhere thanks to our global server network. Explore mobile network coverage with Speedtest Maps based on real-world data gathered by the Speedtest app. See performance by provider to find out where you’re likely to experience strong connectivity. Easily switch between providers and regions to compare coverage in the locations you frequent. Video testing empowers you with a real-time assessment",
+    "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c6/4a/85/c64a8539-0e56-4c1f-7aa0-5763898f67b9/AppIcon-0-0-1x_U007emarketing-0-8-0-sRGB-85-220.png/512x512bb.jpg",
+    "coverUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f2/95/59/f295594e-ed8c-2963-d890-c446a7ef79ac/01_-_Take_a_Speedtest_5.5.png/392x696bb.png",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f2/95/59/f295594e-ed8c-2963-d890-c446a7ef79ac/01_-_Take_a_Speedtest_5.5.png/392x696bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/39/7d/34/397d3457-ac22-8b64-6689-d974517097d2/02a_-_Status_5.5.png/392x696bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/86/1b/5a/861b5a75-dadd-dc7e-f02a-fa22c73bf182/02b_-_Status_5.png/392x696bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/26/70/7e/26707ef9-0283-898a-fe83-bc48e85801db/7a1503c5-eb13-4767-8923-701d6b2a6f39_03_-_Universal_Results_5.5.png/392x696bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/c6/10/bb/c610bb08-4870-c5bd-1a3c-abdd86a7d2bc/aa362a51-2b88-4f46-bb8b-5b83e552a164_04_-_Detailed_Results_5.5.png/392x696bb.png"
+    ],
+    "categories": [
+      "Инструменты",
+      "Безопасность"
+    ],
+    "genres": [
+      "Utilities",
+      "Reference"
+    ],
+    "isFree": true,
+    "priceUsd": 0,
+    "originalPriceUsd": 0,
+    "discountPercent": 0,
+    "rating": 4.5,
+    "ratingsCount": 28577,
+    "popularityScore": 28577,
+    "sizeMb": 159.9,
+    "compatibility": "Android, iOS (iOS 15.0+ / Android 8.0+)",
+    "platforms": [
+      "Android",
+      "iOS"
+    ],
+    "officialWebsiteUrl": "https://www.speedtest.net/",
+    "downloadUrl": "https://www.speedtest.net/apps",
+    "googlePlayUrl": "https://play.google.com/store/apps/details?id=org.zwanoo.android.speedtest",
+    "appStoreUrl": "https://apps.apple.com/us/app/speedtest-by-ookla/id300704847?uo=4",
+    "version": "7.1.4",
+    "isFeatured": false
+  },
+  {
+    "id": "app-650377962",
+    "itemType": "app",
+    "title": "VLC media player",
+    "developer": "VideoLAN",
+    "publisher": "VideoLAN",
+    "releaseDate": "2013-07-19",
+    "description": "VLC is a free and open source cross-platform multimedia player. It can play all your movies, shows and music in most formats directly without conversion. It allows file synchronization with Dropbox, GDrive, OneDrive, Box, iCloud Drive, iTunes, direct downloads and through Wi-Fi sharing as well as streaming from SMB, FTP, SFTP, NFS, UPnP/DLNA media servers and the web. VLC offers support for advanced subtitles including full SSA compatibility, multi-track audio, playback speed",
+    "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/8a/bc/8f/8abc8f02-7df8-3fd3-13c1-ebd03a61f9e2/AppIcon-0-0-1x_U007emarketing-0-0-0-8-0-0-85-220.png/512x512bb.jpg",
+    "coverUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource126/v4/da/58/1e/da581e6f-804d-57dc-b9e5-f5498d5a48ed/7c4904a8-24c0-401e-bd5a-d8959e87d3b3_iPhone_6s_Plus-audio_tab_artists.png/392x696bb.png",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource126/v4/da/58/1e/da581e6f-804d-57dc-b9e5-f5498d5a48ed/7c4904a8-24c0-401e-bd5a-d8959e87d3b3_iPhone_6s_Plus-audio_tab_artists.png/392x696bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource126/v4/9c/31/49/9c3149e1-7732-0b50-b421-9629f7da8db4/8fe87d9c-a517-46e7-b5d8-a2fe1b0d8526_iPhone_6s_Plus-audio_tab_tracks.png/392x696bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource126/v4/e4/83/d3/e483d378-bcb3-9565-2c4d-0c4abba8b637/6f009248-bd43-41db-a2cb-a8fc303bfc30_iPhone_6s_Plus-video_tab.png/392x696bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource116/v4/34/e4/21/34e421ad-2100-69bb-6e49-b22c12496004/5fc0cca9-fd8a-4989-a1f9-dad6d75b5a55_iPhone_6s_Plus-video_tab_playback.png/406x228bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource116/v4/b5/a0/0c/b5a00c19-a1f8-b783-66c7-448df1028235/6f8ba919-8b7b-47e2-afdd-4db6a0daeed5_iPad_Pro__U002812.9-inch_U0029__U00285th_generation_U0029-audio_tab_artists.png/576x768bb.png"
+    ],
+    "categories": [
+      "Видео",
+      "Инструменты"
+    ],
+    "genres": [
+      "Photo & Video",
+      "Entertainment"
+    ],
+    "isFree": true,
+    "priceUsd": 0,
+    "originalPriceUsd": 0,
+    "discountPercent": 0,
+    "rating": 3.7,
+    "ratingsCount": 6191,
+    "popularityScore": 6191,
+    "sizeMb": 67.1,
+    "compatibility": "Android, iOS (iOS 13.0+ / Android 8.0+)",
+    "platforms": [
+      "Android",
+      "iOS"
+    ],
+    "officialWebsiteUrl": "https://www.videolan.org/vlc/",
+    "downloadUrl": "https://www.videolan.org/vlc/",
+    "googlePlayUrl": "https://play.google.com/store/apps/details?id=org.videolan.vlc",
+    "appStoreUrl": "https://apps.apple.com/us/app/vlc-media-player/id650377962?uo=4",
+    "version": "3.7.4",
+    "isFeatured": false
+  },
+  {
+    "id": "app-1557175442",
+    "itemType": "app",
+    "title": "Obsidian - Connected Notes",
+    "developer": "Dynalist Inc.",
+    "publisher": "Dynalist Inc.",
+    "releaseDate": "2021-07-10",
+    "description": "Obsidian is a powerful knowledge base that works on top of a local folder of plain text Markdown files. It is a second brain, for you, forever. Now available on the go for iOS! Features include: - Customizable toolbar - Pull down quick actions - Graph view - Community plugins - Themes - Sidebar pinning for tablet - iCloud vaults",
+    "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/9f/6e/41/9f6e419e-d85c-d3b6-550b-40c51bf9ff26/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+    "coverUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource122/v4/d2/2f/09/d22f093d-b50c-3bb2-6277-f119c1e71986/d3dde89e-453a-4ae6-bbd1-cacd5424afb5_1.png/392x696bb.png",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource122/v4/d2/2f/09/d22f093d-b50c-3bb2-6277-f119c1e71986/d3dde89e-453a-4ae6-bbd1-cacd5424afb5_1.png/392x696bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource122/v4/00/aa/7a/00aa7a68-e75b-e84c-9359-8215e131c432/9ee95548-8b05-406b-a4f9-f9d2b42e8cb0_2.png/392x696bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource112/v4/aa/1e/50/aa1e503e-a96a-70af-d352-3d613c293cef/769f649e-06d2-4d9b-8184-053fc5c53da8_3.png/392x696bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource122/v4/4c/04/d9/4c04d969-bf6f-168b-25f8-94af958e14bc/86090b2d-b1b9-4e32-b612-01cf91d56e66_4.png/392x696bb.png",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource112/v4/33/53/38/3353388d-d3f7-61d7-70f6-a1955cacc079/b3602843-b9b0-4f39-8098-639c867bab11_5.png/392x696bb.png"
+    ],
+    "categories": [
+      "Продуктивность",
+      "Инструменты"
+    ],
+    "genres": [
+      "Productivity",
+      "Reference"
+    ],
+    "isFree": true,
+    "priceUsd": 0,
+    "originalPriceUsd": 0,
+    "discountPercent": 0,
+    "rating": 4.5,
+    "ratingsCount": 2888,
+    "popularityScore": 2888,
+    "sizeMb": 38.8,
+    "compatibility": "Android, iOS (iOS 15.6+ / Android 8.0+)",
+    "platforms": [
+      "Android",
+      "iOS"
+    ],
+    "officialWebsiteUrl": "https://obsidian.md/",
+    "downloadUrl": "https://obsidian.md/download",
+    "googlePlayUrl": "https://play.google.com/store/apps/details?id=md.obsidian",
+    "appStoreUrl": "https://apps.apple.com/us/app/obsidian-connected-notes/id1557175442?uo=4",
+    "version": "1.15.1",
+    "isFeatured": false
+  }
+]

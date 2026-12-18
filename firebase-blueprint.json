@@ -1,0 +1,170 @@
+{
+  "entities": {
+    "UserProfile": {
+      "title": "UserProfile",
+      "description": "Private user account profile stored in Firestore",
+      "type": "object",
+      "properties": {
+        "uid": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "email": { "type": "string", "format": "email", "maxLength": 200 },
+        "displayName": { "type": "string", "minLength": 1, "maxLength": 80 },
+        "avatarUrl": { "type": "string", "maxLength": 500 },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["uid", "email", "displayName", "avatarUrl", "createdAt", "updatedAt"]
+    },
+    "FavoriteGame": {
+      "title": "FavoriteGame",
+      "description": "User bookmarked/favorite game entry",
+      "type": "object",
+      "properties": {
+        "gameId": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "title": { "type": "string", "minLength": 1, "maxLength": 180 },
+        "coverUrl": { "type": "string", "maxLength": 500 },
+        "addedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["gameId", "title", "coverUrl", "addedAt"]
+    },
+    "ViewHistoryItem": {
+      "title": "ViewHistoryItem",
+      "description": "User recently viewed game record",
+      "type": "object",
+      "properties": {
+        "gameId": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "title": { "type": "string", "minLength": 1, "maxLength": 180 },
+        "coverUrl": { "type": "string", "maxLength": 500 },
+        "viewedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["gameId", "title", "coverUrl", "viewedAt"]
+    },
+    "OrderRecord": {
+      "title": "OrderRecord",
+      "description": "User digital storefront order or free license claim",
+      "type": "object",
+      "properties": {
+        "orderId": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "userId": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "items": { "type": "array" },
+        "totalAmount": { "type": "number" },
+        "currency": { "type": "string", "enum": ["USD"] },
+        "status": { "type": "string", "enum": ["pending_payment", "free_claimed", "cancelled"] },
+        "paymentNote": { "type": "string", "maxLength": 250 },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["orderId", "userId", "items", "totalAmount", "currency", "status", "paymentNote", "createdAt", "updatedAt"]
+    },
+    "GameReview": {
+      "title": "GameReview",
+      "description": "Verified user review and rating for a game",
+      "type": "object",
+      "properties": {
+        "gameId": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "userId": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "authorName": { "type": "string", "minLength": 1, "maxLength": 80 },
+        "authorAvatar": { "type": "string", "maxLength": 500 },
+        "rating": { "type": "number" },
+        "comment": { "type": "string", "minLength": 3, "maxLength": 1500 },
+        "status": { "type": "string", "enum": ["published", "hidden"] },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["gameId", "userId", "authorName", "authorAvatar", "rating", "comment", "status", "createdAt", "updatedAt"]
+    },
+    "CustomGame": {
+      "title": "CustomGame",
+      "description": "Admin-managed game entry or price/image override",
+      "type": "object",
+      "properties": {
+        "gameId": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "title": { "type": "string", "minLength": 1, "maxLength": 180 },
+        "developer": { "type": "string", "minLength": 1, "maxLength": 140 },
+        "publisher": { "type": "string", "minLength": 1, "maxLength": 140 },
+        "description": { "type": "string", "minLength": 5, "maxLength": 3000 },
+        "coverUrl": { "type": "string", "minLength": 1, "maxLength": 500 },
+        "screenshots": { "type": "array" },
+        "categories": { "type": "array" },
+        "isFree": { "type": "boolean" },
+        "priceUsd": { "type": "number" },
+        "discountPercent": { "type": "number" },
+        "officialStoreUrl": { "type": "string", "maxLength": 500 },
+        "isActive": { "type": "boolean" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["gameId", "title", "developer", "publisher", "description", "coverUrl", "screenshots", "categories", "isFree", "priceUsd", "discountPercent", "officialStoreUrl", "isActive", "updatedAt"]
+    },
+    "CategoryConfig": {
+      "title": "CategoryConfig",
+      "description": "Admin-managed category metadata",
+      "type": "object",
+      "properties": {
+        "slug": { "type": "string", "minLength": 1, "maxLength": 64, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "name": { "type": "string", "minLength": 1, "maxLength": 80 },
+        "description": { "type": "string", "maxLength": 300 },
+        "isVisible": { "type": "boolean" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["slug", "name", "description", "isVisible", "updatedAt"]
+    },
+    "AdminMember": {
+      "title": "AdminMember",
+      "description": "Authorized admin UID registry",
+      "type": "object",
+      "properties": {
+        "uid": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "grantedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["uid", "grantedAt"]
+    },
+    "HiddenGame": {
+      "title": "HiddenGame",
+      "description": "Admin soft-delete marker for base catalog games",
+      "type": "object",
+      "properties": {
+        "gameId": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "hidden": { "type": "boolean" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["gameId", "hidden", "updatedAt"]
+    }
+  },
+  "firestore": {
+    "/users/{userId}": {
+      "schema": { "$ref": "#/entities/UserProfile" },
+      "description": "Private user profile documents isolated to owner and admins"
+    },
+    "/users/{userId}/favorites/{gameId}": {
+      "schema": { "$ref": "#/entities/FavoriteGame" },
+      "description": "User favorite games subcollection"
+    },
+    "/users/{userId}/history/{gameId}": {
+      "schema": { "$ref": "#/entities/ViewHistoryItem" },
+      "description": "User recently viewed games subcollection"
+    },
+    "/users/{userId}/orders/{orderId}": {
+      "schema": { "$ref": "#/entities/OrderRecord" },
+      "description": "User storefront orders and free game claims"
+    },
+    "/reviews/{reviewId}": {
+      "schema": { "$ref": "#/entities/GameReview" },
+      "description": "Public game reviews with admin moderation"
+    },
+    "/customGames/{gameId}": {
+      "schema": { "$ref": "#/entities/CustomGame" },
+      "description": "Admin-managed games and catalog overrides"
+    },
+    "/hiddenGames/{gameId}": {
+      "schema": { "$ref": "#/entities/HiddenGame" },
+      "description": "Admin soft-deletion markers for base catalog games"
+    },
+    "/categories/{categoryId}": {
+      "schema": { "$ref": "#/entities/CategoryConfig" },
+      "description": "Admin-managed categories"
+    },
+    "/admins/{adminId}": {
+      "schema": { "$ref": "#/entities/AdminMember" },
+      "description": "Admin RBAC membership documents"
+    }
+  }
+}

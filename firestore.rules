@@ -1,0 +1,287 @@
+rules_version = '2';
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // Global default-deny safety net
+    match /{document=**} {
+      allow read, write: if false;
+    }
+
+    function isValidId(id) {
+      return id is string && id.size() >= 1 && id.size() <= 128 && id.matches('^[a-zA-Z0-9_\\-]+$');
+    }
+
+    function incoming() {
+      return request.resource.data;
+    }
+
+    function existing() {
+      return resource.data;
+    }
+
+    function isSignedIn() {
+      return request.auth != null;
+    }
+
+    function isVerifiedUser() {
+      return isSignedIn() && request.auth.token.email_verified == true;
+    }
+
+    function isOwner(userId) {
+      return isSignedIn() && request.auth.uid == userId;
+    }
+
+    function isAdmin() {
+      return isVerifiedUser() && (
+        request.auth.token.email == 'reivze95@gmail.com' ||
+        exists(/databases/$(database)/documents/admins/$(request.auth.uid))
+      );
+    }
+
+    function isValidUserProfile(data, userId) {
+      return data.keys().hasAll(['uid', 'email', 'displayName', 'avatarUrl', 'createdAt', 'updatedAt'])
+        && data.keys().hasOnly(['uid', 'email', 'displayName', 'avatarUrl', 'createdAt', 'updatedAt'])
+        && data.uid == userId
+        && isValidId(data.uid)
+        && data.email is string && data.email.size() >= 3 && data.email.size() <= 200
+        && data.displayName is string && data.displayName.size() >= 1 && data.displayName.size() <= 80
+        && data.avatarUrl is string && data.avatarUrl.size() <= 500
+        && data.createdAt is timestamp
+        && data.updatedAt is timestamp;
+    }
+
+    function isValidFavorite(data, gameId) {
+      return data.keys().hasAll(['gameId', 'title', 'coverUrl', 'addedAt'])
+        && data.keys().hasOnly(['gameId', 'title', 'coverUrl', 'addedAt'])
+        && data.gameId == gameId
+        && isValidId(data.gameId)
+        && data.title is string && data.title.size() >= 1 && data.title.size() <= 180
+        && data.coverUrl is string && data.coverUrl.size() <= 500
+        && data.addedAt is timestamp;
+    }
+
+    function isValidHistoryItem(data, gameId) {
+      return data.keys().hasAll(['gameId', 'title', 'coverUrl', 'viewedAt'])
+        && data.keys().hasOnly(['gameId', 'title', 'coverUrl', 'viewedAt'])
+        && data.gameId == gameId
+        && isValidId(data.gameId)
+        && data.title is string && data.title.size() >= 1 && data.title.size() <= 180
+        && data.coverUrl is string && data.coverUrl.size() <= 500
+        && data.viewedAt is timestamp;
+    }
+
+    function isValidOrder(data, orderId, userId) {
+      return data.keys().hasAll(['orderId', 'userId', 'items', 'totalAmount', 'currency', 'status', 'paymentNote', 'createdAt', 'updatedAt'])
+        && data.keys().hasOnly(['orderId', 'userId', 'items', 'totalAmount', 'currency', 'status', 'paymentNote', 'createdAt', 'updatedAt'])
+        && data.orderId == orderId
+        && isValidId(data.orderId)
+        && data.userId == userId
+        && isValidId(data.userId)
+        && data.items is list && data.items.size() >= 1 && data.items.size() <= 25 && data.items[0] is map
+        && data.totalAmount is number && data.totalAmount >= 0 && data.totalAmount <= 100000
+        && data.currency == 'USD'
+        && data.status in ['pending_payment', 'free_claimed', 'cancelled']
+        && data.paymentNote is string && data.paymentNote.size() <= 250
+        && data.createdAt is timestamp
+        && data.updatedAt is timestamp;
+    }
+
+    function isValidReview(data) {
+      return data.keys().hasAll(['gameId', 'userId', 'authorName', 'authorAvatar', 'rating', 'comment', 'status', 'createdAt', 'updatedAt'])
+        && data.keys().hasOnly(['gameId', 'userId', 'authorName', 'authorAvatar', 'rating', 'comment', 'status', 'createdAt', 'updatedAt'])
+        && isValidId(data.gameId)
+        && isValidId(data.userId)
+        && data.authorName is string && data.authorName.size() >= 1 && data.authorName.size() <= 80
+        && data.authorAvatar is string && data.authorAvatar.size() <= 500
+        && data.rating is number && data.rating >= 1 && data.rating <= 5
+        && data.comment is string && data.comment.size() >= 3 && data.comment.size() <= 1500
+        && data.status in ['published', 'hidden']
+        && data.createdAt is timestamp
+        && data.updatedAt is timestamp;
+    }
+
+    function isValidCustomGame(data, gameId) {
+      return data.keys().hasAll(['gameId', 'title', 'developer', 'publisher', 'description', 'coverUrl', 'screenshots', 'categories', 'isFree', 'priceUsd', 'discountPercent', 'officialStoreUrl', 'isActive', 'updatedAt'])
+        && data.keys().hasOnly(['gameId', 'title', 'developer', 'publisher', 'description', 'coverUrl', 'screenshots', 'categories', 'isFree', 'priceUsd', 'discountPercent', 'officialStoreUrl', 'isActive', 'updatedAt'])
+        && data.gameId == gameId
+        && isValidId(data.gameId)
+        && data.title is string && data.title.size() >= 1 && data.title.size() <= 180
+        && data.developer is string && data.developer.size() >= 1 && data.developer.size() <= 140
+        && data.publisher is string && data.publisher.size() >= 1 && data.publisher.size() <= 140
+        && data.description is string && data.description.size() >= 5 && data.description.size() <= 3000
+        && data.coverUrl is string && data.coverUrl.size() >= 1 && data.coverUrl.size() <= 500
+        && data.screenshots is list && data.screenshots.size() <= 10 && (data.screenshots.size() == 0 || data.screenshots[0] is string)
+        && data.categories is list && data.categories.size() >= 1 && data.categories.size() <= 10 && data.categories[0] is string
+        && data.isFree is bool
+        && data.priceUsd is number && data.priceUsd >= 0 && data.priceUsd <= 10000
+        && data.discountPercent is number && data.discountPercent >= 0 && data.discountPercent <= 99
+        && data.officialStoreUrl is string && data.officialStoreUrl.size() <= 500
+        && data.isActive is bool
+        && data.updatedAt is timestamp;
+    }
+
+    function isValidHiddenGame(data, gameId) {
+      return data.keys().hasAll(['gameId', 'hidden', 'updatedAt'])
+        && data.keys().hasOnly(['gameId', 'hidden', 'updatedAt'])
+        && data.gameId == gameId
+        && isValidId(data.gameId)
+        && data.hidden is bool
+        && data.updatedAt is timestamp;
+    }
+
+    function isValidCategory(data, categoryId) {
+      return data.keys().hasAll(['slug', 'name', 'description', 'isVisible', 'updatedAt'])
+        && data.keys().hasOnly(['slug', 'name', 'description', 'isVisible', 'updatedAt'])
+        && data.slug == categoryId
+        && isValidId(data.slug)
+        && data.name is string && data.name.size() >= 1 && data.name.size() <= 80
+        && data.description is string && data.description.size() <= 300
+        && data.isVisible is bool
+        && data.updatedAt is timestamp;
+    }
+
+    function isValidAdminMember(data, adminId) {
+      return data.keys().hasAll(['uid', 'grantedAt'])
+        && data.keys().hasOnly(['uid', 'grantedAt'])
+        && data.uid == adminId
+        && isValidId(data.uid)
+        && data.grantedAt is timestamp;
+    }
+
+    match /users/{userId} {
+      allow get: if isValidId(userId) && (isOwner(userId) || isAdmin());
+      allow list: if isAdmin() || (isSignedIn() && resource.data.uid == request.auth.uid);
+      allow create: if isVerifiedUser() && isValidId(userId) && isOwner(userId)
+        && isValidUserProfile(incoming(), userId)
+        && incoming().createdAt == request.time
+        && incoming().updatedAt == request.time;
+      allow update: if isVerifiedUser() && isValidId(userId)
+        && isValidUserProfile(incoming(), userId)
+        && incoming().uid == existing().uid
+        && incoming().email == existing().email
+        && incoming().createdAt == existing().createdAt
+        && incoming().updatedAt == request.time
+        && (isOwner(userId) || isAdmin())
+        && incoming().diff(existing()).affectedKeys().hasOnly(['displayName', 'avatarUrl', 'updatedAt']);
+      allow delete: if isAdmin();
+
+      match /favorites/{gameId} {
+        allow get: if isValidId(userId) && isValidId(gameId) && (isOwner(userId) || isAdmin());
+        allow list: if isValidId(userId) && (isOwner(userId) || isAdmin());
+        allow create: if isVerifiedUser() && isValidId(userId) && isValidId(gameId) && isOwner(userId)
+          && isValidFavorite(incoming(), gameId)
+          && incoming().addedAt == request.time;
+        allow update: if isVerifiedUser() && isValidId(userId) && isValidId(gameId) && isOwner(userId)
+          && isValidFavorite(incoming(), gameId)
+          && incoming().addedAt == request.time
+          && incoming().diff(existing()).affectedKeys().hasOnly(['title', 'coverUrl', 'addedAt']);
+        allow delete: if isVerifiedUser() && isValidId(userId) && isValidId(gameId) && (isOwner(userId) || isAdmin());
+      }
+
+      match /history/{gameId} {
+        allow get: if isValidId(userId) && isValidId(gameId) && (isOwner(userId) || isAdmin());
+        allow list: if isValidId(userId) && (isOwner(userId) || isAdmin());
+        allow create: if isVerifiedUser() && isValidId(userId) && isValidId(gameId) && isOwner(userId)
+          && isValidHistoryItem(incoming(), gameId)
+          && incoming().viewedAt == request.time;
+        allow update: if isVerifiedUser() && isValidId(userId) && isValidId(gameId) && isOwner(userId)
+          && isValidHistoryItem(incoming(), gameId)
+          && incoming().viewedAt == request.time
+          && incoming().diff(existing()).affectedKeys().hasOnly(['title', 'coverUrl', 'viewedAt']);
+        allow delete: if isVerifiedUser() && isValidId(userId) && isValidId(gameId) && (isOwner(userId) || isAdmin());
+      }
+
+      match /orders/{orderId} {
+        allow get: if isValidId(userId) && isValidId(orderId) && (isOwner(userId) || isAdmin());
+        allow list: if isValidId(userId) && (isOwner(userId) || isAdmin());
+        allow create: if isVerifiedUser() && isValidId(userId) && isValidId(orderId) && isOwner(userId)
+          && isValidOrder(incoming(), orderId, userId)
+          && incoming().status in ['pending_payment', 'free_claimed']
+          && incoming().createdAt == request.time
+          && incoming().updatedAt == request.time;
+        allow update: if isAdmin() && isValidId(userId) && isValidId(orderId)
+          && isValidOrder(incoming(), orderId, userId)
+          && incoming().orderId == existing().orderId
+          && incoming().userId == existing().userId
+          && incoming().createdAt == existing().createdAt
+          && incoming().updatedAt == request.time
+          && incoming().diff(existing()).affectedKeys().hasOnly(['status', 'paymentNote', 'updatedAt']);
+        allow delete: if isAdmin() && isValidId(userId) && isValidId(orderId);
+      }
+    }
+
+    match /reviews/{reviewId} {
+      allow get: if isValidId(reviewId) && (resource.data.status == 'published' || isAdmin() || (isSignedIn() && resource.data.userId == request.auth.uid));
+      allow list: if resource.data.status == 'published' || isAdmin() || (isSignedIn() && resource.data.userId == request.auth.uid);
+      allow create: if isVerifiedUser() && isValidId(reviewId)
+        && isValidReview(incoming())
+        && incoming().userId == request.auth.uid
+        && incoming().status == 'published'
+        && incoming().createdAt == request.time
+        && incoming().updatedAt == request.time;
+      allow update: if isVerifiedUser() && isValidId(reviewId)
+        && isValidReview(incoming())
+        && incoming().gameId == existing().gameId
+        && incoming().userId == existing().userId
+        && incoming().createdAt == existing().createdAt
+        && incoming().updatedAt == request.time
+        && (
+          (isAdmin() && incoming().diff(existing()).affectedKeys().hasOnly(['status', 'updatedAt'])) ||
+          (existing().userId == request.auth.uid && incoming().status == existing().status && incoming().diff(existing()).affectedKeys().hasOnly(['rating', 'comment', 'authorName', 'authorAvatar', 'updatedAt']))
+        );
+      allow delete: if isValidId(reviewId) && (isAdmin() || (isVerifiedUser() && resource.data.userId == request.auth.uid));
+    }
+
+    match /customGames/{gameId} {
+      allow get: if isValidId(gameId) && (resource.data.isActive == true || isAdmin());
+      allow list: if resource.data.isActive == true || isAdmin();
+      allow create: if isAdmin() && isValidId(gameId)
+        && isValidCustomGame(incoming(), gameId)
+        && incoming().updatedAt == request.time;
+      allow update: if isAdmin() && isValidId(gameId)
+        && isValidCustomGame(incoming(), gameId)
+        && incoming().gameId == existing().gameId
+        && incoming().updatedAt == request.time
+        && incoming().diff(existing()).affectedKeys().hasOnly(['title', 'developer', 'publisher', 'description', 'coverUrl', 'screenshots', 'categories', 'isFree', 'priceUsd', 'discountPercent', 'officialStoreUrl', 'isActive', 'updatedAt']);
+      allow delete: if isAdmin() && isValidId(gameId);
+    }
+
+    match /hiddenGames/{gameId} {
+      allow get: if isValidId(gameId) && (resource.data.hidden == true || isAdmin());
+      allow list: if resource.data.hidden == true || isAdmin();
+      allow create: if isAdmin() && isValidId(gameId)
+        && isValidHiddenGame(incoming(), gameId)
+        && incoming().updatedAt == request.time;
+      allow update: if isAdmin() && isValidId(gameId)
+        && isValidHiddenGame(incoming(), gameId)
+        && incoming().gameId == existing().gameId
+        && incoming().updatedAt == request.time
+        && incoming().diff(existing()).affectedKeys().hasOnly(['hidden', 'updatedAt']);
+      allow delete: if isAdmin() && isValidId(gameId);
+    }
+
+    match /categories/{categoryId} {
+      allow get: if isValidId(categoryId) && (resource.data.isVisible == true || isAdmin());
+      allow list: if resource.data.isVisible == true || isAdmin();
+      allow create: if isAdmin() && isValidId(categoryId)
+        && isValidCategory(incoming(), categoryId)
+        && incoming().updatedAt == request.time;
+      allow update: if isAdmin() && isValidId(categoryId)
+        && isValidCategory(incoming(), categoryId)
+        && incoming().slug == existing().slug
+        && incoming().updatedAt == request.time
+        && incoming().diff(existing()).affectedKeys().hasOnly(['name', 'description', 'isVisible', 'updatedAt']);
+      allow delete: if isAdmin() && isValidId(categoryId);
+    }
+
+    match /admins/{adminId} {
+      allow get: if isAdmin() && isValidId(adminId);
+      allow list: if isAdmin() && resource.data.uid is string;
+      allow create: if isAdmin() && isValidId(adminId)
+        && isValidAdminMember(incoming(), adminId)
+        && incoming().grantedAt == request.time;
+      allow update: if false;
+      allow delete: if isAdmin() && isValidId(adminId);
+    }
+  }
+}

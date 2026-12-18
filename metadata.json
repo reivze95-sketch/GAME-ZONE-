@@ -1,0 +1,8 @@
+{
+  "name": "GAMEZONE — Ultimate Gaming Marketplace",
+  "description": "Полноценный игровой маркетплейс GAMEZONE с каталогом из 800+ реальных игр, мгновенным поиском, браузерными играми, магазином, киберспортом, новостями и профилями игроков.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

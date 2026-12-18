@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="gzGrad" x1="8" y1="6" x2="56" y2="58" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#8B5CF6" />
+      <stop offset="55%" stop-color="#3B82F6" />
+      <stop offset="100%" stop-color="#EC4899" />
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="16" fill="#07070C" />
+  <rect x="2" y="2" width="60" height="60" rx="14" stroke="url(#gzGrad)" stroke-width="3" />
+  <path
+    d="M27.5 22H19.5C15.91 22 13 24.91 13 28.5V35.5C13 39.09 15.91 42 19.5 42H27V31.5H20.5V35H23.5V38.2H19.5C17.84 38.2 16.5 36.86 16.5 35.2V28.8C16.5 27.14 17.84 25.8 19.5 25.8H27.5V22Z"
+    fill="#FFFFFF"
+  />
+  <path
+    d="M34 22H50.5V25.6L39.6 38.2H50.5V42H33.5V38.4L44.4 25.8H34V22Z"
+    fill="url(#gzGrad)"
+  />
+</svg>
